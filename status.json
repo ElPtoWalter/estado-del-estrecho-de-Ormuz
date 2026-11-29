@@ -4,9 +4,9 @@
   "operational_status": "HIGH_RISK_UNCONFIRMED",
   "operational_label_es": "Riesgo elevado, estado no confirmado",
   "operational_label_en": "High risk, status unconfirmed",
-  "confidence": "BAJA",
-  "checked_at": "2026-11-28T21:50:42Z",
-  "last_success_at": "2026-11-28T21:50:42Z",
+  "confidence": "MEDIA",
+  "checked_at": "2026-11-29T12:26:51Z",
+  "last_success_at": "2026-11-29T12:26:51Z",
   "last_change_at": "2026-10-18T17:29:40Z",
   "verification_ok": true,
   "stale": false,
@@ -16,29 +16,28 @@
   "evidence": [
     {
       "signal": "RISK_RESTRICTION",
-      "title": "Oil Set for Weekly Gain as Mideast Attacks Keep Market on Edge - Bloomberg",
-      "source_name": "Bloomberg",
-      "source_id": "bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEF4d0tiR3NCTXlCaXhVNFZFY0lNMFdMQ1NWTDBIcnZESE1WNmdST1Q1TmYwV181RVdkUTNNSndGUVRqeHdzdDg1RUNZX2YxV3JNZk9xSmVaaDBWTGRkRnZXbHRNb0JCdWpySEVzMjl3d2VDcjNKWTJiMVljbWxEODBRTGpnUVpTQ1E1TnJMekotS0IxWlpHZjFTcS1vdw",
-      "published_at": "2026-11-26T23:05:38Z",
-      "tier": 3,
+      "title": "U . S . Centcom denies Iranian navy claims over aircraft carrier",
+      "source_name": "CNBC",
+      "source_id": "cnbc",
+      "source_url": "https://cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "published_at": "2026-11-28T14:06:43Z",
+      "tier": 2,
       "official": false,
-      "observed_at": "2026-11-28T21:50:42Z"
+      "observed_at": "2026-11-29T12:26:51Z"
     }
   ],
   "diagnostics": {
     "providers_ok": [
       "Official maritime web search",
+      "GDELT",
       "Google News RSS"
     ],
-    "providers_failed": [
-      "GDELT: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
+    "providers_failed": [],
     "scores": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 1.76
+      "risk": 2.625
     },
     "independent_sources": {
       "open": 0,
@@ -46,8 +45,8 @@
       "declared": 0,
       "risk": 1
     },
-    "articles_considered": 6,
-    "signals_considered": 2,
+    "articles_considered": 10,
+    "signals_considered": 1,
     "current_cycle_evidence": 1,
     "evidence_display_mode": "current",
     "evidence_archive_size": 60,
@@ -55,7 +54,7 @@
   },
   "evidence_context": {
     "mode": "current",
-    "as_of": "2026-11-26T23:05:38Z",
+    "as_of": "2026-11-28T14:06:43Z",
     "current_cycle_count": 1,
     "heading_es": "Evidencias de esta comprobación",
     "heading_en": "Evidence from this check",
@@ -63,6 +62,17 @@
     "description_en": "Publishable signals found during the latest verification cycle."
   },
   "evidence_archive": [
+    {
+      "signal": "RISK_RESTRICTION",
+      "title": "U . S . Centcom denies Iranian navy claims over aircraft carrier",
+      "source_name": "CNBC",
+      "source_id": "cnbc",
+      "source_url": "https://cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "published_at": "2026-11-28T14:06:43Z",
+      "tier": 2,
+      "official": false,
+      "observed_at": "2026-11-29T12:26:51Z"
+    },
     {
       "signal": "RISK_RESTRICTION",
       "title": "Russia strikes two Greek grain ships running blockade of Ukraine's ports - TradeWinds News",
@@ -711,24 +721,13 @@
       "tier": 4,
       "official": false,
       "observed_at": "2026-11-17T13:45:31Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
-      "title": "Gulf stocks dip as Bahrain attacks, Hormuz security concerns weigh - Reuters",
-      "source_name": "Reuters",
-      "source_id": "reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZXF3RVZscExSM0xvU2F3MjF0YUNaRHRLZ0xGTXRWSWt6VFZZVENMZGwyOENsTFNkNHEzeE1scDhCaGtTOFJBNXRjT0FVUGhHcWo5SDFYU0Zoc0prTFY5TnllakZmLTlUS0I5RXF6VkM3Q0c2SDB0Q3dJb1UxMldxZ1h6bU96eHR6dm5WalhYaHNJa3NqR3JXMHY2UlR0VER0bUxvT09sczJuaURZQjZXbWtILXJwckU",
-      "published_at": "2026-11-16T08:49:43Z",
-      "tier": 4,
-      "official": false,
-      "observed_at": "2026-11-16T10:05:21Z"
     }
   ],
   "legacy_engine_role": "internal_diagnostic",
   "operational_intelligence": {
     "version": 7,
-    "generated_at": "2026-11-28T21:51:21Z",
-    "verified_at": "2026-11-28T21:51:21Z",
+    "generated_at": "2026-11-29T12:27:06Z",
+    "verified_at": "2026-11-29T12:27:06Z",
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
@@ -762,22 +761,22 @@
     "traffic_ratio_estimate": null,
     "traffic_snapshot": null,
     "scores": {
-      "passage": 12.194,
+      "passage": 9.62,
       "closure": 0,
-      "traffic_reduction": 0,
-      "access_restriction": 53.08,
-      "risk": 97.236
+      "traffic_reduction": 1.68,
+      "access_restriction": 37.58,
+      "risk": 95.436
     },
     "source_counts": {
-      "passage": 10,
+      "passage": 9,
       "closure": 0,
       "primary_sources": 3
     },
-    "latest_confirmed_transit_at": "2026-11-28T08:12:18Z",
+    "latest_confirmed_transit_at": "2026-11-28T05:39:24Z",
     "legacy_engine": {
       "status": "INCIERTO",
       "operational_status": "HIGH_RISK_UNCONFIRMED",
-      "confidence": "BAJA"
+      "confidence": "MEDIA"
     },
     "evidence": [
       {
@@ -794,23 +793,6 @@
         "traffic_count": null,
         "traffic_average": null,
         "effective_weight": 3.6,
-        "kind_label_es": "Acceso restringido",
-        "kind_label_en": "Restricted access"
-      },
-      {
-        "kind": "ACCESS_RESTRICTED",
-        "title": "Russia strikes two Greek grain ships running blockade of Ukraine's ports - TradeWinds News",
-        "source": "TradeWinds",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTVqNlFsUjlkUjJFZHdIa0ZPbG5wMWZHT21jeml3VGtMOXEzdGdFUUZyaEVadWxaOFI3S2FwVVYwUktrVTlDYm9ZRjFfU0ZoLUo3M0p5elB2bmRvTDZYQ0RtVVBuSHcwa0M0WFY0c2FTdWlOcjkzbGt5ZVA4eXVMUjNwUHdHUWJzempzMWFpeG9tNFI0M1RSRmoxTWJSRWtpM2c4SjB5dENvYmJXeFRxNGlDUGdkUm95YjhzUmh4VzNvZWNN",
-        "published_at": "2026-11-27T09:32:20Z",
-        "tier": 4,
-        "weight": 3.8,
-        "provider": "Google News RSS",
-        "details": "",
-        "traffic_ratio": null,
-        "traffic_count": null,
-        "traffic_average": null,
-        "effective_weight": 3.42,
         "kind_label_es": "Acceso restringido",
         "kind_label_en": "Restricted access"
       },
@@ -836,7 +818,7 @@
         "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
         "source": "Lloyd's List",
         "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-        "published_at": "2026-11-28T21:51:21Z",
+        "published_at": "2026-11-29T12:27:06Z",
         "tier": 4,
         "weight": 3.0,
         "provider": "Lloyd's List hot topic",
@@ -845,23 +827,6 @@
         "traffic_count": null,
         "traffic_average": null,
         "effective_weight": 3.0,
-        "kind_label_es": "Riesgo severo",
-        "kind_label_en": "Severe risk"
-      },
-      {
-        "kind": "RISK_SEVERE",
-        "title": "Oil Set for Weekly Gain as Mideast Attacks Keep Market on Edge - Bloomberg",
-        "source": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEF4d0tiR3NCTXlCaXhVNFZFY0lNMFdMQ1NWTDBIcnZESE1WNmdST1Q1TmYwV181RVdkUTNNSndGUVRqeHdzdDg1RUNZX2YxV3JNZk9xSmVaaDBWTGRkRnZXbHRNb0JCdWpySEVzMjl3d2VDcjNKWTJiMVljbWxEODBRTGpnUVpTQ1E1TnJMekotS0IxWlpHZjFTcS1vdw",
-        "published_at": "2026-11-26T23:05:38Z",
-        "tier": 3,
-        "weight": 3.2,
-        "provider": "legacy-engine",
-        "details": "",
-        "traffic_ratio": null,
-        "traffic_count": null,
-        "traffic_average": null,
-        "effective_weight": 2.88,
         "kind_label_es": "Riesgo severo",
         "kind_label_en": "Severe risk"
       },
@@ -884,6 +849,23 @@
       },
       {
         "kind": "RISK_SEVERE",
+        "title": "Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman’s Khasab - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHNnYmJXdWlaS3JfaTRfQUhza0lkR0lSNjhWNVJoY1Mxd3VSVVZyOHV0R0xZbHl2TS1FX2VROGg0bmg1dHFUbG9ZckxfT2lSaFotSmNFczlabFRHWjZZUEYycHA3S0tXN0p4cHFvbjUyam9IcDBwYkFBSTJfbFZwLTVickFLaFU0bTYxeHI3eHVGTmQyV3ozMTQzWm4tWGduQi00RHJoclptRnlsQjJqdTdMTU9yX2w0OXRmanYtUndOZmtaSy1JdmRuRzg",
+        "published_at": "2026-11-26T12:06:18Z",
+        "tier": 4,
+        "weight": 4.0,
+        "provider": "Google News RSS",
+        "details": "",
+        "traffic_ratio": null,
+        "traffic_count": null,
+        "traffic_average": null,
+        "effective_weight": 2.48,
+        "kind_label_es": "Riesgo severo",
+        "kind_label_en": "Severe risk"
+      },
+      {
+        "kind": "RISK_SEVERE",
         "title": "Oil prices rise after Houthis claim attack on Saudi refinery - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGl4Nzdfc01ReTB5TnAxUkVLTXlaRVFvbGM5aTZDOEtVUXlrVDQtMHJwcWh2WldoMnVyb0QxU1pEQUoyN09sNU1SZXR3NVUzdTZXeWpkdGNTZW95MUtmdjV3dWFxTEZsRW5WUlF1djVTTWZxUGVxcHhPNEptMnBEcmZ0MURhX0JxTDFqc19HblpWd2hLSEs5SXRYTXB6bzFwNzZqOUFTc1ZOM3ItVDFZWmM2a0R5YkxsdnlsMTZWQ1ZEUQ",
@@ -900,61 +882,78 @@
         "kind_label_en": "Severe risk"
       },
       {
-        "kind": "ACCESS_RESTRICTED",
-        "title": "Iran blacklists 26 tugs as Tehran officials vow to break US Hormuz blockade - Lloyd's List",
-        "source": "Lloyd's List",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1FSRWZIc2lwUm5XcHFWdG5qNzJvSjk5YkZsNFBhZExnUVY0ZVlmSklvSV9pd3Z1em8wcWFTalpSWHRDaXRMajhjMnNiWnVPUHdtaVBLOGFMNDBsTzF5TEMwbFZLV0dKdFNGTVFSTFdydDR0VWZjQTY4Y1lQemdFYWlGdXNpUVo0MUUzZnR5TlUyNmVMX0dnOVJ5R3ZlWm1WaDRlaGlpeTFhVi0tUXdZUkhB",
-        "published_at": "2026-11-25T10:43:24Z",
+        "kind": "RISK_SEVERE",
+        "title": "Adnoc finds body of seafarer missing after Strait of Hormuz attack - TradeWinds News",
+        "source": "TradeWinds",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNksxdUFRYnJMQU1HUVJLemRCRHNQNlE5bnhXODlVTlF1UEZkdTVTX2F1Yjg2OEViZzR6Y0NuUlpGdW0yV2JOTnNtRHo4c2J3cGR4akI3REp6VGlUTnlUMzNmZlhCR2xUM0RvRm9XUnRkVll0VUxOQlRQMnc5UVVVU1hqMy1qS1pPS2ZJV1V6cDZqWGRxMVdpWEd3aS01TmdkSWYxVzVqTHBvTkdoeTUtZThn",
+        "published_at": "2026-11-26T11:52:23Z",
         "tier": 4,
-        "weight": 4.0,
+        "weight": 3.8,
         "provider": "Google News RSS",
         "details": "",
         "traffic_ratio": null,
         "traffic_count": null,
         "traffic_average": null,
-        "effective_weight": 2.48,
+        "effective_weight": 2.356,
+        "kind_label_es": "Riesgo severo",
+        "kind_label_en": "Severe risk"
+      },
+      {
+        "kind": "ACCESS_RESTRICTED",
+        "title": "US military says it disabled merchant ship trying to breach Iran blockade - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhKQVVmUXhlYkI2T3JnUlhHb3pLYk9FRmlqX19JcjZrNWdFV0g3VDdZbGRSclp6akN4bnNjTFctbkdNanpLZWxVSkhPZXVWMDNLVjY1Vm9fTFZWQk10NFAtNFBkenhpMkZkSDFFaWpVVlRGVDhxZnNncmg5dXlVT1ZoaVlYQTZEQnVpc3o4UEhmLVFaeUJpQ0VwTzFVVkdhQWpHWGZ2T2JtM0pTSVl3YzA3R0dNUdIBuwFBVV95cUxQMl9KeEFfTjdYTkRLM1Zfblg0S3Q1OUVhQ1l1VVcyNHhrbHRjQ2Zvcl9TengzSTVrakVPWDM0d00zZy16N21VQVJ0QXNpSW1TT1hraHJYUkc5V3Q5bGxQbktSQ2t0SWlSWWlDeGtYeHBiS1haNDZhNHJJQ1Y0bU5sR1NwX0VCeVJaVlFlMVZkcEhJbzJZbHc0SGx6MFBRc3dLeVVwS0FSd0psbllDMXl6NThCdUNzbnpYcFY0",
+        "published_at": "2026-11-27T22:24:28Z",
+        "tier": 2,
+        "weight": 2.4,
+        "provider": "Google News RSS",
+        "details": "",
+        "traffic_ratio": null,
+        "traffic_count": null,
+        "traffic_average": null,
+        "effective_weight": 2.16,
         "kind_label_es": "Acceso restringido",
         "kind_label_en": "Restricted access"
       }
     ],
     "event_ids": [
       "evt_2708fe5eb7696110",
-      "evt_c31083b456d958fa",
-      "evt_48de7810d735c946",
-      "evt_3e763d99a50ade4c",
+      "evt_36d055168e70beae",
+      "evt_13c2be16e6b12897",
+      "evt_c2593982703da045",
       "evt_f238c80803f3f9c0",
-      "evt_a6797e7701a43f68",
-      "evt_534894a2c821b337",
+      "evt_a7d622b9ab24d56f",
+      "evt_96aa5e83069465d1",
+      "evt_48de7810d735c946",
       "evt_99517cbbcf3d32b5",
+      "evt_c6824186fdca2f62",
       "evt_b1818a74fa5a0702",
       "evt_6e30faf102bcfd0a",
-      "evt_b0eb4d361103f986",
-      "evt_10b912c328a703cb",
-      "evt_d3e34a673d6357f5",
-      "evt_5d8ae6173e6fc31b",
-      "evt_e6acc541554d881b",
-      "evt_dd04987cfd7a5a05",
-      "evt_9026b609100ef291",
-      "evt_a7d622b9ab24d56f",
+      "evt_c3eaf538f705e3da",
       "evt_aa11f86a03e9b380",
-      "evt_5f5bfffd14d99e57"
+      "evt_5f5bfffd14d99e57",
+      "evt_b480098fde6a80cd",
+      "evt_506d6672f121c1b1",
+      "evt_5d8ae6173e6fc31b",
+      "evt_b2a93d6bd84d3b93",
+      "evt_05d20ce1e6174b83"
     ],
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 0,
-      "CONFLICTING": 0,
-      "DECLARATION_ONLY": 3,
-      "SINGLE_SOURCE": 40,
-      "UNCONFIRMED": 46,
-      "TOTAL": 92
+      "CONFLICTING": 1,
+      "DECLARATION_ONLY": 2,
+      "SINGLE_SOURCE": 36,
+      "UNCONFIRMED": 36,
+      "TOTAL": 78
     },
     "diagnostics": {
-      "signals_considered": 163,
+      "signals_considered": 153,
       "provider_errors": [],
       "offline": false,
       "baseline_vessels_per_day": 138.0,
-      "event_count": 92,
-      "article_count_after_deduplication": 206,
+      "event_count": 78,
+      "article_count_after_deduplication": 195,
       "model_note_es": "La clasificación pública prioriza pruebas de tránsito real. Una declaración política de cierre no invalida un tránsito comercial confirmado.",
       "model_note_en": "The public assessment prioritises evidence of actual transit. A political closure declaration does not override confirmed commercial passage."
     }
@@ -966,6 +965,6 @@
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
     "confidence": "MEDIA",
-    "generated_at": "2026-11-28T21:51:21Z"
+    "generated_at": "2026-11-29T12:27:06Z"
   }
 }
