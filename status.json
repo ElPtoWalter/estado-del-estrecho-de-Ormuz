@@ -5,8 +5,8 @@
   "operational_label_es": "Riesgo elevado, estado no confirmado",
   "operational_label_en": "High risk, status unconfirmed",
   "confidence": "MEDIA",
-  "checked_at": "2026-11-29T12:26:51Z",
-  "last_success_at": "2026-11-29T12:26:51Z",
+  "checked_at": "2026-11-29T20:49:01Z",
+  "last_success_at": "2026-11-29T20:49:01Z",
   "last_change_at": "2026-10-18T17:29:40Z",
   "verification_ok": true,
   "stale": false,
@@ -16,52 +16,86 @@
   "evidence": [
     {
       "signal": "RISK_RESTRICTION",
-      "title": "U . S . Centcom denies Iranian navy claims over aircraft carrier",
+      "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports - CNBC",
       "source_name": "CNBC",
       "source_id": "cnbc",
-      "source_url": "https://cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "published_at": "2026-11-28T14:06:43Z",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13",
+      "published_at": "2026-11-29T13:36:33Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-11-29T12:26:51Z"
+      "observed_at": "2026-11-29T20:49:01Z"
+    },
+    {
+      "signal": "RISK_RESTRICTION",
+      "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
+      "source_name": "Reuters",
+      "source_id": "reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB",
+      "published_at": "2026-11-26T20:56:47Z",
+      "tier": 4,
+      "official": false,
+      "observed_at": "2026-11-29T20:49:01Z"
+    },
+    {
+      "signal": "RISK_RESTRICTION",
+      "title": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase - Bloomberg",
+      "source_name": "Bloomberg",
+      "source_id": "bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck13clVLM3Z3YkFxWGJyYmZYQTllN3AzR3lBZzlQNm00R2RQckxMczVRRXUwU3hlWEVsNzd0dTBYQVVPNU1lWkl3WDFYNk96MEsydHBtYk4tLUNwOVJtVWJtSzZtaTdoWGxla240NjFJRWNublpNRXY3eE43Nkt4dG5xa01kSnBQbk5CSmo3NkhGYVpidGt1UW5ZNnBfNjZzbFZSa0Qyal82SHdtcUJCTjAxTWI",
+      "published_at": "2026-11-26T07:59:00Z",
+      "tier": 3,
+      "official": false,
+      "observed_at": "2026-11-29T20:49:01Z"
     }
   ],
   "diagnostics": {
     "providers_ok": [
       "Official maritime web search",
-      "GDELT",
       "Google News RSS"
     ],
-    "providers_failed": [],
+    "providers_failed": [
+      "GDELT: HTTPError: HTTP Error 429: Too Many Requests"
+    ],
     "scores": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 2.625
+      "risk": 5.57
     },
     "independent_sources": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 1
+      "risk": 3
     },
-    "articles_considered": 10,
-    "signals_considered": 1,
-    "current_cycle_evidence": 1,
+    "articles_considered": 11,
+    "signals_considered": 4,
+    "current_cycle_evidence": 3,
     "evidence_display_mode": "current",
     "evidence_archive_size": 60,
     "evidence_archive_days": 14
   },
   "evidence_context": {
     "mode": "current",
-    "as_of": "2026-11-28T14:06:43Z",
-    "current_cycle_count": 1,
+    "as_of": "2026-11-29T13:36:33Z",
+    "current_cycle_count": 3,
     "heading_es": "Evidencias de esta comprobación",
     "heading_en": "Evidence from this check",
     "description_es": "Señales publicables encontradas en el ciclo más reciente.",
     "description_en": "Publishable signals found during the latest verification cycle."
   },
   "evidence_archive": [
+    {
+      "signal": "RISK_RESTRICTION",
+      "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports - CNBC",
+      "source_name": "CNBC",
+      "source_id": "cnbc",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13",
+      "published_at": "2026-11-29T13:36:33Z",
+      "tier": 2,
+      "official": false,
+      "observed_at": "2026-11-29T20:49:01Z"
+    },
     {
       "signal": "RISK_RESTRICTION",
       "title": "U . S . Centcom denies Iranian navy claims over aircraft carrier",
@@ -108,6 +142,17 @@
     },
     {
       "signal": "RISK_RESTRICTION",
+      "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
+      "source_name": "Reuters",
+      "source_id": "reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB",
+      "published_at": "2026-11-26T20:56:47Z",
+      "tier": 4,
+      "official": false,
+      "observed_at": "2026-11-29T20:49:01Z"
+    },
+    {
+      "signal": "RISK_RESTRICTION",
       "title": "Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman's Khasab - Reuters",
       "source_name": "Reuters",
       "source_id": "reuters",
@@ -130,14 +175,14 @@
     },
     {
       "signal": "RISK_RESTRICTION",
-      "title": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase - Bloomberg.com",
+      "title": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase - Bloomberg",
       "source_name": "Bloomberg",
       "source_id": "bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck13clVLM3Z3YkFxWGJyYmZYQTllN3AzR3lBZzlQNm00R2RQckxMczVRRXUwU3hlWEVsNzd0dTBYQVVPNU1lWkl3WDFYNk96MEsydHBtYk4tLUNwOVJtVWJtSzZtaTdoWGxla240NjFJRWNublpNRXY3eE43Nkt4dG5xa01kSnBQbk5CSmo3NkhGYVpidGt1UW5ZNnBfNjZzbFZSa0Qyal82SHdtcUJCTjAxTWI",
       "published_at": "2026-11-26T07:59:00Z",
       "tier": 3,
       "official": false,
-      "observed_at": "2026-11-28T14:27:44Z"
+      "observed_at": "2026-11-29T20:49:01Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -147,17 +192,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNDhMbDFsaFBFMHIzYjdTejlZYThtZGpERnRSV0NmMUY1QjFtUnc2T0RUN0FnVVY3aHBfODVDQm4tZE95UmY2S3J4OW9QYnBLZXE0Qk54WUJqSkpzRWNjdnlWY0t2b0JwOXVYSm1JVVBtRDBzSkdCT0RfekNhc3VUVG5KLTQzUdIBhgFBVV95cUxPNDhMbDFsaFBFMHIzYjdTejlZYThtZGpERnRSV0NmMUY1QjFtUnc2T0RUN0FnVVY3aHBfODVDQm4tZE95UmY2S3J4OW9QYnBLZXE0Qk54WUJqSkpzRWNjdnlWY0t2b0JwOXVYSm1JVVBtRDBzSkdCT0RfekNhc3VUVG5KLTQzUQ",
       "published_at": "2026-11-26T04:46:00Z",
       "tier": 2,
-      "official": false,
-      "observed_at": "2026-11-28T04:54:14Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
-      "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
-      "source_name": "Reuters",
-      "source_id": "reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB",
-      "published_at": "2026-11-26T03:08:00Z",
-      "tier": 4,
       "official": false,
       "observed_at": "2026-11-28T04:54:14Z"
     },
@@ -710,24 +744,13 @@
       "tier": 2,
       "official": false,
       "observed_at": "2026-11-17T22:35:00Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
-      "title": "Hormuz attacks continue as US offers mariners reward for information - Lloyd's List",
-      "source_name": "Lloyd's List",
-      "source_id": "lloyds_list",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEhLZkZPaVdtQ3RlWkNKWHY1TWZvdmdYUHBPOUI3LXU0OHliYk9sekR0VVVZNWlMN0twVmFjZW40Wk9tcVRJWGJpQU81T3BBWU5TTmY3VE5wUmxnUkgzNlBmQ2FmSXZmTmJfSDFiN05FSXZheXo5NEowY19jd2RFWjZnYlROTkVYYU12OHJkY05BeGJVa2dqcS1jaVFLRE5mUkpCVnpEaHc",
-      "published_at": "2026-11-16T14:15:28Z",
-      "tier": 4,
-      "official": false,
-      "observed_at": "2026-11-17T13:45:31Z"
     }
   ],
   "legacy_engine_role": "internal_diagnostic",
   "operational_intelligence": {
     "version": 7,
-    "generated_at": "2026-11-29T12:27:06Z",
-    "verified_at": "2026-11-29T12:27:06Z",
+    "generated_at": "2026-11-29T20:49:48Z",
+    "verified_at": "2026-11-29T20:49:48Z",
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
@@ -761,14 +784,14 @@
     "traffic_ratio_estimate": null,
     "traffic_snapshot": null,
     "scores": {
-      "passage": 9.62,
+      "passage": 7.228,
       "closure": 0,
-      "traffic_reduction": 1.68,
-      "access_restriction": 37.58,
-      "risk": 95.436
+      "traffic_reduction": 0,
+      "access_restriction": 32.794,
+      "risk": 95.174
     },
     "source_counts": {
-      "passage": 9,
+      "passage": 8,
       "closure": 0,
       "primary_sources": 3
     },
@@ -792,7 +815,7 @@
         "traffic_ratio": null,
         "traffic_count": null,
         "traffic_average": null,
-        "effective_weight": 3.6,
+        "effective_weight": 3.12,
         "kind_label_es": "Acceso restringido",
         "kind_label_en": "Restricted access"
       },
@@ -804,7 +827,7 @@
         "published_at": "2026-11-26T20:56:47Z",
         "tier": 4,
         "weight": 4.0,
-        "provider": "Google News RSS",
+        "provider": "legacy-engine",
         "details": "",
         "traffic_ratio": null,
         "traffic_count": null,
@@ -818,7 +841,7 @@
         "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
         "source": "Lloyd's List",
         "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-        "published_at": "2026-11-29T12:27:06Z",
+        "published_at": "2026-11-29T20:49:48Z",
         "tier": 4,
         "weight": 3.0,
         "provider": "Lloyd's List hot topic",
@@ -832,18 +855,18 @@
       },
       {
         "kind": "ACCESS_RESTRICTED",
-        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls - CNBC",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4",
-        "published_at": "2026-11-28T14:06:43Z",
-        "tier": 2,
-        "weight": 2.5,
+        "title": "US military fires on Chinese-controlled bulker accused of blockade running - TradeWinds News",
+        "source": "TradeWinds",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2ZOSU54ZGpIN0VNRnN4Tms2VXNCN3lTS2JIeFpWbUgwcVFQdlN5RG84OGdKRmRmQTJFMlpPU3ByVWN4dU0xWXZsWmVISDItUTYtckxFM0NpVmZ5UmxXb1dFb0UwaFU0emFoVmwzMkxlb2JDVW96RTBXTHg1bl9xZ3JpUERpdjJpU3ZzdjdfMTBvRlBMaU9kUzlzVnpRU0FKczFyQzdGM0J5blVuTXJZdTR6QTNUbVZwYW1DSEdLWXp2V2tJNS1N",
+        "published_at": "2026-11-27T18:37:28Z",
+        "tier": 4,
+        "weight": 3.8,
         "provider": "Google News RSS",
         "details": "",
         "traffic_ratio": null,
         "traffic_count": null,
         "traffic_average": null,
-        "effective_weight": 2.5,
+        "effective_weight": 2.964,
         "kind_label_es": "Acceso restringido",
         "kind_label_en": "Restricted access"
       },
@@ -882,21 +905,21 @@
         "kind_label_en": "Severe risk"
       },
       {
-        "kind": "RISK_SEVERE",
-        "title": "Adnoc finds body of seafarer missing after Strait of Hormuz attack - TradeWinds News",
-        "source": "TradeWinds",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNksxdUFRYnJMQU1HUVJLemRCRHNQNlE5bnhXODlVTlF1UEZkdTVTX2F1Yjg2OEViZzR6Y0NuUlpGdW0yV2JOTnNtRHo4c2J3cGR4akI3REp6VGlUTnlUMzNmZlhCR2xUM0RvRm9XUnRkVll0VUxOQlRQMnc5UVVVU1hqMy1qS1pPS2ZJV1V6cDZqWGRxMVdpWEd3aS01TmdkSWYxVzVqTHBvTkdoeTUtZThn",
-        "published_at": "2026-11-26T11:52:23Z",
-        "tier": 4,
-        "weight": 3.8,
+        "kind": "ACCESS_RESTRICTED",
+        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls - CNBC",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4",
+        "published_at": "2026-11-28T14:06:43Z",
+        "tier": 2,
+        "weight": 2.5,
         "provider": "Google News RSS",
         "details": "",
         "traffic_ratio": null,
         "traffic_count": null,
         "traffic_average": null,
-        "effective_weight": 2.356,
-        "kind_label_es": "Riesgo severo",
-        "kind_label_en": "Severe risk"
+        "effective_weight": 2.25,
+        "kind_label_es": "Acceso restringido",
+        "kind_label_en": "Restricted access"
       },
       {
         "kind": "ACCESS_RESTRICTED",
@@ -918,42 +941,42 @@
     ],
     "event_ids": [
       "evt_2708fe5eb7696110",
+      "evt_05d20ce1e6174b83",
       "evt_36d055168e70beae",
-      "evt_13c2be16e6b12897",
       "evt_c2593982703da045",
+      "evt_25d1e6bd12b3df00",
+      "evt_c6422009d410b897",
+      "evt_cc8986fdae4d9118",
+      "evt_9e541c5480aca0b7",
       "evt_f238c80803f3f9c0",
-      "evt_a7d622b9ab24d56f",
+      "evt_69452e6395aecf9b",
       "evt_96aa5e83069465d1",
+      "evt_568c839cde86bceb",
+      "evt_13c2be16e6b12897",
+      "evt_8204c548cad8daf1",
       "evt_48de7810d735c946",
-      "evt_99517cbbcf3d32b5",
       "evt_c6824186fdca2f62",
       "evt_b1818a74fa5a0702",
-      "evt_6e30faf102bcfd0a",
       "evt_c3eaf538f705e3da",
-      "evt_aa11f86a03e9b380",
-      "evt_5f5bfffd14d99e57",
-      "evt_b480098fde6a80cd",
-      "evt_506d6672f121c1b1",
-      "evt_5d8ae6173e6fc31b",
-      "evt_b2a93d6bd84d3b93",
-      "evt_05d20ce1e6174b83"
+      "evt_36928f4e429a41a3",
+      "evt_5f5bfffd14d99e57"
     ],
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 1,
-      "DECLARATION_ONLY": 2,
+      "DECLARATION_ONLY": 4,
       "SINGLE_SOURCE": 36,
-      "UNCONFIRMED": 36,
-      "TOTAL": 78
+      "UNCONFIRMED": 30,
+      "TOTAL": 74
     },
     "diagnostics": {
-      "signals_considered": 153,
+      "signals_considered": 145,
       "provider_errors": [],
       "offline": false,
       "baseline_vessels_per_day": 138.0,
-      "event_count": 78,
-      "article_count_after_deduplication": 195,
+      "event_count": 74,
+      "article_count_after_deduplication": 186,
       "model_note_es": "La clasificación pública prioriza pruebas de tránsito real. Una declaración política de cierre no invalida un tránsito comercial confirmado.",
       "model_note_en": "The public assessment prioritises evidence of actual transit. A political closure declaration does not override confirmed commercial passage."
     }
@@ -965,6 +988,6 @@
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
     "confidence": "MEDIA",
-    "generated_at": "2026-11-29T12:27:06Z"
+    "generated_at": "2026-11-29T20:49:48Z"
   }
 }
