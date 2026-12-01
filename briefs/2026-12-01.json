@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:35:54Z",
+  "source_checked_at": "2026-11-30T14:17:39Z",
+  "assessment_id": "9fc21de02249fff74e07b490",
+  "canonical_assessment": {
+    "state": "OPEN_SEVERELY_RESTRICTED",
+    "family": "OPEN",
+    "confidence": "ALTA",
+    "generated_at": "2026-11-30T14:17:39Z",
+    "dimensions": {
+      "passage": "PASSAGE_CONFIRMED",
+      "traffic": "REDUCED",
+      "access": "SELECTIVE",
+      "risk": "EXTREME",
+      "legal": "DISPUTED"
+    }
+  },
+  "status": "ABIERTO",
+  "status_label_es": "ABIERTO CON RESTRICCIONES",
+  "status_label_en": "OPEN WITH RESTRICTIONS",
+  "operational_status": "OPEN_RESTRICTED",
+  "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
+  "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
+  "confidence": "ALTA",
+  "confidence_label": {
+    "es": "Alta",
+    "en": "High"
+  },
+  "verification_ok": true,
+  "stale": true,
+  "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
+  "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
+  "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
+  "change_en": "No material change in classification since the previous brief.",
+  "risks_es": [
+    "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
+    "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
+    "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
+  ],
+  "risks_en": [
+    "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
+    "Data are marked as stale and should not be used as operational confirmation.",
+    "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
+  ],
+  "watchlist_es": [
+    "Avisos marítimos oficiales y confirmaciones operativas independientes.",
+    "Trayectorias completas de buques y continuidad real de los cruces, no puntos AIS aislados.",
+    "Cambios en restricciones, seguros, escoltas, puertos y disponibilidad de tripulaciones."
+  ],
+  "watchlist_en": [
+    "Official maritime notices and independent operational confirmations.",
+    "Completed vessel tracks and actual continuity of crossings, not isolated AIS points.",
+    "Changes in restrictions, insurance, escorts, ports and crew availability."
+  ],
+  "evidence": [
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+      "source_name": "Lloyd's List",
+      "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+      "published_at": "2026-11-30T14:17:39Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3I4MGp5b2Mzb1VkTlZrMWFCRnRiUzdGNHNjZmxOSWNSWWo4RUNjODVlZnZXbzFmcUc1TGtfbnhOMm1pZnpNRXFfUUs2Q0phdy1heW9RZHVUU09sX0hxeWptU2NlZFktekRTc1J6ZkJKd0paMS1ySzF0ek5SVFFHbHVoTkhoaE5udlUtR2JxTWd5aVJyYjF0YjNKbDRkTFZlRjl0UnhNMUdXWGZDTDJNemdWUdIBuAFBVV95cUxOX2k3ZFJveE5QdUM3bzg2dU5VMWV5bnVrSjNPaFVLN3ZkcFNVVENDcThGWEhQTkVzRFdmNjhUV01hY29wZVZWc2Uxc2toTnhsRlBhSnlpWDRYZlpNaXJoWEdsdXEzcC1fckxtc2JmU0JyRjlGdWcwN2J1bWE2Vlhfcmo5ZWxEeTlQbFc2bmRBY2NsblZDZlNLNHZFNkU3ZmZBQkR0eHVXVmU2U01GZFQ0bVlzQ3dxMG93",
+      "published_at": "2026-11-30T10:57:34Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Jordanians mourn sailor killed in Strait of Hormuz attack - Reuters",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45bm9yRmotQmtrN0w1SlFyU3lWcGZycDJvdDA3dll6aDdJS01FZ21tS3ZsdE9mRmJ1TUZmRUJZQzA0YUlHcjdjenVocUc2UmQtcVBaSzNjVndIZ2RJZlphb2M5bmU2QTQ",
+      "published_at": "2026-11-30T09:17:53Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz - U.S. Central Command (.mil)",
+      "source_name": "U.S. CENTCOM",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2JSdVZhVXUwOXNzckV2THdLeEd5UjJvUHlxVTM1a3R4RWRGSFJIN0hQMmFkdHY0ZU5jY1NTVDM3SHNFeDQyZGVldUliNkRJUDhDb1pOblhPQlEteFFqZnRCSFFTZVV4bUNQZEVpMHFXaGJRM0Y3ZVY2SnoxankxbVVpMFZmejEtTWUwckFPbUdIZlJFeXZCZlE0OFNUWEZITGl6emhUM1M5ZlBaRHdqMG9xbW9uYlZpdXFGYnhMV3NWckpvSlFwUGd2SkpvT0FYSEc5b1M1WWRnZw",
+      "published_at": "2026-11-30T02:28:37Z",
+      "official": true
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims - CNBC",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJfbC1GLXJiWGxuWS15c0hGcTZiNGpkdDFERDgyRUctT2k2T0xQVjg3NWhsREl0Tjl2OGhCaERFYVdmNE9WVlFFUi1pYlhNQXhYeFZjMWVoaEkyS1U0Y2NiX2hKTnVOaXJPUkpaYjNPSC1zSlowd0tIcXRDX2YyUG1ZSk3SAYoBQVVfeXFMTjBTcUtiMng3STQtT2tHQ2VvenRseDJ4VC1XcmttSXh3Ny1JaEtycDNtSmhRMzRHQk9UUk13UXltT0ZFLWJFWE1YenJPaXMya2RMMGdMWk56dTl0dGJhWDdEWFpUa0JzYmMwSkpBVi1YUndFd19EMUJHOU1CWEVyVHRHS2JaVjhFRXlB",
+      "published_at": "2026-11-30T02:18:00Z",
+      "official": false
+    }
+  ],
+  "last_valid_confirmation": null,
+  "publish_recommended": false,
+  "material_hash": "698c313a53ea68b1"
+}
