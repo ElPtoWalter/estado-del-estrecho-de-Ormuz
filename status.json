@@ -5,8 +5,8 @@
   "operational_label_es": "Riesgo elevado, estado no confirmado",
   "operational_label_en": "High risk, status unconfirmed",
   "confidence": "ALTA",
-  "checked_at": "2026-11-30T14:16:59Z",
-  "last_success_at": "2026-11-30T14:16:59Z",
+  "checked_at": "2026-12-01T04:54:21Z",
+  "last_success_at": "2026-12-01T04:54:21Z",
   "last_change_at": "2026-10-18T17:29:40Z",
   "verification_ok": true,
   "stale": false,
@@ -16,17 +16,6 @@
   "evidence": [
     {
       "signal": "RISK_RESTRICTION",
-      "title": "Iran strikes tanker and tug in Strait of Hormuz - TradeWinds News",
-      "source_name": "TradeWinds",
-      "source_id": "tradewinds",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnYxTTRrdEY1SndSSXpuZWRRbkVZelJNRm9iS1YxSUFjVUZTbFh4b1Z4THhDQkFDSUdnd1o0bG0xbWtrUF9TUlRURkM4dzc4MzkwMjA2M0tEVTVBZjBPc0UzTjgyWVlyeEctRDJfazczYnFFX2JLVWhZeWNaV3cyNmVhQkhYTGhpQTdhWUxycmpacTlzOHRLY2tDNG1ldGM",
-      "published_at": "2026-11-30T12:29:30Z",
-      "tier": 4,
-      "official": false,
-      "observed_at": "2026-11-30T14:16:59Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
       "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
       "source_name": "Al Jazeera",
       "source_id": "aljazeera",
@@ -34,7 +23,18 @@
       "published_at": "2026-11-30T10:57:34Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-11-30T14:16:59Z"
+      "observed_at": "2026-12-01T04:54:21Z"
+    },
+    {
+      "signal": "RISK_RESTRICTION",
+      "title": "US says it takes out Iranian sea drone laying mines in the Strait of Hormuz - TradeWinds News",
+      "source_name": "TradeWinds",
+      "source_id": "tradewinds",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmVkOEZRMjNSMWppSDUwNlFySFVUOHNkTU5NemNaeGZkUFpSQW1sUF90QXZmRzREeWJhLVNsczU5SWNDNnUteHhRQkJCeFFPbWZZdTJ1cWxYUm82cG9nZnRSS0gzQjhjVFlQT040SE9YY2FWQmhMQ0RITFVWTEplbkR1S19jc21TbTJxOVNOVXZ2VlZTTDhjN0Zia1VyLXQ3VUNIMkpjTjZKbWZBRE11Nl9ZbWotenRVbXYwQURabTdEbVNaNTIxNQ",
+      "published_at": "2026-11-30T09:32:35Z",
+      "tier": 4,
+      "official": false,
+      "observed_at": "2026-12-01T04:54:21Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -45,7 +45,7 @@
       "published_at": "2026-11-30T02:28:37Z",
       "tier": 5,
       "official": true,
-      "observed_at": "2026-11-30T14:16:59Z"
+      "observed_at": "2026-12-01T04:54:21Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -56,22 +56,21 @@
       "published_at": "2026-11-30T02:18:00Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-11-30T14:16:59Z"
+      "observed_at": "2026-12-01T04:54:21Z"
     }
   ],
   "diagnostics": {
     "providers_ok": [
       "Official maritime web search",
+      "GDELT",
       "Google News RSS"
     ],
-    "providers_failed": [
-      "GDELT: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
+    "providers_failed": [],
     "scores": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 12.77
+      "risk": 10.485
     },
     "independent_sources": {
       "open": 0,
@@ -79,8 +78,8 @@
       "declared": 0,
       "risk": 4
     },
-    "articles_considered": 16,
-    "signals_considered": 5,
+    "articles_considered": 18,
+    "signals_considered": 7,
     "current_cycle_evidence": 4,
     "evidence_display_mode": "current",
     "evidence_archive_size": 60,
@@ -88,7 +87,7 @@
   },
   "evidence_context": {
     "mode": "current",
-    "as_of": "2026-11-30T12:29:30Z",
+    "as_of": "2026-11-30T10:57:34Z",
     "current_cycle_count": 4,
     "heading_es": "Evidencias de esta comprobación",
     "heading_en": "Evidence from this check",
@@ -116,7 +115,18 @@
       "published_at": "2026-11-30T10:57:34Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-11-30T14:16:59Z"
+      "observed_at": "2026-12-01T04:54:21Z"
+    },
+    {
+      "signal": "RISK_RESTRICTION",
+      "title": "US says it takes out Iranian sea drone laying mines in the Strait of Hormuz - TradeWinds News",
+      "source_name": "TradeWinds",
+      "source_id": "tradewinds",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmVkOEZRMjNSMWppSDUwNlFySFVUOHNkTU5NemNaeGZkUFpSQW1sUF90QXZmRzREeWJhLVNsczU5SWNDNnUteHhRQkJCeFFPbWZZdTJ1cWxYUm82cG9nZnRSS0gzQjhjVFlQT040SE9YY2FWQmhMQ0RITFVWTEplbkR1S19jc21TbTJxOVNOVXZ2VlZTTDhjN0Zia1VyLXQ3VUNIMkpjTjZKbWZBRE11Nl9ZbWotenRVbXYwQURabTdEbVNaNTIxNQ",
+      "published_at": "2026-11-30T09:32:35Z",
+      "tier": 4,
+      "official": false,
+      "observed_at": "2026-12-01T04:54:21Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -127,7 +137,7 @@
       "published_at": "2026-11-30T02:28:37Z",
       "tier": 5,
       "official": true,
-      "observed_at": "2026-11-30T14:16:59Z"
+      "observed_at": "2026-12-01T04:54:21Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -138,7 +148,7 @@
       "published_at": "2026-11-30T02:18:00Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-11-30T14:16:59Z"
+      "observed_at": "2026-12-01T04:54:21Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -744,24 +754,13 @@
       "tier": 4,
       "official": false,
       "observed_at": "2026-11-18T03:49:27Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
-      "title": "Hormuz strike sparks fire and disables tanker as US ramps up military presence - TradeWinds News",
-      "source_name": "TradeWinds",
-      "source_id": "tradewinds",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3ltSTJQSDAzbGwtVTNsY0hiNjgzbFdnMDJZdGxJVEM4Q3VBUVctVjRHUERvdDUwdkVSY0ZLdGJNOFZOMVRvUFFsSTJic1lTTWlNc1UyMWlnOWlDN0d0a2YwZDZnZ0JmTnBNQWJVRWYyVzBJWXlhQUREMjNva0lUSW9pdFhCWVF3Nzg2cFdYY0tXbm92dFktRVdDZUJFRFNZc2RzVFNQMWlSdmVNOU1ScEREeUhwNHZJMXpDbUhvcE1KUk1PdHVpaXNB",
-      "published_at": "2026-11-17T06:59:30Z",
-      "tier": 4,
-      "official": false,
-      "observed_at": "2026-11-17T22:35:00Z"
     }
   ],
   "legacy_engine_role": "internal_diagnostic",
   "operational_intelligence": {
     "version": 7,
-    "generated_at": "2026-11-30T14:17:39Z",
-    "verified_at": "2026-11-30T14:17:39Z",
+    "generated_at": "2026-12-01T04:55:10Z",
+    "verified_at": "2026-12-01T04:55:10Z",
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
@@ -795,24 +794,41 @@
     "traffic_ratio_estimate": null,
     "traffic_snapshot": null,
     "scores": {
-      "passage": 2.626,
+      "passage": 8.918,
       "closure": 0,
-      "traffic_reduction": 0,
-      "access_restriction": 30.506,
-      "risk": 117.08
+      "traffic_reduction": 0.62,
+      "access_restriction": 24.854,
+      "risk": 120.39
     },
     "source_counts": {
-      "passage": 3,
+      "passage": 5,
       "closure": 0,
-      "primary_sources": 4
+      "primary_sources": 5
     },
-    "latest_confirmed_transit_at": "2026-11-27T23:24:39Z",
+    "latest_confirmed_transit_at": "2026-11-30T16:42:00Z",
     "legacy_engine": {
       "status": "INCIERTO",
       "operational_status": "HIGH_RISK_UNCONFIRMED",
       "confidence": "ALTA"
     },
     "evidence": [
+      {
+        "kind": "RISK_SEVERE",
+        "title": "Iranian sea drone tries to lay mines in Strait of Hormuz; US takes it out - Baltimore Sun",
+        "source": "Baltimore Sun",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkRaVHZWWjhlXzNDT2sxNF90VjFWMlpURkVjdldQaDBGZHltV0NSbUFfd19LLWF5R2oySFhuaGVrbWRIWmNFSnBaVnFzQUUwcThWSzI5MVF3Q1dDdmtjdHhIYVRUbERsVm1rRUVsV3hTb0R0eS00Q2plRzFteFlZdTdNaVFVc1poUWJuNWFfUlNIa2dYcV9IRkNyZHg2d0NzY3dOc2hLTXlGVnhuVC1QNUhERQ",
+        "published_at": "2026-11-30T15:03:51Z",
+        "tier": 5,
+        "weight": 5.0,
+        "provider": "Google News RSS",
+        "details": "",
+        "traffic_ratio": null,
+        "traffic_count": null,
+        "traffic_average": null,
+        "effective_weight": 5.0,
+        "kind_label_es": "Riesgo severo",
+        "kind_label_en": "Severe risk"
+      },
       {
         "kind": "RISK_SEVERE",
         "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz - U.S. Central Command (.mil)",
@@ -826,9 +842,26 @@
         "traffic_ratio": null,
         "traffic_count": null,
         "traffic_average": null,
-        "effective_weight": 4.8,
+        "effective_weight": 4.32,
         "kind_label_es": "Riesgo severo",
         "kind_label_en": "Severe risk"
+      },
+      {
+        "kind": "TRANSIT_CONFIRMED",
+        "title": "Hormuz LNG transits hit wartime high as shuttle fleet restores flows - Lloyd's List",
+        "source": "Lloyd's List",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0pQOTNPeTJmY0ZWLXJRMzRwQmwyUmFaZXRwaVVxUzJ2RzhaU2JxWmUwdVdETXZvQmg5WG84SzNuZk1xRHNzZHpNQy0yR1Vla2xma3NYQTUyaUJHTDJVSlRwbkVnM0FxR0pobmVSRWU3VzFOZjdYazdHWDhvRHFfS2N6VmVTQTNFMDQ0M2x2N1BRTTI1VmNrOUZld19WNkNBZzJwX0FXZkc",
+        "published_at": "2026-11-30T16:01:02Z",
+        "tier": 4,
+        "weight": 4.0,
+        "provider": "Google News RSS",
+        "details": "",
+        "traffic_ratio": null,
+        "traffic_count": null,
+        "traffic_average": null,
+        "effective_weight": 4.0,
+        "kind_label_es": "Tránsito confirmado",
+        "kind_label_en": "Confirmed transit"
       },
       {
         "kind": "RISK_SEVERE",
@@ -848,28 +881,28 @@
         "kind_label_en": "Severe risk"
       },
       {
-        "kind": "ACCESS_RESTRICTED",
-        "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc",
-        "published_at": "2026-11-27T20:06:57Z",
+        "kind": "RISK_SEVERE",
+        "title": "US says it takes out Iranian sea drone laying mines in the Strait of Hormuz - TradeWinds News",
+        "source": "TradeWinds",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmVkOEZRMjNSMWppSDUwNlFySFVUOHNkTU5NemNaeGZkUFpSQW1sUF90QXZmRzREeWJhLVNsczU5SWNDNnUteHhRQkJCeFFPbWZZdTJ1cWxYUm82cG9nZnRSS0gzQjhjVFlQT040SE9YY2FWQmhMQ0RITFVWTEplbkR1S19jc21TbTJxOVNOVXZ2VlZTTDhjN0Zia1VyLXQ3VUNIMkpjTjZKbWZBRE11Nl9ZbWotenRVbXYwQURabTdEbVNaNTIxNQ",
+        "published_at": "2026-11-30T09:32:35Z",
         "tier": 4,
-        "weight": 4.0,
-        "provider": "Google News RSS",
+        "weight": 3.8,
+        "provider": "legacy-engine",
         "details": "",
         "traffic_ratio": null,
         "traffic_count": null,
         "traffic_average": null,
-        "effective_weight": 3.12,
-        "kind_label_es": "Acceso restringido",
-        "kind_label_en": "Restricted access"
+        "effective_weight": 3.8,
+        "kind_label_es": "Riesgo severo",
+        "kind_label_en": "Severe risk"
       },
       {
         "kind": "RISK_SEVERE",
         "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
         "source": "Lloyd's List",
         "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-        "published_at": "2026-11-30T14:17:39Z",
+        "published_at": "2026-12-01T04:55:10Z",
         "tier": 4,
         "weight": 3.0,
         "provider": "Lloyd's List hot topic",
@@ -883,44 +916,10 @@
       },
       {
         "kind": "ACCESS_RESTRICTED",
-        "title": "US military fires on Chinese-controlled bulker accused of blockade running - TradeWinds News",
-        "source": "TradeWinds",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2ZOSU54ZGpIN0VNRnN4Tms2VXNCN3lTS2JIeFpWbUgwcVFQdlN5RG84OGdKRmRmQTJFMlpPU3ByVWN4dU0xWXZsWmVISDItUTYtckxFM0NpVmZ5UmxXb1dFb0UwaFU0emFoVmwzMkxlb2JDVW96RTBXTHg1bl9xZ3JpUERpdjJpU3ZzdjdfMTBvRlBMaU9kUzlzVnpRU0FKczFyQzdGM0J5blVuTXJZdTR6QTNUbVZwYW1DSEdLWXp2V2tJNS1N",
-        "published_at": "2026-11-27T18:37:28Z",
-        "tier": 4,
-        "weight": 3.8,
-        "provider": "Google News RSS",
-        "details": "",
-        "traffic_ratio": null,
-        "traffic_count": null,
-        "traffic_average": null,
-        "effective_weight": 2.964,
-        "kind_label_es": "Acceso restringido",
-        "kind_label_en": "Restricted access"
-      },
-      {
-        "kind": "RISK_SEVERE",
-        "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims - CNBC",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJfbC1GLXJiWGxuWS15c0hGcTZiNGpkdDFERDgyRUctT2k2T0xQVjg3NWhsREl0Tjl2OGhCaERFYVdmNE9WVlFFUi1pYlhNQXhYeFZjMWVoaEkyS1U0Y2NiX2hKTnVOaXJPUkpaYjNPSC1zSlowd0tIcXRDX2YyUG1ZSk3SAYoBQVVfeXFMTjBTcUtiMng3STQtT2tHQ2VvenRseDJ4VC1XcmttSXh3Ny1JaEtycDNtSmhRMzRHQk9UUk13UXltT0ZFLWJFWE1YenJPaXMya2RMMGdMWk56dTl0dGJhWDdEWFpUa0JzYmMwSkpBVi1YUndFd19EMUJHOU1CWEVyVHRHS2JaVjhFRXlB",
-        "published_at": "2026-11-30T02:18:00Z",
-        "tier": 2,
-        "weight": 2.5,
-        "provider": "legacy-engine",
-        "details": "",
-        "traffic_ratio": null,
-        "traffic_count": null,
-        "traffic_average": null,
-        "effective_weight": 2.5,
-        "kind_label_es": "Riesgo severo",
-        "kind_label_en": "Severe risk"
-      },
-      {
-        "kind": "RISK_SEVERE",
-        "title": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
+        "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB",
-        "published_at": "2026-11-26T20:56:47Z",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc",
+        "published_at": "2026-11-27T20:06:57Z",
         "tier": 4,
         "weight": 4.0,
         "provider": "Google News RSS",
@@ -929,8 +928,8 @@
         "traffic_count": null,
         "traffic_average": null,
         "effective_weight": 2.48,
-        "kind_label_es": "Riesgo severo",
-        "kind_label_en": "Severe risk"
+        "kind_label_es": "Acceso restringido",
+        "kind_label_en": "Restricted access"
       },
       {
         "kind": "RISK_SEVERE",
@@ -952,42 +951,42 @@
     ],
     "event_ids": [
       "evt_2708fe5eb7696110",
-      "evt_71ff0905a8d7ad85",
+      "evt_280309a6d9b01aa6",
+      "evt_219f46ca7e32cbe9",
+      "evt_bd9092ab57f340cc",
+      "evt_e1a90905cdb995e7",
+      "evt_6a6442be7e46db40",
+      "evt_d83d8d5489a6f62a",
+      "evt_6426b54be9bc45a1",
+      "evt_9e541c5480aca0b7",
+      "evt_8f1350112362f56b",
+      "evt_2470f8781c7ac03b",
+      "evt_666e168dcb561ad5",
+      "evt_566c4c3d411c5147",
+      "evt_c15dc97217e86a1d",
+      "evt_88d2a1d22e375421",
       "evt_08ccb6d981115ed8",
+      "evt_568c839cde86bceb",
       "evt_b5f7dd714eaefa33",
       "evt_f5c29686777dbc1f",
-      "evt_1f8bba7956b30ef3",
-      "evt_4c14c45361bd62f9",
-      "evt_4e8fb43114aacdc4",
-      "evt_1da05192f30b19db",
-      "evt_b397728047f90bd6",
-      "evt_57a0a877a4f1bd34",
-      "evt_33cccd5ede843f0f",
-      "evt_1e5a94abfc2b8d46",
-      "evt_e6a06c721b4fc458",
-      "evt_cc8986fdae4d9118",
-      "evt_05d20ce1e6174b83",
-      "evt_aebfa2ad60180821",
-      "evt_b1baca895e92a98a",
-      "evt_bd9092ab57f340cc",
-      "evt_169f30e0a4f7e8ff"
+      "evt_52432dc93aa9217c"
     ],
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 1,
       "CONFLICTING": 1,
       "DECLARATION_ONLY": 4,
-      "SINGLE_SOURCE": 37,
-      "UNCONFIRMED": 37,
+      "SINGLE_SOURCE": 36,
+      "UNCONFIRMED": 38,
       "TOTAL": 83
     },
     "diagnostics": {
-      "signals_considered": 151,
+      "signals_considered": 149,
       "provider_errors": [],
       "offline": false,
       "baseline_vessels_per_day": 138.0,
       "event_count": 83,
-      "article_count_after_deduplication": 196,
+      "article_count_after_deduplication": 189,
       "model_note_es": "La clasificación pública prioriza pruebas de tránsito real. Una declaración política de cierre no invalida un tránsito comercial confirmado.",
       "model_note_en": "The public assessment prioritises evidence of actual transit. A political closure declaration does not override confirmed commercial passage."
     }
@@ -999,6 +998,6 @@
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
     "confidence": "ALTA",
-    "generated_at": "2026-11-30T14:17:39Z"
+    "generated_at": "2026-12-01T04:55:10Z"
   }
 }

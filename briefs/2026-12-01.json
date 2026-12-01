@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T02:35:54Z",
-  "source_checked_at": "2026-11-30T14:17:39Z",
-  "assessment_id": "9fc21de02249fff74e07b490",
+  "generated_at": "2026-12-01T04:55:19Z",
+  "source_checked_at": "2026-12-01T04:55:10Z",
+  "assessment_id": "ea8c31b42aefda093b1842de",
   "canonical_assessment": {
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "confidence": "ALTA",
-    "generated_at": "2026-11-30T14:17:39Z",
+    "generated_at": "2026-12-01T04:55:10Z",
     "dimensions": {
       "passage": "PASSAGE_CONFIRMED",
       "traffic": "REDUCED",
@@ -29,19 +29,17 @@
     "en": "High"
   },
   "verification_ok": true,
-  "stale": true,
+  "stale": false,
   "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
   "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
   "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
   "change_en": "No material change in classification since the previous brief.",
   "risks_es": [
     "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
-    "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
     "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
   ],
   "risks_en": [
     "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
-    "Data are marked as stale and should not be used as operational confirmation.",
     "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
   ],
   "watchlist_es": [
@@ -60,8 +58,24 @@
       "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
       "source_name": "Lloyd's List",
       "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-      "published_at": "2026-11-30T14:17:39Z",
+      "published_at": "2026-12-01T04:55:10Z",
       "official": false
+    },
+    {
+      "signal": "TRANSIT_CONFIRMED",
+      "title": "Hormuz LNG transits hit wartime high as shuttle fleet restores flows - Lloyd's List",
+      "source_name": "Lloyd's List",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0pQOTNPeTJmY0ZWLXJRMzRwQmwyUmFaZXRwaVVxUzJ2RzhaU2JxWmUwdVdETXZvQmg5WG84SzNuZk1xRHNzZHpNQy0yR1Vla2xma3NYQTUyaUJHTDJVSlRwbkVnM0FxR0pobmVSRWU3VzFOZjdYazdHWDhvRHFfS2N6VmVTQTNFMDQ0M2x2N1BRTTI1VmNrOUZld19WNkNBZzJwX0FXZkc",
+      "published_at": "2026-11-30T16:01:02Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Iranian sea drone tries to lay mines in Strait of Hormuz; US takes it out - Baltimore Sun",
+      "source_name": "Baltimore Sun",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkRaVHZWWjhlXzNDT2sxNF90VjFWMlpURkVjdldQaDBGZHltV0NSbUFfd19LLWF5R2oySFhuaGVrbWRIWmNFSnBaVnFzQUUwcThWSzI5MVF3Q1dDdmtjdHhIYVRUbERsVm1rRUVsV3hTb0R0eS00Q2plRzFteFlZdTdNaVFVc1poUWJuNWFfUlNIa2dYcV9IRkNyZHg2d0NzY3dOc2hLTXlGVnhuVC1QNUhERQ",
+      "published_at": "2026-11-30T15:03:51Z",
+      "official": true
     },
     {
       "signal": "RISK_SEVERE",
@@ -73,30 +87,14 @@
     },
     {
       "signal": "RISK_SEVERE",
-      "title": "Jordanians mourn sailor killed in Strait of Hormuz attack - Reuters",
-      "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45bm9yRmotQmtrN0w1SlFyU3lWcGZycDJvdDA3dll6aDdJS01FZ21tS3ZsdE9mRmJ1TUZmRUJZQzA0YUlHcjdjenVocUc2UmQtcVBaSzNjVndIZ2RJZlphb2M5bmU2QTQ",
-      "published_at": "2026-11-30T09:17:53Z",
-      "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz - U.S. Central Command (.mil)",
-      "source_name": "U.S. CENTCOM",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2JSdVZhVXUwOXNzckV2THdLeEd5UjJvUHlxVTM1a3R4RWRGSFJIN0hQMmFkdHY0ZU5jY1NTVDM3SHNFeDQyZGVldUliNkRJUDhDb1pOblhPQlEteFFqZnRCSFFTZVV4bUNQZEVpMHFXaGJRM0Y3ZVY2SnoxankxbVVpMFZmejEtTWUwckFPbUdIZlJFeXZCZlE0OFNUWEZITGl6emhUM1M5ZlBaRHdqMG9xbW9uYlZpdXFGYnhMV3NWckpvSlFwUGd2SkpvT0FYSEc5b1M1WWRnZw",
-      "published_at": "2026-11-30T02:28:37Z",
-      "official": true
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims - CNBC",
-      "source_name": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJfbC1GLXJiWGxuWS15c0hGcTZiNGpkdDFERDgyRUctT2k2T0xQVjg3NWhsREl0Tjl2OGhCaERFYVdmNE9WVlFFUi1pYlhNQXhYeFZjMWVoaEkyS1U0Y2NiX2hKTnVOaXJPUkpaYjNPSC1zSlowd0tIcXRDX2YyUG1ZSk3SAYoBQVVfeXFMTjBTcUtiMng3STQtT2tHQ2VvenRseDJ4VC1XcmttSXh3Ny1JaEtycDNtSmhRMzRHQk9UUk13UXltT0ZFLWJFWE1YenJPaXMya2RMMGdMWk56dTl0dGJhWDdEWFpUa0JzYmMwSkpBVi1YUndFd19EMUJHOU1CWEVyVHRHS2JaVjhFRXlB",
-      "published_at": "2026-11-30T02:18:00Z",
+      "title": "US says it takes out Iranian sea drone laying mines in the Strait of Hormuz - TradeWinds News",
+      "source_name": "TradeWinds",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmVkOEZRMjNSMWppSDUwNlFySFVUOHNkTU5NemNaeGZkUFpSQW1sUF90QXZmRzREeWJhLVNsczU5SWNDNnUteHhRQkJCeFFPbWZZdTJ1cWxYUm82cG9nZnRSS0gzQjhjVFlQT040SE9YY2FWQmhMQ0RITFVWTEplbkR1S19jc21TbTJxOVNOVXZ2VlZTTDhjN0Zia1VyLXQ3VUNIMkpjTjZKbWZBRE11Nl9ZbWotenRVbXYwQURabTdEbVNaNTIxNQ",
+      "published_at": "2026-11-30T09:32:35Z",
       "official": false
     }
   ],
   "last_valid_confirmation": null,
   "publish_recommended": false,
-  "material_hash": "698c313a53ea68b1"
+  "material_hash": "7e9c3f9fdea493ab"
 }
