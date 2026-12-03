@@ -1,12 +1,12 @@
 {
   "version": 11,
-  "generated_at": "2026-12-02T10:59:10Z",
+  "generated_at": "2026-12-03T08:18:43Z",
   "ok": true,
-  "date": "2026-12-02",
-  "material_score": 12,
+  "date": "2026-12-03",
+  "material_score": 4,
   "material_archive": true,
-  "news_considered": 16,
-  "new_articles": 16,
+  "news_considered": 24,
+  "new_articles": 19,
   "source_brands": 7,
   "fetch_errors": [],
   "operational_intelligence_used": true,
@@ -14,120 +14,40 @@
   "editor_assistant_status": "partial-fallback",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "601ca2829ec4f232b49bd05783df01de99d3e161137a133476d9134639984571",
+    "factual_packet_sha256": "20624438b38b132b700f86b1d191d0b58f0d3e53d56262ddb616ef5dd8fc5a72",
     "provider": "gemini",
     "status": "partial-fallback",
     "attempts": [
       {
         "provider": "gemini",
         "model": "gemini-3.5-flash-lite"
-      },
-      {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash-lite"
       }
     ],
     "validation_diagnostics": {
-      "language": "en",
-      "reason": "unseen-entity",
-      "value": "on december"
+      "language": "es",
+      "reason": "section-headline-grounding"
     },
     "field_fallbacks": [
-      "en.deck",
+      "es.sections.0.paragraph",
+      "es.sections.2.paragraph",
       "en.sections.0.paragraph",
       "en.sections.1.paragraph"
     ],
     "full_output_validated": true,
-    "initial_field_fallbacks": [
-      "es.meaning.0",
-      "es.sections.0.paragraph",
-      "es.sections.1.paragraph",
-      "en.deck",
-      "en.sections.0.paragraph",
-      "en.sections.1.paragraph"
-    ],
-    "initial_validation_diagnostics": {
-      "language": "es",
-      "reason": "unseen-date"
-    },
-    "style_revision": {
-      "attempted": true,
-      "adopted": true,
-      "initial_quality": {
-        "es": {
-          "word_count": 367,
-          "template_similarity": 0.915,
-          "repeated_sentence_pairs": [],
-          "flags": [
-            "near_identical_to_local_template"
-          ],
-          "style_penalty": 3,
-          "blocking_flags": [
-            "near_identical_to_local_template"
-          ],
-          "style_checks_passed": false,
-          "human_editorial_assessment_required": true
-        },
-        "en": {
-          "word_count": 317,
-          "template_similarity": 1.0,
-          "repeated_sentence_pairs": [],
-          "flags": [
-            "near_identical_to_local_template",
-            "unchanged_deck"
-          ],
-          "style_penalty": 6,
-          "blocking_flags": [
-            "near_identical_to_local_template",
-            "unchanged_deck"
-          ],
-          "style_checks_passed": false,
-          "human_editorial_assessment_required": true
-        }
-      },
-      "candidate_quality": {
-        "es": {
-          "word_count": 336,
-          "template_similarity": 0.725,
-          "repeated_sentence_pairs": [],
-          "flags": [],
-          "style_penalty": 0,
-          "blocking_flags": [],
-          "style_checks_passed": true,
-          "human_editorial_assessment_required": true
-        },
-        "en": {
-          "word_count": 317,
-          "template_similarity": 1.0,
-          "repeated_sentence_pairs": [],
-          "flags": [
-            "near_identical_to_local_template",
-            "unchanged_deck"
-          ],
-          "style_penalty": 6,
-          "blocking_flags": [
-            "near_identical_to_local_template",
-            "unchanged_deck"
-          ],
-          "style_checks_passed": false,
-          "human_editorial_assessment_required": true
-        }
-      },
-      "valid_against_original_packet": true,
-      "same_factual_packet": true
-    },
-    "factual_packet_hash": "601ca2829ec4f232b49bd05783df01de99d3e161137a133476d9134639984571",
+    "factual_packet_hash": "20624438b38b132b700f86b1d191d0b58f0d3e53d56262ddb616ef5dd8fc5a72",
     "event_ids": [
-      "evt_2708fe5eb7696110",
-      "evt_6aa7fef1857422b9",
-      "evt_680d33f1d2274ce9",
+      "evt_1f8bba7956b30ef3",
       "evt_88a339a900906418",
-      "evt_de4f8aaa7b10c921",
-      "evt_33cccd5ede843f0f",
+      "evt_fa3393086fa476af",
+      "evt_74d18824d1123bc3",
+      "evt_a6b1c88a4f6d7ee5",
+      "evt_6aa7fef1857422b9",
+      "evt_7c92d483d7667b00",
+      "evt_9abedccc87f22fb3",
       "evt_f5c29686777dbc1f",
+      "evt_33cccd5ede843f0f",
       "evt_1e5a94abfc2b8d46",
       "evt_25d1e6bd12b3df00",
-      "evt_561efd481d6df573",
       "evt_c6824186fdca2f62",
       "evt_8e1a2fa0f90424f7",
       "evt_2d2d49ceb82fd0e4",
@@ -135,9 +55,7 @@
       "evt_36d055168e70beae",
       "evt_b0eb4d361103f986",
       "evt_b43ebebc332ac5d4",
-      "evt_c2593982703da045",
-      "evt_1c206a3cda12f9fb",
-      "evt_4a173fdb6c860889"
+      "evt_c2593982703da045"
     ],
     "source_ids": [
       "aljazeera",
@@ -145,6 +63,7 @@
       "centcom",
       "cnbc",
       "lloyds_list",
+      "marinelink",
       "reuters",
       "tradewinds",
       "unknown"
@@ -153,17 +72,17 @@
       "CONFIRMED_MULTI_SOURCE": 4,
       "CONFIRMED_PRIMARY": 1,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 5,
-      "SINGLE_SOURCE": 32,
-      "UNCONFIRMED": 33,
-      "TOTAL": 75
+      "DECLARATION_ONLY": 3,
+      "SINGLE_SOURCE": 31,
+      "UNCONFIRMED": 34,
+      "TOTAL": 73
     },
-    "timestamp": "2026-12-02T10:59:10Z",
+    "timestamp": "2026-12-03T08:18:43Z",
     "fallback_used": true,
     "editorial_quality": {
       "es": {
-        "word_count": 336,
-        "template_similarity": 0.725,
+        "word_count": 413,
+        "template_similarity": 0.729,
         "repeated_sentence_pairs": [],
         "flags": [],
         "style_penalty": 0,
@@ -172,19 +91,13 @@
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 317,
-        "template_similarity": 1.0,
+        "word_count": 327,
+        "template_similarity": 0.74,
         "repeated_sentence_pairs": [],
-        "flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
-        ],
-        "style_penalty": 6,
-        "blocking_flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
-        ],
-        "style_checks_passed": false,
+        "flags": [],
+        "style_penalty": 0,
+        "blocking_flags": [],
+        "style_checks_passed": true,
         "human_editorial_assessment_required": true
       }
     }
