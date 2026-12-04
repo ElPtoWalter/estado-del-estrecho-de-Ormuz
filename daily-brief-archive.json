@@ -2,14 +2,14 @@
   {
     "schema_version": 2,
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T06:23:05Z",
-    "source_checked_at": "2026-12-03T21:44:27Z",
-    "assessment_id": "4dc7e9969da3684e7947b013",
+    "generated_at": "2026-12-04T11:13:12Z",
+    "source_checked_at": "2026-12-04T11:13:03Z",
+    "assessment_id": "02f430bdee9f0c31c9e8c55c",
     "canonical_assessment": {
       "state": "OPEN_SEVERELY_RESTRICTED",
       "family": "OPEN",
       "confidence": "MEDIA",
-      "generated_at": "2026-12-03T21:44:27Z",
+      "generated_at": "2026-12-04T11:13:03Z",
       "dimensions": {
         "passage": "PASSAGE_CONFIRMED",
         "traffic": "REDUCED",
@@ -30,19 +30,17 @@
       "en": "Medium"
     },
     "verification_ok": true,
-    "stale": true,
+    "stale": false,
     "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
     "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
     "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
     "change_en": "No material change in classification since the previous brief.",
     "risks_es": [
       "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
-      "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
       "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
     ],
     "risks_en": [
       "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
-      "Data are marked as stale and should not be used as operational confirmation.",
       "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
     ],
     "watchlist_es": [
@@ -57,6 +55,22 @@
     ],
     "evidence": [
       {
+        "signal": "TRAFFIC_REDUCED",
+        "title": "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
+        "source_name": "Reuters",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu",
+        "published_at": "2026-12-04T10:31:32Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "UN maritime security debate exposes deep divisions over attacks on seafarers - Lloyd's List",
+        "source_name": "Lloyd's List",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnJmcmtFbjlrVDhrWUZNN0R5RDJTQThJS1ZkWGtMQ3BCZXllc3ZoVnRxb0VwckFpYVd4Qi1vSnE0bFZVV2VOLVJNRHN4S05OS1dLdkdZLUVaNGg5UjNfNXJPdklORi1aTFVxSUJoM0FTN2NIUTE4X0ZMNTUtZEFiSVhqY0xwcEJ4Qjg4WGNWTE9lRGI4WWhveFI5emRZS1F6ZE1QT0RDTVB5b0liRzMzTndKbw",
+        "published_at": "2026-12-04T07:02:31Z",
+        "official": false
+      },
+      {
         "signal": "RISK_SEVERE",
         "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
         "source_name": "Reuters",
@@ -66,40 +80,24 @@
       },
       {
         "signal": "RISK_SEVERE",
-        "title": "Middle East Gulf attacks top 150 following latest strike on LNG carrier - Lloyd's List",
-        "source_name": "Lloyd's List",
-        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbE5ZQlV1WGZBaFRFT2pVQnhxRUxRZDY4ckhydDNzc2V1Nk1fWXhXVjRSUFZidFJsWkk2a0R6TGdLLUdCaXowSWVaNXBmT3BlSE85R3owRWF1bEdEcldPWEJXNEhLTmVJMDA0NDNROUtkQXY1NGlrWVhwR0tJbl9iVDdydDRTVG1SbEpvQWN0R19jNUtLak9xUU14QW4",
-        "published_at": "2026-12-03T12:30:44Z",
-        "official": false
-      },
-      {
-        "signal": "RISK_SEVERE",
-        "title": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters",
+        "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz - Reuters",
         "source_name": "Reuters",
-        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw",
-        "published_at": "2026-12-02T18:37:36Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9KVUw3aTllT1dpMmo3N0V4bHZxdTN3S3lZREVKLWJlb2I3MjJQU1NWa1FBU3ZaWGhyYllkWTlsd2RfZGloQnozLURiOWtIZmkzTkRackZmeE5YdUVJQnRHeC1rQVZIVWtRQzU2LVdmbzJsVlYyNjI3NnZFa2ljVVFIWlpTdkNydUROakMtSUxyN2t1QU9LUmwtZGJsUTZxX0hpLVktdGRrdl9kUXFKNzRVX2ZobUJjSWc",
+        "published_at": "2026-12-03T11:18:05Z",
         "official": false
       },
       {
         "signal": "RISK_SEVERE",
-        "title": "GasLog LNG carrier ‘targeted in a projectile attack’ in Strait of Hormuz - TradeWinds News",
-        "source_name": "TradeWinds",
-        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjJjNjRkM1F5OTZ0WTk0b21DYUE1OWQyZmg4Q25GeHRVRTA4QVVYd1FjdE9WQmtKV2R4Z1N5OXBvbXJjSk1nM1hGZDRkWFAwTm1iclp6TkJRejMydlhzZ2c1aEJhYVBpcHpyaUduQzF3bHhsdDNZRElZd1hLaVlRUzJTazJ6ODJmNWw0UUFYSFd3a1FyZWFKLXo5TGl3bzF1cFhGR1IyOUdTQXMzcnExcWh6OEpGd2ZGWGJOZw",
-        "published_at": "2026-12-02T14:37:01Z",
-        "official": false
-      },
-      {
-        "signal": "RISK_SEVERE",
-        "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
+        "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters",
         "source_name": "Reuters",
-        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8",
-        "published_at": "2026-12-02T13:33:59Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw",
+        "published_at": "2026-12-02T20:42:19Z",
         "official": false
       }
     ],
     "last_valid_confirmation": null,
     "publish_recommended": false,
-    "material_hash": "52590eb4f96afa10"
+    "material_hash": "9e7ac51d82db4850"
   },
   {
     "schema_version": 2,
