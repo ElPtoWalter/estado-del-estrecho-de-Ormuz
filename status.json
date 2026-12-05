@@ -4,9 +4,9 @@
   "operational_status": "HIGH_RISK_UNCONFIRMED",
   "operational_label_es": "Riesgo elevado, estado no confirmado",
   "operational_label_en": "High risk, status unconfirmed",
-  "confidence": "ALTA",
-  "checked_at": "2026-12-05T02:36:50Z",
-  "last_success_at": "2026-12-05T02:36:50Z",
+  "confidence": "MEDIA",
+  "checked_at": "2026-12-05T11:07:00Z",
+  "last_success_at": "2026-12-05T11:07:00Z",
   "last_change_at": "2026-10-18T17:29:40Z",
   "verification_ok": true,
   "stale": false,
@@ -16,14 +16,14 @@
   "evidence": [
     {
       "signal": "RISK_RESTRICTION",
-      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg.com",
+      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg",
       "source_name": "Bloomberg",
       "source_id": "bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ",
       "published_at": "2026-12-04T16:45:48Z",
       "tier": 3,
       "official": false,
-      "observed_at": "2026-12-05T02:36:50Z"
+      "observed_at": "2026-12-05T11:07:00Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -34,18 +34,7 @@
       "published_at": "2026-12-04T12:05:38Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-12-05T02:36:50Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
-      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone - U.S. Central Command (.mil)",
-      "source_name": "U.S. CENTCOM",
-      "source_id": "centcom",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHRYeGlLWFJZRHQza25DRmZhYlhoaDhNU1BuMnJBM0VFM2VwdjZhYUY1aGJrek9JNXRSd192TmFfMVNRaXpremtZTFlPRUVCcHR6REk2bU9aMU9ZdWR2MW1kemhrOTlyNjlQTERXZjkxMVRHWVU3eko0YURQMlJXNF9aRU5rM05SV3ZtUEx3VllpNlhQdlpyTHUtMVNvamxzRDNaWVEwSDE3U3J5dWpLY0N2QUZweTg",
-      "published_at": "2026-12-04T00:00:00Z",
-      "tier": 5,
-      "official": true,
-      "observed_at": "2026-12-05T02:36:50Z"
+      "observed_at": "2026-12-05T11:07:00Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -56,39 +45,40 @@
       "published_at": "2026-12-02T13:33:59Z",
       "tier": 4,
       "official": false,
-      "observed_at": "2026-12-05T02:36:50Z"
+      "observed_at": "2026-12-05T11:07:00Z"
     }
   ],
   "diagnostics": {
     "providers_ok": [
       "Official maritime web search",
-      "GDELT",
       "Google News RSS"
     ],
-    "providers_failed": [],
+    "providers_failed": [
+      "GDELT: HTTPError: HTTP Error 429: Too Many Requests"
+    ],
     "scores": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 11.39
+      "risk": 6.95
     },
     "independent_sources": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 4
+      "risk": 3
     },
-    "articles_considered": 32,
-    "signals_considered": 10,
-    "current_cycle_evidence": 4,
+    "articles_considered": 28,
+    "signals_considered": 9,
+    "current_cycle_evidence": 3,
     "evidence_display_mode": "current",
-    "evidence_archive_size": 50,
+    "evidence_archive_size": 49,
     "evidence_archive_days": 14
   },
   "evidence_context": {
     "mode": "current",
     "as_of": "2026-12-04T16:45:48Z",
-    "current_cycle_count": 4,
+    "current_cycle_count": 3,
     "heading_es": "Evidencias de esta comprobación",
     "heading_en": "Evidence from this check",
     "description_es": "Señales publicables encontradas en el ciclo más reciente.",
@@ -97,14 +87,14 @@
   "evidence_archive": [
     {
       "signal": "RISK_RESTRICTION",
-      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg.com",
+      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg",
       "source_name": "Bloomberg",
       "source_id": "bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ",
       "published_at": "2026-12-04T16:45:48Z",
       "tier": 3,
       "official": false,
-      "observed_at": "2026-12-05T02:36:50Z"
+      "observed_at": "2026-12-05T11:07:00Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -115,7 +105,7 @@
       "published_at": "2026-12-04T12:05:38Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-12-05T02:36:50Z"
+      "observed_at": "2026-12-05T11:07:00Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -203,7 +193,7 @@
       "published_at": "2026-12-02T13:33:59Z",
       "tier": 4,
       "official": false,
-      "observed_at": "2026-12-05T02:36:50Z"
+      "observed_at": "2026-12-05T11:07:00Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -633,31 +623,20 @@
       "tier": 2,
       "official": false,
       "observed_at": "2026-11-22T23:45:15Z"
-    },
-    {
-      "signal": "RISK_RESTRICTION",
-      "title": "Swimmer braves tanker attacks to expose Hormuz contamination - Al Jazeera",
-      "source_name": "Al Jazeera",
-      "source_id": "aljazeera",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1N2Q090akpzNkl2d3NoWjl1QkVoN2JYd0FUSWJtdEZaa0NGUFVEZlc2RWdhVS12NDJpT1JGbkJ4U2pkVFBFaFFRTGJZV3d2d05oTlp3SFROWHB5S3lGVUFDWXR5cFY0QURBRHU0Mml4V1JkWFEwTnNxMS1fUmw2OXRYMktHOTBuWTRQWGhnOHRnbXNOSGYtU3Z2ajVDakdBNmRJTDNMOUhIYUFkUERka3Fn0gG3AUFVX3lxTE9TVXRfSG9SajJfd2xmQXh0Q0xtS3VnSmoxMjU4RlFOTDF4Y3cwM1JHdHl2Vlh6eUJQQThEVUU5WVNmWGYwUmdaU0VDaUE2T3N0T0RfUHZfZmtKdjJ1NFVGQ082VU1EN3hMclloVEthNExrOG9KbEdOVHBMbFBTMG5mT0gzX2R0OUtaZ1Y5a3N6NUVqRFppUHp6eWdRVi1yb1RDMWxDZkhvYVJ2UDZyWjhvUXRETkJNNA",
-      "published_at": "2026-11-21T08:46:44Z",
-      "tier": 2,
-      "official": false,
-      "observed_at": "2026-11-22T10:11:34Z"
     }
   ],
   "legacy_engine_role": "internal_diagnostic",
   "operational_intelligence": {
     "version": 7,
-    "generated_at": "2026-12-05T02:37:26Z",
-    "verified_at": "2026-12-05T02:37:26Z",
+    "generated_at": "2026-12-05T11:07:41Z",
+    "verified_at": "2026-12-05T11:07:41Z",
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
     "operational_label_es": "Hay paso físico, pero el flujo está severamente degradado",
     "operational_label_en": "Physical passage exists, but flows are severely degraded",
-    "confidence": "ALTA",
+    "confidence": "MEDIA",
     "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
     "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
     "dimensions": {
@@ -684,47 +663,30 @@
     "traffic_ratio_estimate": null,
     "traffic_snapshot": null,
     "scores": {
-      "passage": 5.942,
-      "closure": 1.5,
+      "passage": 5.304,
+      "closure": 0,
       "traffic_reduction": 0,
-      "access_restriction": 19.81,
-      "risk": 139.444
+      "access_restriction": 16.97,
+      "risk": 119.864
     },
     "source_counts": {
-      "passage": 5,
-      "closure": 1,
-      "primary_sources": 4
+      "passage": 4,
+      "closure": 0,
+      "primary_sources": 3
     },
     "latest_confirmed_transit_at": "2026-12-04T12:03:13Z",
     "legacy_engine": {
       "status": "INCIERTO",
       "operational_status": "HIGH_RISK_UNCONFIRMED",
-      "confidence": "ALTA"
+      "confidence": "MEDIA"
     },
     "evidence": [
-      {
-        "kind": "RISK_SEVERE",
-        "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone - U.S. Central Command (.mil)",
-        "source": "U.S. CENTCOM",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHRYeGlLWFJZRHQza25DRmZhYlhoaDhNU1BuMnJBM0VFM2VwdjZhYUY1aGJrek9JNXRSd192TmFfMVNRaXpremtZTFlPRUVCcHR6REk2bU9aMU9ZdWR2MW1kemhrOTlyNjlQTERXZjkxMVRHWVU3eko0YURQMlJXNF9aRU5rM05SV3ZtUEx3VllpNlhQdlpyTHUtMVNvamxzRDNaWVEwSDE3U3J5dWpLY0N2QUZweTg",
-        "published_at": "2026-12-04T00:00:00Z",
-        "tier": 5,
-        "weight": 4.8,
-        "provider": "legacy-engine",
-        "details": "",
-        "traffic_ratio": null,
-        "traffic_count": null,
-        "traffic_average": null,
-        "effective_weight": 4.32,
-        "kind_label_es": "Riesgo severo",
-        "kind_label_en": "Severe risk"
-      },
       {
         "kind": "RISK_SEVERE",
         "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx",
-        "published_at": "2026-12-03T20:39:48Z",
+        "published_at": "2026-12-03T20:48:56Z",
         "tier": 4,
         "weight": 4.0,
         "provider": "Google News RSS",
@@ -755,7 +717,7 @@
       },
       {
         "kind": "RISK_SEVERE",
-        "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg.com",
+        "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg",
         "source": "Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ",
         "published_at": "2026-12-04T16:45:48Z",
@@ -837,46 +799,63 @@
         "effective_weight": 3.12,
         "kind_label_es": "Riesgo severo",
         "kind_label_en": "Severe risk"
+      },
+      {
+        "kind": "RISK_SEVERE",
+        "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+        "source": "Lloyd's List",
+        "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+        "published_at": "2026-12-05T11:07:41Z",
+        "tier": 4,
+        "weight": 3.0,
+        "provider": "Lloyd's List hot topic",
+        "details": "",
+        "traffic_ratio": null,
+        "traffic_count": null,
+        "traffic_average": null,
+        "effective_weight": 3.0,
+        "kind_label_es": "Riesgo severo",
+        "kind_label_en": "Severe risk"
       }
     ],
     "event_ids": [
       "evt_0b074f2cec75e3f5",
-      "evt_26d020390a10fb9f",
+      "evt_5ec636f0e24ecca8",
+      "evt_903a08c473141728",
+      "evt_2953d78379c1610b",
+      "evt_bd9092ab57f340cc",
       "evt_6cb8db91ef81af96",
-      "evt_89faa27ce9a20f03",
-      "evt_6f0e4d4811d82a72",
-      "evt_2d6a4b75db7f9d95",
+      "evt_4fc9a9e5ceaa3dbd",
+      "evt_679a75ebd9f938bf",
       "evt_266af45ea3d6c771",
+      "evt_6f0e4d4811d82a72",
       "evt_6f0fff277c830b70",
-      "evt_88798f61ef3733fb",
-      "evt_f1e33ead25d1f0b7",
+      "evt_e7c3f8d46694d591",
+      "evt_536152fda7e24992",
       "evt_a1e2678de438a595",
       "evt_e76cb7fcc2dd7e10",
-      "evt_e7c3f8d46694d591",
+      "evt_88798f61ef3733fb",
       "evt_90318ab044e3daa6",
+      "evt_445483e8e27880e5",
       "evt_22e723ae7fc3e556",
-      "evt_b756c744739eeb9d",
-      "evt_8ad678ec1f21d6b5",
-      "evt_a6f1ce4e78561947",
-      "evt_48b061b09158eb99",
-      "evt_ee25817a7b6ad416"
+      "evt_2d6a4b75db7f9d95"
     ],
     "verification_summary": {
-      "CONFIRMED_MULTI_SOURCE": 3,
+      "CONFIRMED_MULTI_SOURCE": 4,
       "CONFIRMED_PRIMARY": 2,
-      "CONFLICTING": 1,
+      "CONFLICTING": 0,
       "DECLARATION_ONLY": 4,
-      "SINGLE_SOURCE": 30,
-      "UNCONFIRMED": 30,
-      "TOTAL": 70
+      "SINGLE_SOURCE": 27,
+      "UNCONFIRMED": 29,
+      "TOTAL": 66
     },
     "diagnostics": {
-      "signals_considered": 151,
+      "signals_considered": 129,
       "provider_errors": [],
       "offline": false,
       "baseline_vessels_per_day": 138.0,
-      "event_count": 70,
-      "article_count_after_deduplication": 173,
+      "event_count": 66,
+      "article_count_after_deduplication": 159,
       "model_note_es": "La clasificación pública prioriza pruebas de tránsito real. Una declaración política de cierre no invalida un tránsito comercial confirmado.",
       "model_note_en": "The public assessment prioritises evidence of actual transit. A political closure declaration does not override confirmed commercial passage."
     }
@@ -887,7 +866,7 @@
     "family": "OPEN",
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
-    "confidence": "ALTA",
-    "generated_at": "2026-12-05T02:37:26Z"
+    "confidence": "MEDIA",
+    "generated_at": "2026-12-05T11:07:41Z"
   }
 }

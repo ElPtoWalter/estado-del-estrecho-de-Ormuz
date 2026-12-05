@@ -2,14 +2,14 @@
   {
     "schema_version": 2,
     "date": "2026-12-05",
-    "generated_at": "2026-12-05T02:37:33Z",
-    "source_checked_at": "2026-12-05T02:37:26Z",
-    "assessment_id": "deea80c2740f0ede051166e1",
+    "generated_at": "2026-12-05T11:07:48Z",
+    "source_checked_at": "2026-12-05T11:07:41Z",
+    "assessment_id": "15cb360b0e9667168529963e",
     "canonical_assessment": {
       "state": "OPEN_SEVERELY_RESTRICTED",
       "family": "OPEN",
-      "confidence": "ALTA",
-      "generated_at": "2026-12-05T02:37:26Z",
+      "confidence": "MEDIA",
+      "generated_at": "2026-12-05T11:07:41Z",
       "dimensions": {
         "passage": "PASSAGE_CONFIRMED",
         "traffic": "REDUCED",
@@ -24,17 +24,17 @@
     "operational_status": "OPEN_RESTRICTED",
     "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
-    "confidence": "ALTA",
+    "confidence": "MEDIA",
     "confidence_label": {
-      "es": "Alta",
-      "en": "High"
+      "es": "Media",
+      "en": "Medium"
     },
     "verification_ok": true,
     "stale": false,
     "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
     "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
-    "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
-    "change_en": "No material change in classification since the previous brief.",
+    "change_es": "Comparación con el parte fechado el 2026-12-04: «ABIERTO · TRÁNSITO MUY RESTRINGIDO» frente a «ABIERTO · TRÁNSITO MUY RESTRINGIDO», con sus respectivos niveles de confianza. Estos registros no permiten fechar el cambio marítimo.",
+    "change_en": "Compared with the brief dated 2026-12-04: “OPEN · SEVERELY RESTRICTED TRANSIT” versus “OPEN · SEVERELY RESTRICTED TRANSIT”, each with its own confidence level. These records cannot date a maritime change.",
     "risks_es": [
       "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
       "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
@@ -56,7 +56,15 @@
     "evidence": [
       {
         "signal": "RISK_SEVERE",
-        "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg.com",
+        "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+        "source_name": "Lloyd's List",
+        "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+        "published_at": "2026-12-05T11:07:41Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers - Bloomberg",
         "source_name": "Bloomberg",
         "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ",
         "published_at": "2026-12-04T16:45:48Z",
@@ -72,18 +80,10 @@
       },
       {
         "signal": "RISK_SEVERE",
-        "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone - U.S. Central Command (.mil)",
-        "source_name": "U.S. CENTCOM",
-        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHRYeGlLWFJZRHQza25DRmZhYlhoaDhNU1BuMnJBM0VFM2VwdjZhYUY1aGJrek9JNXRSd192TmFfMVNRaXpremtZTFlPRUVCcHR6REk2bU9aMU9ZdWR2MW1kemhrOTlyNjlQTERXZjkxMVRHWVU3eko0YURQMlJXNF9aRU5rM05SV3ZtUEx3VllpNlhQdlpyTHUtMVNvamxzRDNaWVEwSDE3U3J5dWpLY0N2QUZweTg",
-        "published_at": "2026-12-04T00:00:00Z",
-        "official": true
-      },
-      {
-        "signal": "RISK_SEVERE",
         "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
         "source_name": "Reuters",
         "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx",
-        "published_at": "2026-12-03T20:39:48Z",
+        "published_at": "2026-12-03T20:48:56Z",
         "official": false
       },
       {
@@ -96,8 +96,8 @@
       }
     ],
     "last_valid_confirmation": null,
-    "publish_recommended": false,
-    "material_hash": "7866aa4376be974e"
+    "publish_recommended": true,
+    "material_hash": "84cc5b080cd88c44"
   },
   {
     "schema_version": 2,
