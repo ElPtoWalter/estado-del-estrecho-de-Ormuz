@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T19:28:16Z",
+  "generated_at": "2026-12-06T01:08:19Z",
   "events": [
     {
       "event_id": "evt_0b074f2cec75e3f5",
       "topic": "security",
       "first_seen": "2026-12-03T21:44:27Z",
-      "last_seen": "2026-12-05T19:28:16Z",
+      "last_seen": "2026-12-06T01:08:19Z",
       "headline": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
@@ -30,7 +30,7 @@
           "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
           "title_key": "lloyd s list hormuz crisis monitor reports severe extreme shipping risk",
           "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-          "published_at": "2026-12-05T19:28:16Z",
+          "published_at": "2026-12-06T01:08:19Z",
           "observed_at": "",
           "event_at": null,
           "correction_notice": null,
@@ -161,6 +161,29 @@
             "correction_notice": null
           },
           "human_review_recorded": false
+        },
+        {
+          "id": "ab589c262889d0275207",
+          "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+          "detected_at": "2026-12-06T01:08:19Z",
+          "kind": "CONTENT_UPDATE",
+          "before": {
+            "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-05T19:28:16Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "after": {
+            "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-06T01:08:19Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "human_review_recorded": false
         }
       ],
       "importance": 63,
@@ -168,10 +191,314 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_34771d04fc83db97",
+      "topic": "security",
+      "first_seen": "2026-12-05T21:25:00Z",
+      "last_seen": "2026-12-05T21:25:00Z",
+      "headline": "World news today: US F-16 lost near Hormuz, Pakistan mine attack - DNE Africa",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_65c5f9c2e2bb5528",
+          "title": "World news today: US F-16 lost near Hormuz, Pakistan mine attack - DNE Africa",
+          "title_key": "world news today us f 16 lost near hormuz pakistan mine attack dne africa",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNkN4Nmw4alpaVnpFYklhem1iUWVZenlSLTdIMS14NWY5RkNkYk9GOVg2eV9xdkdublJtV3lwVEozQUVIOTRPenVrZUdlM0FiUUZOcHVsblprdmU0SmM0c250SzBxLWVDYk11dnFMdw",
+          "published_at": "2026-12-05T21:25:00Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_1e648f9048e43cf6",
+      "topic": "security",
+      "first_seen": "2026-12-05T17:30:49Z",
+      "last_seen": "2026-12-05T21:11:35Z",
+      "headline": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_ba6df02d8d41c9e0",
+          "title": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International",
+          "title_key": "live iran fm defends attacks on arab states threatens renewed crackdown at home iran international",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E",
+          "published_at": "2026-12-05T21:11:35Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [
+        {
+          "id": "56efbf828503e2ba8b3a",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E",
+          "detected_at": "2026-12-06T01:08:19Z",
+          "kind": "CONTENT_UPDATE",
+          "before": {
+            "title": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-05T17:30:49Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "after": {
+            "title": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-05T21:11:35Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "human_review_recorded": false
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_52c2d4ae3e4eb70e",
+      "topic": "security",
+      "first_seen": "2026-12-05T20:13:27Z",
+      "last_seen": "2026-12-05T20:13:27Z",
+      "headline": "Saudi Missile Strikes, Hormuz Attacks and Record El Nino Constrain Charter Routing Into 2027 - Avi-Go",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_66d05c5781bf40d8",
+          "title": "Saudi Missile Strikes, Hormuz Attacks and Record El Nino Constrain Charter Routing Into 2027 - Avi-Go",
+          "title_key": "saudi missile strikes hormuz attacks and record el nino constrain charter routing into 2027 avi go",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByS3lGMV8tWDNaSHN4NU1hSW1jZVlTU0ltV0dkNHhhSmNUUGM4SFlyTzBxV0lkaEFMWFVtSFJJblFjR3B3QXZVUm85SzVaa20xSFppNWEzTUNxZkgwd1BuZTUxVGFUbW8wWTdYR01fRVNBQ3M",
+          "published_at": "2026-12-05T20:13:27Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_bd9092ab57f340cc",
+      "topic": "security",
+      "first_seen": "2026-11-28T23:18:12Z",
+      "last_seen": "2026-12-05T19:12:42Z",
+      "headline": "Revolutionary Guards: three oil tankers struck naval mines in the Strait of Hormuz - Il Sole 24 ORE",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_61df30670d2febec",
+          "title": "Iran says three oil tankers hit naval mines in Strait of Hormuz - ET EnergyWorld",
+          "title_key": "iran says three oil tankers hit naval mines in strait of hormuz et energyworld",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFlmWEhJbXNCRllLdzVTM3FLejQ2WTBEUXZ5YkhBN0xtQ0tFbmRLYVpTcWtIQ1N2cFZqVWoyOGthUnl3QmhlVHlTSk9PbDZMTENOREh2SUpKYktJS1c2ZzhOUXBTWDZTcUJla2FBeEppYmVzZUZCRndPR1dMNlpRQkRSSno4b3FZRy1rLUpvU2hyTFIzNjgwVUVPbWN0STBwT003b2M5UEVSUXVPQ1dic2k5TVBWS3VmVWZzblgyWUNLNU5CWTEtVHNxRkhGbEXSAdQBQVVfeXFMT0tyb29KeTFBZUo4MGZ0MFZIS1lkV0JTcFdxN1ZPUnVocXlrMGI1dkNFdkFiMERZdC1QbWE1ekwzVUNXVzh1bHNfYUNQTW1mOExFNlJEMkVIajFaRWY5VzlNSm5XR2RITElRSG5SOGdpVVJRTXdKcEpWcnB5c0R5ZlFYdVg3dU5raV9WWnZ0U2RJSlRPRG8wc1UyVnlyYmNial9Wa2drb01JRW5PY3JzU1pxRWRCY2ZtSkc0LVlpMEVqQXRLOHB2SkNxdmdzZGVJalZrMUU",
+          "published_at": "2026-12-05T11:58:02Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_48c5f5c59e84dd2a",
+          "title": "Strait of Hormuz: Three Oil Tankers Hit Naval Mines, Iran Claims - theopenpress.in",
+          "title_key": "strait of hormuz three oil tankers hit naval mines iran claims theopenpress in",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYU1HOHkycmU3T2twNUYyQV9sbXcyd2xQVWVwbTdILXdQUnpaYTNjbmtKWHJYeEhkZnR0TlRFRlVGaEY4aGUyWVZLWEVSQXpRb18yOVFXX0xjM0xYUlE3U05wUkl0RVUxSm95VGpRSnNlZEVRN19lM19wTkxsX205cmJ4Y1g1WXRTRFU0QTZmcDR4VXZnUUx3UUdXMA",
+          "published_at": "2026-12-05T13:35:06Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_a3286ff9f909e66d",
+          "title": "Revolutionary Guards: three oil tankers struck naval mines in the Strait of Hormuz - Il Sole 24 ORE",
+          "title_key": "revolutionary guards three oil tankers struck naval mines in the strait of hormuz il sole 24 ore",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPREJqYVhsbFZnNjZCeDhsOE91WHRhMUN5VFdtVEhSNjBHOXc4SHZuTVBNUzZBWUdQUFc3RUlhNGowVmhPbkR1b3BiLVVtUVIxeUR4c0l6YkMzYnVhVkpqWl82akNJRGdGNE13RjNpSnpLRjdvdllSU3dwMUVYUW1ST1lQaEFuYlE1aTlxVFdSdzVvV0p0bnRIdlo5V1NaSFlKaVM4ZmNpQlZvUkVNXzZtd2ZlTW1pbHdIbUIyamh3",
+          "published_at": "2026-12-05T15:57:10Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_779d0c51670262eb",
+          "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz - NewsCord",
+          "title_key": "iran s revolutionary guards say tanker hit sea mine in strait of hormuz newscord",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zdHpPbU1jOEViZ0hweS1vRkJlNi15WXd2VkEyWlV6QlFlME1YTGdWbVdHZ1R4cC1SRkdwNVZZLVBNSjJfVVk4Q005eHdnaWRYdElwd2RwZE0wQTR4SWk1YmVHRktKZXBaekFEczdoRnlYcTNTNDRYdFRKNzE3UHc",
+          "published_at": "2026-12-05T19:12:42Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [
+        {
+          "id": "d4b5904b10de994cdeef",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmVVZXhscEkzRG5yMnpEVUJfWF83RjBZYXlKc3ZuV3lfY25fZjQ3TlV5ejJ1aENEUWR6Z3RDeXZzTXFaUDRURjJOcFQtRjc0cllsOXh1d2liU3Q5b2xHa1h1TTBRNGVtT18tdGVGbi1TSDBjdTh5YmppTXMycG8yQnczLXZ6aVhhODNYYWh6ZTlrR1ZiRkpPQTdfYlBMTWhHOVNN",
+          "detected_at": "2026-12-02T21:57:12Z",
+          "kind": "CONTENT_UPDATE",
+          "before": {
+            "title": "Mines or missiles?: What’s behind dozens of vessels being hit in the Strait of Hormuz - Middle East Eye",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-01T21:49:00Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "after": {
+            "title": "Mines or missiles? What’s behind dozens of vessels being hit in the Strait of Hormuz - Middle East Eye",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-01T21:49:00Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "human_review_recorded": false
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_903a08c473141728",
       "topic": "maritime",
       "first_seen": "2026-12-03T08:12:47Z",
-      "last_seen": "2026-12-05T19:15:00Z",
+      "last_seen": "2026-12-05T17:44:49Z",
       "headline": "Iran’s leaders vow to break US naval blockade as government braces for protests - The Guardian",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
@@ -327,26 +654,6 @@
           "classification": "OPERATIONAL_SIGNAL",
           "signal": "ACCESS_RESTRICTED",
           "description": ""
-        },
-        {
-          "article_id": "art_7571c0c3485f326f",
-          "title": "Iran will definitely break naval blockade: IRGC Navy cmdr. - Mehr News Agency",
-          "title_key": "iran will definitely break naval blockade irgc navy cmdr mehr news agency",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHdNM2t3M2NsNGlOQW55cFp4V1lUY1VpOE5uMExwcC13T2pxaHNfY0xCQkRZeE5zcTd6anJHQS1rTkFIYXNaQ2lsRVZ1OVhEcGFnNHRYQTRIOWRyQlMzYlRieG9qT2xjZ2hKcWFOeWE4Yk55bTNCNUR2eWdqTnd2ejNJaXRiV01TSWl1amVER2ZnY0RVMlZv",
-          "published_at": "2026-12-05T19:15:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "ACCESS_RESTRICTED",
-          "description": ""
         }
       ],
       "article_revisions": [
@@ -375,104 +682,6 @@
         }
       ],
       "importance": 69,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_1e648f9048e43cf6",
-      "topic": "security",
-      "first_seen": "2026-12-05T17:30:49Z",
-      "last_seen": "2026-12-05T17:30:49Z",
-      "headline": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_ba6df02d8d41c9e0",
-          "title": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International",
-          "title_key": "live iran fm defends attacks on arab states threatens renewed crackdown at home iran international",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E",
-          "published_at": "2026-12-05T17:30:49Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_e8c53b59a4feb7fe",
-      "topic": "security",
-      "first_seen": "2026-12-05T15:42:00Z",
-      "last_seen": "2026-12-05T15:42:00Z",
-      "headline": "Fujairah tankers: 3 new attack reports, crew in hospital - DNE Africa",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_fbf905663e07ff6c",
-          "title": "Fujairah tankers: 3 new attack reports, crew in hospital - DNE Africa",
-          "title_key": "fujairah tankers 3 new attack reports crew in hospital dne africa",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HT200a0RzSGhsTmFoYWJHRGZFdzE0dTduem13NnlNUG5LeTRQYURLeER1NVpENlVqREI3ZF9tTEdqSGxieDBvLXcyTjZBYU5rMkw3WjBNOHBCdk84WU1UdHNTbzd4bFpUUWdZ",
-          "published_at": "2026-12-05T15:42:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -523,119 +732,6 @@
       "article_revisions": [],
       "importance": 17,
       "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_26d020390a10fb9f",
-      "topic": "security",
-      "first_seen": "2026-12-01T07:17:32Z",
-      "last_seen": "2026-12-05T13:35:06Z",
-      "headline": "Revolutionary Guards: three oil tankers struck naval mines in the Strait of Hormuz - Il Sole 24 ORE",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a3286ff9f909e66d",
-          "title": "Revolutionary Guards: three oil tankers struck naval mines in the Strait of Hormuz - Il Sole 24 ORE",
-          "title_key": "revolutionary guards three oil tankers struck naval mines in the strait of hormuz il sole 24 ore",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPREJqYVhsbFZnNjZCeDhsOE91WHRhMUN5VFdtVEhSNjBHOXc4SHZuTVBNUzZBWUdQUFc3RUlhNGowVmhPbkR1b3BiLVVtUVIxeUR4c0l6YkMzYnVhVkpqWl82akNJRGdGNE13RjNpSnpLRjdvdllSU3dwMUVYUW1ST1lQaEFuYlE1aTlxVFdSdzVvV0p0bnRIdlo5V1NaSFlKaVM4ZmNpQlZvUkVNXzZtd2ZlTW1pbHdIbUIyamh3",
-          "published_at": "2026-12-05T09:57:10Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_61df30670d2febec",
-          "title": "Iran says three oil tankers hit naval mines in Strait of Hormuz - ET EnergyWorld",
-          "title_key": "iran says three oil tankers hit naval mines in strait of hormuz et energyworld",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFlmWEhJbXNCRllLdzVTM3FLejQ2WTBEUXZ5YkhBN0xtQ0tFbmRLYVpTcWtIQ1N2cFZqVWoyOGthUnl3QmhlVHlTSk9PbDZMTENOREh2SUpKYktJS1c2ZzhOUXBTWDZTcUJla2FBeEppYmVzZUZCRndPR1dMNlpRQkRSSno4b3FZRy1rLUpvU2hyTFIzNjgwVUVPbWN0STBwT003b2M5UEVSUXVPQ1dic2k5TVBWS3VmVWZzblgyWUNLNU5CWTEtVHNxRkhGbEXSAdQBQVVfeXFMT0tyb29KeTFBZUo4MGZ0MFZIS1lkV0JTcFdxN1ZPUnVocXlrMGI1dkNFdkFiMERZdC1QbWE1ekwzVUNXVzh1bHNfYUNQTW1mOExFNlJEMkVIajFaRWY5VzlNSm5XR2RITElRSG5SOGdpVVJRTXdKcEpWcnB5c0R5ZlFYdVg3dU5raV9WWnZ0U2RJSlRPRG8wc1UyVnlyYmNial9Wa2drb01JRW5PY3JzU1pxRWRCY2ZtSkc0LVlpMEVqQXRLOHB2SkNxdmdzZGVJalZrMUU",
-          "published_at": "2026-12-05T11:58:02Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_48c5f5c59e84dd2a",
-          "title": "Strait of Hormuz: Three Oil Tankers Hit Naval Mines, Iran Claims - theopenpress.in",
-          "title_key": "strait of hormuz three oil tankers hit naval mines iran claims theopenpress in",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYU1HOHkycmU3T2twNUYyQV9sbXcyd2xQVWVwbTdILXdQUnpaYTNjbmtKWHJYeEhkZnR0TlRFRlVGaEY4aGUyWVZLWEVSQXpRb18yOVFXX0xjM0xYUlE3U05wUkl0RVUxSm95VGpRSnNlZEVRN19lM19wTkxsX205cmJ4Y1g1WXRTRFU0QTZmcDR4VXZnUUx3UUdXMA",
-          "published_at": "2026-12-05T13:35:06Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [
-        {
-          "id": "adf0f16fe5640a7c3217",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFSaTl5dGlOdVRtQ1dFVkFwMVJmV3NxNHFUd3NwOWNvWmR6YWlteUNlUnhqZDBJWWpDcmFsUDN4Q0hUWnVtX09QTnJLQXMwbE9XNWVwaFNqRVRYSG1ySHBTeVk5eWN4N0hzUzZfakgzWmRweFMyckpKb3k1Ni1JWkhuUktxcFFVczUwYQ",
-          "detected_at": "2026-12-05T02:37:26Z",
-          "kind": "CONTENT_UPDATE",
-          "before": {
-            "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz - The National",
-            "description": "",
-            "signal": "RISK_SEVERE",
-            "published_at": "2026-12-04T05:55:14Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "after": {
-            "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz - The National",
-            "description": "",
-            "signal": "RISK_SEVERE",
-            "published_at": "2026-12-04T09:09:25Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "human_review_recorded": false
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -708,11 +804,60 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_db584b4d68680358",
+      "topic": "maritime",
+      "first_seen": "2026-12-05T11:33:00Z",
+      "last_seen": "2026-12-05T11:33:00Z",
+      "headline": "Qatar says Strait of Hormuz closure has cost it billions of dollars - AzerNews",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_887d8c6cfc5a6bfe",
+          "title": "Qatar says Strait of Hormuz closure has cost it billions of dollars - AzerNews",
+          "title_key": "qatar says strait of hormuz closure has cost it billions of dollars azernews",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oMEdOY09WREE4aHpKd3VMNEUwWWxTdWkwNG92YlV4YkNJdDBIaXlXZzJVM2FuamFSajFHWndIelZyaUZ2ZC1jNlNVMFI2VVFqY1FWag",
+          "published_at": "2026-12-05T11:33:00Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "maritime",
+          "classification": "DECLARATION",
+          "signal": "FORMAL_CLOSURE_CLAIM",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_f611395ce3358e93",
       "topic": "security",
       "first_seen": "2026-12-01T11:54:40Z",
-      "last_seen": "2026-12-05T12:04:31Z",
-      "headline": "Indian-flagged tanker carrying 33 sailors targeted in projectile attack off UAE coast; all crew safe - Moneycontrol.com",
+      "last_seen": "2026-12-05T10:36:38Z",
+      "headline": "10 Indian Seafarers Safe After Drone Attack On Liberia-Flagged Tanker MT Leader In Strait Of Hormuz - Marine Insight",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -791,6 +936,26 @@
           "description": ""
         },
         {
+          "article_id": "art_bdd038f13146cfc9",
+          "title": "Iranian Regime Hides Attack Boats Among Smugglers to Strike Tankers Off Oman - Arab Times Kuwait News",
+          "title_key": "iranian regime hides attack boats among smugglers to strike tankers off oman arab times kuwait news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2tTclZrU1JzOWtPMDR3bHlmWlVILUNQdVM1NEJxM0ZXM1hmRVRnMnFCSTFweWhfTUVpNWlNSkk5ZEJCcGVxcXE0bm1EQ1VpbjhBOGVaR0VMZUZrMHJZLXA4dEZ1Z3BuZVdDcFpxTnZNeWlBaFBCanA0U3Y3Uy1NaUZHOTBlenZZMWxnM3ZYQmJLMWhuUTJhSFNMSG45cHZONUtRY3pDRnF2aHFHeDVtVkMzcWk",
+          "published_at": "2026-12-04T16:07:08Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
           "article_id": "art_dc6e4573c2ad62ea",
           "title": "India confirms 33 crew safe after tanker attack near Strait of Hormuz - Gulf News",
           "title_key": "india confirms 33 crew safe after tanker attack near strait of hormuz gulf news",
@@ -831,26 +996,6 @@
           "description": ""
         },
         {
-          "article_id": "art_e6af850acafacca3",
-          "title": "Indian-flagged tanker comes under attack near UAE, all 33 crew members safe - The Financial Express",
-          "title_key": "indian flagged tanker comes under attack near uae all 33 crew members safe the financial express",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFhfVXZxQzhjN0x0N2JSZjJWYlZvVElZMnV0LVVMREU1WVV0NHktVVFRbkV0aWZRZmh6SERtcVlFUkZGOGVZRVhKMFZVb2FTbk45VDR2dkhaQjdpLWFJZDVvVnZ3Z3I4S0YxOENlSnU0eW85cHJ4VlFfdlNsVDI4X19ZY0JtVEpsVW1zSEdkOE5DVzR6aTlVejAycldXYTR1amdwaXBxbTZaQl9naVhwZE93VlBMWG44dlRheGZkS0JaNWRP0gHLAUFVX3lxTE5DS0NndXJ1R0Fsc3lYN2UwODNPNzZlM3JwVlBtWVBVSnF2NjVBZlBlVU9NSnIzMG1aSmxrV3lheXdZLWRSOEpjZnV5dUlJcVZYSU5vOG1yVU9aVnFBR2p4aW55b1V5VDdDYk9mQXVnSmJLWF91SXotQWJudzR0Y2JNVXc2MFRzU3B0eXBQRk9lYzZJZFdvZktoRXNrRlJzQ09ndTVNeWxtR084VVNFeUk5eE9MRThxY1hLUndZZUpJYnN5bmFxVkJhV3Zz",
-          "published_at": "2026-12-05T10:33:42Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
           "article_id": "art_8deaaa5bdae32eb9",
           "title": "Indian-Flagged MT DESH VIRAAT Carrying 33 Indians Targeted In UAE Attack, Crew Reported Safe - Daily Excelsior",
           "title_key": "indian flagged mt desh viraat carrying 33 indians targeted in uae attack crew reported safe daily excelsior",
@@ -869,99 +1014,10 @@
           "classification": "OPERATIONAL_SIGNAL",
           "signal": "RISK_SEVERE",
           "description": ""
-        },
-        {
-          "article_id": "art_dd30beb9a3aa0159",
-          "title": "Why The Mt Desh Viraat Attack Off Fujairah Signals Bigger Risks For Tanker Crews - ИФЗ РАН",
-          "title_key": "why the mt desh viraat attack off fujairah signals bigger risks for tanker crews",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUjNKTXVkWlIxRV94d0E4RkVVSG5kd29CNGZtdm9ubjctaGRYZEs0UEx6R2ZsMXl1OGRpSkN2eGo2Y215eUxBLXJYXzdmWlMtUEdyMlZ5c3pmc0lOQ29HaUJGSTJxd1NKZE1DaTltaTYxVW5GdkFPUzFRYTNZeTIyNnY0enBJSkhSMW5XRXVlQzJLWWpSSnp5OQ",
-          "published_at": "2026-12-05T11:43:41Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "ANALYSIS",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_233cfe49d239aad8",
-          "title": "Indian-flagged tanker carrying 33 sailors targeted in projectile attack off UAE coast; all crew safe - Moneycontrol.com",
-          "title_key": "indian flagged tanker carrying 33 sailors targeted in projectile attack off uae coast all crew safe",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMHVpMEVQU0NnaEFweXIxaGoydjg1cTBSS1ZNYXhLUlVPWnpzOEF1anFVRW5lcDZhTjZjYXg1VFJjeGRReVV2MEIxWWVabTlKc2JxN3B3bnJpMFN0NnZMY3ZoNDl6b3c4WFNGeFMwakUtZWlvT1ZhTkVQOTUxNGdMaDZyNF9wNGdrWkpaR00xVVhpNWdJTktIOENMNXJDM1VRdGk1ZS1XS0xNLUVLbWR2VEE5QkhhT05mSlVtLWs5YXZMYjdISUZMTjI5ekxhdVZaN2RIc1BtNld0ZEVhWGRXQkZaWks0dWxN0gHuAUFVX3lxTFB1aGg1V2ZYdjlURThEZkNQVWRiZ1Q0WlBRRV9wVFF0bkIwQ0ZFRVU2Rk1rOEIydUhuWmxVVFpQS2tFS21JczBraE51UENDMTJGTGtRSnRadEZfdy1hZTg3SWFwaHRIMWlsZko5NFUwcGpTV1BMOW5ualpHalZYd05paDBFZ1B6WktUVkpIcWE4eG1QdWh1VzFiWnVzZG5vRlplY2JqQURXVFNodFE3NV9XRzZRS0syQ1FXU2NFVjJ6TDR3M3BIVnl1czB1UmdZVktsTTNpS0FSdHVYcWJZTzVlSUZJTU1JUlZCZlFCa1E",
-          "published_at": "2026-12-05T12:04:31Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
         }
       ],
       "article_revisions": [],
       "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_db584b4d68680358",
-      "topic": "maritime",
-      "first_seen": "2026-12-05T11:33:00Z",
-      "last_seen": "2026-12-05T11:33:00Z",
-      "headline": "Qatar says Strait of Hormuz closure has cost it billions of dollars - AzerNews",
-      "classification": "DECLARATION",
-      "verification_status": "DECLARATION_ONLY",
-      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_887d8c6cfc5a6bfe",
-          "title": "Qatar says Strait of Hormuz closure has cost it billions of dollars - AzerNews",
-          "title_key": "qatar says strait of hormuz closure has cost it billions of dollars azernews",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oMEdOY09WREE4aHpKd3VMNEUwWWxTdWkwNG92YlV4YkNJdDBIaXlXZzJVM2FuamFSajFHWndIelZyaUZ2ZC1jNlNVMFI2VVFqY1FWag",
-          "published_at": "2026-12-05T11:33:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "DECLARATION",
-          "signal": "FORMAL_CLOSURE_CLAIM",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 30,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -1017,437 +1073,8 @@
     {
       "event_id": "evt_6cb8db91ef81af96",
       "topic": "security",
-      "first_seen": "2026-12-04T12:37:38Z",
+      "first_seen": "2026-12-02T06:16:46Z",
       "last_seen": "2026-12-05T04:54:25Z",
-      "headline": "U.S. Destroys Second Iranian Mine-Laying Sea Drone in Strait of Hormuz Within a Week - Defense Mirror",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_ac0fb4264e8c7ae9",
-          "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists - gCaptain",
-          "title_key": "u s destroys second iranian mine laying drone as hormuz threat persists gcaptain",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlXQUwwNTR0cUJlNEpfVUVLZS0tZldrTkVOWTRIOXpOTWVLdkZGYmM4b2ZILThKTk53U0d2aUR3VVFtc3N0cXN4dFQ3S0V6b0R2Vzd3bjNDR255Qjg1eTdxNGN4X3FrSjZ2cE8xZTFfWS1iSFhVbnA4MkkzNjdHdUpiTi1YQ3gxRkt6NTlaU0dBdFN2djZ6TQ",
-          "published_at": "2026-12-04T18:14:05Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_f1ae82599f3ce94a",
-          "title": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - KATV",
-          "title_key": "us strikes second iranian sea drone trying to lay mines in strait of hormuz centcom katv",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQUUdXTDVIb0toZC1keU9KdGdtUU5fWGJIRHdJSExFVXpnZ3Jkb05ZNE0xelE5alZ5Qmxxckg0WDZqczd6bEh4RXk1QU4xTUVIZkxmOWlrN0pVVlItUmExanRHUDRqVjZwb0lqYVY1aU45dmlEZjM5cUJaSmpYTTd0dVlEMHBzX3kycmhtSVJWb25aUE9tbkJfWlFTc0s1UEhnNVJEXzV0SkdQMWRYYWVWMldKOFA2S3BHMTBkanBtc2g2dzhPVldnc0sxaGxPdV9LcDVpVXFad2lTNzZ5Ql9XeC1JdUI4S3FWeUdRdTYxeUNyemtUbmRWMUxqTmY3SmFHZ09VaFdkaUR4cjNWQmE4dU9nSGZwTllMdE5mOWpDRjlReXpJVkhqdGpHQ0VyUkdmbXpxci1yV2Iyc29PTDA2eFVRSmJOZjU4TFhBaXB3TmhkWWhHWEtYNzZTMktVdGw2Z21EamZ1SnJ2Wm8z",
-          "published_at": "2026-12-04T18:42:19Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_a17b5ff45d68941b",
-          "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
-          "title_key": "us forces destroy mine laying drone boat in strait of hormuz stars and stripes",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmNvbndjUUE2WXFhdVgzOFBtRjItTmlsRVNoR0lRU01VQjI3bjRoWmhSTWxQdVFjN3JCWTJwU0UteTFsMTM0VGY3bU82ZERmS0hqUE03NEs0eFhtcnFMcXFKQXhvZjhpdjB1NGNjdlc3VUUyNXBqN2lFMDhJd19mUU9OQVhPNC05ejZJY01pQV8yRThtOF81elo0U3FiZEhUT2lFNDNpdng",
-          "published_at": "2026-12-04T19:13:45Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_45fa41800af744c3",
-          "title": "U.S. Destroys Second Iranian Mine-Laying Sea Drone in Strait of Hormuz Within a Week - Defense Mirror",
-          "title_key": "u s destroys second iranian mine laying sea drone in strait of hormuz within a week defense mirror",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEV6S1R2b0tIeEhMWWFEdjZsTVRVX1BTaktTVldBb3lyV2VjMUlTaVFxcWhLNlFILU1mb2hhdUFxRldlQ2tfWjgzTGRjUlMtb1RfRFNhcjVRZFBLR3R3eU5xdkRiR1JBVktpOWkzRnNLdnZGQUlya0Q5aHNielhxZG1JWnNCaG1uUlpibEswaDNJS3FfRUsyUmFfbEo4YWV5V2kzSVJkeEVRNGNHc2pLNEhYVU9Nd0Nad0p2elln",
-          "published_at": "2026-12-05T04:54:25Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [
-        {
-          "id": "32d6af7cb5ac8429b91c",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmNvbndjUUE2WXFhdVgzOFBtRjItTmlsRVNoR0lRU01VQjI3bjRoWmhSTWxQdVFjN3JCWTJwU0UteTFsMTM0VGY3bU82ZERmS0hqUE03NEs0eFhtcnFMcXFKQXhvZjhpdjB1NGNjdlc3VUUyNXBqN2lFMDhJd19mUU9OQVhPNC05ejZJY01pQV8yRThtOF81elo0U3FiZEhUT2lFNDNpdng",
-          "detected_at": "2026-12-05T19:28:16Z",
-          "kind": "CONTENT_UPDATE",
-          "before": {
-            "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
-            "description": "",
-            "signal": "RISK_SEVERE",
-            "published_at": "2026-12-04T12:37:38Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "after": {
-            "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
-            "description": "",
-            "signal": "RISK_SEVERE",
-            "published_at": "2026-12-04T19:13:45Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "human_review_recorded": false
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_4fc9a9e5ceaa3dbd",
-      "topic": "security",
-      "first_seen": "2026-12-05T03:56:14Z",
-      "last_seen": "2026-12-05T04:11:24Z",
-      "headline": "US F-16 Fighter Jet Crashes Near Strait of Hormuz; Trump Raises Possibility of Enemy Attack - Dynamite News",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_4da7b5a3ad7c9808",
-          "title": "US F-16 Fighter Jet Crashes Near Strait of Hormuz; Trump Raises Possibility of Enemy Attack - Dynamite News",
-          "title_key": "us f 16 fighter jet crashes near strait of hormuz trump raises possibility of enemy attack dynamite news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGZlUkFBMkZmRlpSR0V2bVBfOFBZSDRuS0FyZkZ2U29LQ1NMc0JyS2dKVjVnVkNTM25aN2NOSENENm8zeXRhSzJSRVZ6eUxjQ1JSeGxycDZLUWwycWNIZmZtU1hBeFktNU0wT281SXJEdFg2ZVdMOTVsLUVpS3kzeDlybmlISE9HRU82SWJoM0pCcV95QkppZUZ1ajFob0FEdmtfeGtEb1pOS3ZWWW8wVTI2VGZKaHktMVF2Q0NYQ3pfaXlNY3lDcnhkQ2NSZ9IB0wFBVV95cUxPTzY1eVVIeEVqaE0zSWhrZnE5UDhJUURPeTROWU5hWEtjRmdvWXlKYlR2b25jbTkybFBFYTBIclJlQS1TMlV3YnlEMUxFS2E5UzVjbDBQWnZuSWhIMUxCUlRrblJuSnFlNnh3Nng3cFpGM0tXWEhESlp4RXJ6ejNCQUJEcWVRV25VeFZBYkNRMG5zM1V2REo5alpCcE9odFB3YVBYejRobkgtMzA0Z3lxMHR2T1V5VmJoNTRyZGs4UGFsa25rbU93Wm5UYWF1b01CeFdV",
-          "published_at": "2026-12-05T03:56:14Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_64eb82b3659cdb57",
-          "title": "US F-16 goes down near Strait of Hormuz in suspected attack, drone boat helps rescue pilot - MEAWW News",
-          "title_key": "us f 16 goes down near strait of hormuz in suspected attack drone boat helps rescue pilot meaww news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVhNbXNqVnpmdzE1WVN0bGI3UGV4Mzc5M3JYdEdEREtXMnFzQmRzMzJDV0IxU3ZURzMyY3RnTXZuVDJ3ZzZ5RFNoRWZzNHRCMXo3Q3R2VmZvRzVSV0hEc3lVZF9UTzBVRm9KMWd6LWR2U1U2dno2LVhKLWFNb1dHTzJRVFFHTEdRU1dUOVZSMHh4U3BzbGxPZVhRQ2JsTnVRQm1DM2p2S2lrWkEyZmJsbjdn",
-          "published_at": "2026-12-05T04:11:24Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_679a75ebd9f938bf",
-      "topic": "security",
-      "first_seen": "2026-12-05T03:58:40Z",
-      "last_seen": "2026-12-05T03:58:40Z",
-      "headline": "Iran, US trade accusations over mine threats in Strait of Hormuz - CGTN",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_cc9a5ffae9964d03",
-          "title": "Iran, US trade accusations over mine threats in Strait of Hormuz - CGTN",
-          "title_key": "iran us trade accusations over mine threats in strait of hormuz cgtn",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk0yUnM0Sl9JNWNqc3BUeC1HcmI0eEpVOU8yX21GQWtSdXhQMWV1WkdDU0h5Tk5lakNlR1VDZEo2bzFWNlpEbEpMQWw2OHF3T3ZCTnFPLXpmSjA1dDZZTGdMQTRpVk1RRXhUNGFQQU4teW1MQ29Bc25KMml3OHB2TDEtYWZfb0N2ck95TWVxdVYxUUhDZTljdGpIMElMS3c2QUE5b3BNSkNwMEtCenlybUVvXzU4ZGhBcFRmUg",
-          "published_at": "2026-12-05T03:58:40Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_2d6a4b75db7f9d95",
-      "topic": "maritime",
-      "first_seen": "2026-12-01T11:59:50Z",
-      "last_seen": "2026-12-05T01:11:24Z",
-      "headline": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated those restrictions, as it seeks to assert control over the strategic waterway and exert pressure on Washington. The port city of Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of Hormuz, which carried nearly one-fifth of global crude oil supplies before the start of the Iran war. | via Reuters Courtesy: Reuters Visit www.gmanetwork.com/news for updates. - Facebook",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_29bcefba1c88ec21",
-          "title": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated those restrictions, as it seeks to assert control over the strategic waterway and exert pressure on Washington. The port city of Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of Hormuz, which carried nearly one-fifth of global crude oil supplies before the start of the Iran war. | via Reuters Courtesy: Reuters Visit www.gmanetwork.com/news for updates. - Facebook",
-          "title_key": "gma news watch smoke was seen rising from a vessel around the strait of hormuz early morning on wednesday dec 2 tehran has imposed restrictions on vessels wanting to pass through the strait of hormuz and has attacked ships it says violated those restrictions as it seeks to assert control over the strategic waterway and exert pressure on washington the port city of khasab lies on oman s musandam peninsula at the entrance to the strait of hormuz which carried nearly one fifth of global crude oil supplies before the start of the iran war via reuters courtesy reuters visit www gmanetwork com news for updates facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkEzdzhuLWIycnc0bGhRRXBOQkdRNndNamRwSXVCbFI1aVkyUlZiUVN3LTc2Si1iR255R21NZFJMWjlnRXhlb2dnZkF2dVFpYXM2VHhVSGVlSW1jMHBxaFpmdzM5VHFLcWdqNGVLMkVQVDdYU0NIRERTQ0tVZjJfSWpyc0dnRFdwQm1sd0UwcVZCaV9wSV96MXVKWW9CaDNQcFFQUUJsRVBPWHZrVVJFa2N5T0NkNmVZQXVNakVhUWhuUE5adXBncURiWGZvb3ZBd0YwTw",
-          "published_at": "2026-12-02T08:10:20Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "ACCESS_RESTRICTED",
-          "description": ""
-        },
-        {
-          "article_id": "art_dc7729ac4991316c",
-          "title": "Oil Tanker Traffic Through Hormuz at Near Standstill as Attacks Strain Iran Truce - EnergyNow.com",
-          "title_key": "oil tanker traffic through hormuz at near standstill as attacks strain iran truce",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUpxaG5ETU12d1BLVHVRRWp0dUczREEzR2JpU01zS1ItdTNpQjJtRDNvYUg0aDhvVk80dF9rMXlyVVlRcEZOZEJhWlhhZEdqZ2czTVhHYjl1RVYyZmZYcEpMLXhwMFp4b1FUd05SeG5TeUFyQ2h4Ny1vby1nVDFIMGJkRjNSZmt3X1lGOHlYU1ZqUlMwcHFwdlltUVRCX1BPMGVVRUJhYTF5cnBUVUJrODNn",
-          "published_at": "2026-12-02T22:33:11Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "TRANSIT_CONFIRMED",
-          "description": ""
-        },
-        {
-          "article_id": "art_82f307c3ecb31a92",
-          "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
-          "title_key": "us targets mine laying vessels in the strait of hormuz amid blockade disrupting global oil markets abc news breaking news latest news and videos",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B",
-          "published_at": "2026-12-04T11:34:59Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "ACCESS_RESTRICTED",
-          "description": ""
-        },
-        {
-          "article_id": "art_a887e14df8234f6d",
-          "title": "Trump says US ‘waiting’ on Iran, claims blockade cost Tehran more than $30 billion in oil revenue - The Jerusalem Post",
-          "title_key": "trump says us waiting on iran claims blockade cost tehran more than 30 billion in oil revenue the jerusalem post",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ZHBNTlRHTmZpMmVBT24xbDVfbi1PM0Nfa2oxdl9LdUI1MXk5YVlieDd6UjFPaXpsc3ZzbkpSdW5rRG1oeGxZLXkwS19QQkFoaWJsTHVTbUoxUDA3N3RyYTFfSzZZQnV3Vnc",
-          "published_at": "2026-12-05T01:11:24Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "ACCESS_RESTRICTED",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_6f0e4d4811d82a72",
-      "topic": "maritime",
-      "first_seen": "2026-12-04T19:39:00Z",
-      "last_seen": "2026-12-04T22:24:00Z",
-      "headline": "Iran Escalates Strait of Hormuz Attacks Amid US Blockade - Demokratis.co.id",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_07bfa493c28f2702",
-          "title": "US Iran Blockade Escalates Attacks in Strait of Hormuz - cwibc.co.id",
-          "title_key": "us iran blockade escalates attacks in strait of hormuz cwibc co id",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNnJ4R0l2UTVBenRiclgwR29nUE1ETmFZUlpVZDZabkZWUTg0cXcyZElQQ0ItblFKOEE1NHlHOWY0NGpNZl9fVkhpa3lTRDRIbUR1TVRIelZEeVExemc4Z01wZ25idw",
-          "published_at": "2026-12-04T22:20:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "ACCESS_RESTRICTED",
-          "description": ""
-        },
-        {
-          "article_id": "art_4c284f66cfc5daf5",
-          "title": "Iran Escalates Strait of Hormuz Attacks Amid US Blockade - Demokratis.co.id",
-          "title_key": "iran escalates strait of hormuz attacks amid us blockade demokratis co id",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBb3NFWWpvVEdCZXVNYVcyd3M0Y0xoRE1GNDhWc3I2d1RDN1V4ajd2VjZTajNSVkYwbEpTb0l4b3dYTk1pWjFVRnpuRUIwLXZPZ1l0WTlfYnpPMmlrZVY4TGpkYi1zV2o0bk5R",
-          "published_at": "2026-12-04T22:24:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "maritime",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "ACCESS_RESTRICTED",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_2953d78379c1610b",
-      "topic": "security",
-      "first_seen": "2026-12-01T21:49:00Z",
-      "last_seen": "2026-12-04T20:55:56Z",
       "headline": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz - Reuters",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "CONFIRMED_MULTI_SOURCE",
@@ -1484,26 +1111,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_ada5c41880923e7b",
-          "title": "Mines or missiles? What’s behind dozens of vessels being hit in the Strait of Hormuz - Middle East Eye",
-          "title_key": "mines or missiles what s behind dozens of vessels being hit in the strait of hormuz middle east eye",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmVVZXhscEkzRG5yMnpEVUJfWF83RjBZYXlKc3ZuV3lfY25fZjQ3TlV5ejJ1aENEUWR6Z3RDeXZzTXFaUDRURjJOcFQtRjc0cllsOXh1d2liU3Q5b2xHa1h1TTBRNGVtT18tdGVGbi1TSDBjdTh5YmppTXMycG8yQnczLXZ6aVhhODNYYWh6ZTlrR1ZiRkpPQTdfYlBMTWhHOVNN",
-          "published_at": "2026-12-01T21:49:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "ANALYSIS",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
         {
           "article_id": "art_d1738aac2a4588a0",
           "title": "Middle East latest: IRGC says two oil tankers caught fire after hitting mines in Strait of Hormuz - The National",
@@ -1725,26 +1332,6 @@
           "description": ""
         },
         {
-          "article_id": "art_5cf73737768ecdad",
-          "title": "Vessel Struck by Unknown Projectile Off UAE Coast Amid Surge in Attacks, UKMTO Says - EnergyNow.com",
-          "title_key": "vessel struck by unknown projectile off uae coast amid surge in attacks ukmto says",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2VVNF9jWWh6SExpQ3lzck1qOFBnYzg0NXRQV2thOWNKS3U0UEhHOHFzX1U1QXVpMVBueEtMYWVRLVdFd1N5MXl0anFVbTVTNGFqeUpXdmNKTmtDZmhnY1hNMl9TejNPcWQyVWNRLUhfc1RFR0xWSW90SzJrZ2d0YmN2SVdRc09tN2pnMWY5aS13MFFfSHN6Z01VY21CQWVMWnF5WlVmZ3BFbkUwcmRzVml2aw",
-          "published_at": "2026-12-02T22:50:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
           "article_id": "art_25fa98609f45f381",
           "title": "Iran’s IRGC says tanker hit sea mine in Strait of Hormuz: Iranian media - Al Arabiya English",
           "title_key": "iran s irgc says tanker hit sea mine in strait of hormuz iranian media al arabiya english",
@@ -1785,26 +1372,6 @@
           "description": ""
         },
         {
-          "article_id": "art_bb0e31aec08a4413",
-          "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz - gCaptain",
-          "title_key": "imo confirms more than 150 ship incidents as attacks surge around strait of hormuz gcaptain",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlZxekFSSFh3clB4bDZXcVV0RmxNUHZYV2FmTjktWU90WkJtYTVFb3F2YW1IbEhMSG9BT1lOS3dXX3dLdVIxYnlHNnkwdHNLajZWamxrMnFqbVA4aE9GZV9WXzY3XzFzdEg2V0lEMlBBVjdVVW8yVm1oaFM3LWNDMHdvYkRiZkotTENTMVNLMGNfZnpBQUstRmc3TGRoSWpTUjJ5dGtmUQ",
-          "published_at": "2026-12-03T15:36:15Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
           "article_id": "art_529313304d1e70e4",
           "title": "Tanker trying to leave Strait of Hormuz explodes after hitting sea mine: Iran’s IRGC - The Shillong Times",
           "title_key": "tanker trying to leave strait of hormuz explodes after hitting sea mine iran s irgc the shillong times",
@@ -1825,11 +1392,11 @@
           "description": ""
         },
         {
-          "article_id": "art_d8a0e36840fb9c8c",
-          "title": "LNG Tanker Struck By Unknown Projectile In Strait Of Hormuz: UKMTO - Mena FN",
-          "title_key": "lng tanker struck by unknown projectile in strait of hormuz ukmto mena fn",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFRtVUJ1UFMteUpYZ0VxMFR6Z1c0bUtyZEJOMEZmMWZ1cFhpeHlmSFVxSTRpNktlZzh0aG1DbFZZMnpXSzBneGV6RVBJbTVYeWpuWFlDZndBYk1ONzhEcXJmTzlRQ0t6UEJlWHJMeDJ2VU1OWTREb2htTnFnVVZ0ZVV2UXNoMDQ5MGd6SVJhTnljTFRqQl9tbHlNWQ",
-          "published_at": "2026-12-03T17:15:01Z",
+          "article_id": "art_bec460a57e4a437a",
+          "title": "Iran's Revolutionary Guards Say Tanker Hit Sea Mine in Strait of Hormuz - ASHARQ AL-AWSAT English",
+          "title_key": "iran s revolutionary guards say tanker hit sea mine in strait of hormuz asharq al awsat english",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdzNzUWpkLWJoZUV1UTRfUDNrekxGVUZwZEJIX01MSklybUY3Q0FDSi1ISEpDN2lNSnBNM3UzYlBDa3h2d2pBN2xQampEb21Md0JoaEVycmJyT2tKdS11Q3JrR3JzcmY0Qk0tQmZpY0FyOFVFcEY3VGJjLUpNbWZGTVYtTHJLVFpFVFV6VGo4R0ZJVThmb1Z6T3AxZEcxV3JNY3c1WFJub3Q",
+          "published_at": "2026-12-03T21:00:56Z",
           "observed_at": "",
           "event_at": null,
           "correction_notice": null,
@@ -2025,31 +1592,11 @@
           "description": ""
         },
         {
-          "article_id": "art_ab70ca21e259037b",
-          "title": "Three oil tankers explode after striking mines in Strait of Hormuz - AzerNews",
-          "title_key": "three oil tankers explode after striking mines in strait of hormuz azernews",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZYmp0SjhSN0FIeXBTbEd1eXlaT1VkMG9aZjRwSTZWc0hndlplRHRGUDZqMFItbHhncGNFeVZseFIxbndpWi1jZVdYcUlBOC1Idkx6eQ",
-          "published_at": "2026-12-04T13:37:00Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
           "article_id": "art_5c3e22246d88ea74",
           "title": "Three oil tankers explode after hitting sea mines in the Strait of Hormuz - News On AIR",
           "title_key": "three oil tankers explode after hitting sea mines in the strait of hormuz news on air",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0FHUE1RcnYwcy1jc205Y0tIMGNNTmdnZ0ItZkVIbDRQNUhvQklnRUYybVI0UzBrS2FuYnRSNWFkcG1NRlE0ekpOWTRQQmRKYmpOSHlwQ0s2U0lkZUZMRzlRUHZfWlhvaVJQd2JVbWZkT0xRMmUzbjhwcDFzRm9tdVR1amVGUm16MzRyVklpSkZUVXVUakNVbHVKUWZUclFE",
-          "published_at": "2026-12-04T16:03:00Z",
+          "published_at": "2026-12-04T16:07:09Z",
           "observed_at": "",
           "event_at": null,
           "correction_notice": null,
@@ -2085,71 +1632,11 @@
           "description": ""
         },
         {
-          "article_id": "art_bb45b405d65561b6",
-          "title": "Iran’s IRGC says three oil tankers hit naval mines in Strait of Hormuz - The Financial Express",
-          "title_key": "iran s irgc says three oil tankers hit naval mines in strait of hormuz the financial express",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVE5ME9nYVVxcmJzaFZDQUlONW92akFQcDYwQ2RBMldXOE5hWVJ3ZzZwV1o5VTFOZk5TWGZMSGxrdUYweVNsUWxHU3BkQjh6Tk8wRm9qQW5SRmJzZU1nS0hlb2tFeE5mXzh6VGdta0Znb2lLb1dORXl5OS0wNGl6S3d6enJXcWQwWGRQRDdjcTB3Ymw2UXdReDhrcXJWSTlwaHZwYkI3Zm9zSnRDV3g5a2RrQncxXzIzOG5WSnhBdVpOSjVVREHSAdIBQVVfeXFMTWd4c2Fvc3ptbmwtUTNUbnhCQ1A2d3MxR19xak53cGNQRzhqb1h0eE1RVmM3YzJBYW5KN1huc1FSb21HblpiZmdBT2VQblZHXy1ZcEpjSGFDdWdsUVBfX1QzaFRLNy0tVW9MUll1VkxnTjZ2YVpRbUhQcWNONVF1Z1ZsMUVHM1ZVY0NrSGlmM2RvVnU2NUE1MW8wZE5tRFBFRHBjTXRTb3QtQ0JLWnRkOXZNN0IzWDlwSDktRTRhOXlrT01SREVDQkxiakJwX2ZnZkxn",
-          "published_at": "2026-12-04T18:04:19Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
           "article_id": "art_7b75067df2d8b014",
           "title": "Tanker catches fire off Fujairah as Iran’s Guards claim three more mine strikes in Hormuz - The Insight International",
           "title_key": "tanker catches fire off fujairah as iran s guards claim three more mine strikes in hormuz the insight international",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTdDWkZvTDV5ZWRkNVEzQ0lSZXZZWkZPY3ppek9TTFdlcnRBbkY2bnhPMzhMdUNnRFMzU044ZHNGVmVESGxKT1QtS2JySTYtaWpkVWJCQkZRb1JhdUdmRUJLa3BBZUVhakJOaE90MEZEZDhxSzAxSkMyNldURkpxOGZGdkFGMDFSSS02ZnU4OXhScVAwTHVJQVIwS3I1S0l4dEpNS3oxS0k5VWNxVmk0dWNQRklaM3ZjSVJ3QldQQWJUQQ",
           "published_at": "2026-12-04T18:36:52Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_92301c1e1e8088e0",
-          "title": "Iran's Revolutionary Guards: 3 Oil Tankers Hit Naval Mines in Strait of Hormuz - ASHARQ AL-AWSAT English",
-          "title_key": "iran s revolutionary guards 3 oil tankers hit naval mines in strait of hormuz asharq al awsat english",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkQzVFVBQS0tR1VlZC1MakcwWnFHS2IyamxRVWlNSzdyczRGbW9aSjlIcnpSdEkyd0dGSmdNVTBPVmJJV3BBSmZka2l2MFdjZWg4enpjUUx0cjRPT2EtUW5SblExQldxZG9PT05relJPcmg4Q3ZReTE1UWpLUURoUkE0WGt5dHQ1SVQ1SklMNjZYX1ZBVGxhSkYwN09YTEl5ZVdCT2FGM08yN1ZWSXFRUw",
-          "published_at": "2026-12-04T18:50:37Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        },
-        {
-          "article_id": "art_410e38eca3990830",
-          "title": "Iran says three oil tankers hit naval mines in Strait of Hormuz - The Economic Times",
-          "title_key": "iran says three oil tankers hit naval mines in strait of hormuz the economic times",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa3Voamgya3BhSVE5TndWMFJreWVKNWVkN29rWGhJY0psWVM1OWRwMGVpb3BXVk9XMzZJRDBUcG9oNldlay11WmYwSU1CcnVmbnpPeEp5NWdjcGQzUlF5UGxpWmhXUEN5WkQ2bTdubVpFVXl0RXU2clVQTFU2ZkJsdDlkZmlLeDU5dThIZlZOMVdwdE9LOTIyYXRaLUxsOUJHWnNrUGhuSk15TGlONWxJUURtS0U1TG9lWFZSM3pGMEM0QVVseXBUZTgzRFVzU2xqUy1UaUk1Rks3akR1Y0t1OdIB5gFBVV95cUxNbnBjN241cWNWYmlsSER1RkNXbm4yOTZUMVFSWVFlTWE5YTRCUlVwWEVKQ2t2bWlZQVZ1X19nR2MxX0RLM2NURDRnODJheUNKUnRtWm5aNG53ejNxaFV5Rjl6LUxXRm53d3U0MGJCZjlKSHVnalA4eEFyRlEwN3h4eVZIdjN6R3ZJN1hvLXVhMFczUWNMMGdic3dtNHQzQWFlMlRtdGh2X3FCclNxbVlXUC1Fb1FaeF9WY0JfbWNMd1VjZ0MtdTkwSmlWMTFLd1pPd2JObDI0STRZc3V1UU9yWk85elhRUQ",
-          "published_at": "2026-12-04T19:16:02Z",
           "observed_at": "",
           "event_at": null,
           "correction_notice": null,
@@ -2183,12 +1670,283 @@
           "classification": "OPERATIONAL_SIGNAL",
           "signal": "RISK_SEVERE",
           "description": ""
+        },
+        {
+          "article_id": "art_a9a83af525d6f75d",
+          "title": "Iran’s Guards say five tankers hit mines in Strait of Hormuz - Intellinews",
+          "title_key": "iran s guards say five tankers hit mines in strait of hormuz intellinews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGxwNW82VklNYWRYdTd2MGNoTF9qUEJDamM5NnBYTlpQbFFtcGdWcG14bGhEU3VPVFZ1bzdkM2hrNFVFc3hXX0JCWnl3RjNDMkN5MU9SNnVhVTdsa3lvSlFlWFItdXBIeUx5NEhyRUdxc0NESnl2TWtVN3E5N0NzSTVkbW5LcVhxbmpRaUI1WTR2dw",
+          "published_at": "2026-12-04T23:34:10Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_45fa41800af744c3",
+          "title": "U.S. Destroys Second Iranian Mine-Laying Sea Drone in Strait of Hormuz Within a Week - Defense Mirror",
+          "title_key": "u s destroys second iranian mine laying sea drone in strait of hormuz within a week defense mirror",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEV6S1R2b0tIeEhMWWFEdjZsTVRVX1BTaktTVldBb3lyV2VjMUlTaVFxcWhLNlFILU1mb2hhdUFxRldlQ2tfWjgzTGRjUlMtb1RfRFNhcjVRZFBLR3R3eU5xdkRiR1JBVktpOWkzRnNLdnZGQUlya0Q5aHNielhxZG1JWnNCaG1uUlpibEswaDNJS3FfRUsyUmFfbEo4YWV5V2kzSVJkeEVRNGNHc2pLNEhYVU9Nd0Nad0p2elln",
+          "published_at": "2026-12-05T04:54:25Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
         }
       ],
-      "article_revisions": [],
+      "article_revisions": [
+        {
+          "id": "32d6af7cb5ac8429b91c",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmNvbndjUUE2WXFhdVgzOFBtRjItTmlsRVNoR0lRU01VQjI3bjRoWmhSTWxQdVFjN3JCWTJwU0UteTFsMTM0VGY3bU82ZERmS0hqUE03NEs0eFhtcnFMcXFKQXhvZjhpdjB1NGNjdlc3VUUyNXBqN2lFMDhJd19mUU9OQVhPNC05ejZJY01pQV8yRThtOF81elo0U3FiZEhUT2lFNDNpdng",
+          "detected_at": "2026-12-05T19:28:16Z",
+          "kind": "CONTENT_UPDATE",
+          "before": {
+            "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-04T12:37:38Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "after": {
+            "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-04T19:13:45Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "human_review_recorded": false
+        }
+      ],
       "importance": 97,
       "operational_impact": "MATERIAL",
       "operational_eligible": true
+    },
+    {
+      "event_id": "evt_679a75ebd9f938bf",
+      "topic": "security",
+      "first_seen": "2026-12-05T03:58:40Z",
+      "last_seen": "2026-12-05T03:58:40Z",
+      "headline": "Iran, US trade accusations over mine threats in Strait of Hormuz - CGTN",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_cc9a5ffae9964d03",
+          "title": "Iran, US trade accusations over mine threats in Strait of Hormuz - CGTN",
+          "title_key": "iran us trade accusations over mine threats in strait of hormuz cgtn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk0yUnM0Sl9JNWNqc3BUeC1HcmI0eEpVOU8yX21GQWtSdXhQMWV1WkdDU0h5Tk5lakNlR1VDZEo2bzFWNlpEbEpMQWw2OHF3T3ZCTnFPLXpmSjA1dDZZTGdMQTRpVk1RRXhUNGFQQU4teW1MQ29Bc25KMml3OHB2TDEtYWZfb0N2ck95TWVxdVYxUUhDZTljdGpIMElMS3c2QUE5b3BNSkNwMEtCenlybUVvXzU4ZGhBcFRmUg",
+          "published_at": "2026-12-05T03:58:40Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_e638fa3303e021cd",
+      "topic": "security",
+      "first_seen": "2026-12-04T18:14:05Z",
+      "last_seen": "2026-12-05T00:35:04Z",
+      "headline": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - WJAR",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_ac0fb4264e8c7ae9",
+          "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists - gCaptain",
+          "title_key": "u s destroys second iranian mine laying drone as hormuz threat persists gcaptain",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlXQUwwNTR0cUJlNEpfVUVLZS0tZldrTkVOWTRIOXpOTWVLdkZGYmM4b2ZILThKTk53U0d2aUR3VVFtc3N0cXN4dFQ3S0V6b0R2Vzd3bjNDR255Qjg1eTdxNGN4X3FrSjZ2cE8xZTFfWS1iSFhVbnA4MkkzNjdHdUpiTi1YQ3gxRkt6NTlaU0dBdFN2djZ6TQ",
+          "published_at": "2026-12-04T18:14:05Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_a17b5ff45d68941b",
+          "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
+          "title_key": "us forces destroy mine laying drone boat in strait of hormuz stars and stripes",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmNvbndjUUE2WXFhdVgzOFBtRjItTmlsRVNoR0lRU01VQjI3bjRoWmhSTWxQdVFjN3JCWTJwU0UteTFsMTM0VGY3bU82ZERmS0hqUE03NEs0eFhtcnFMcXFKQXhvZjhpdjB1NGNjdlc3VUUyNXBqN2lFMDhJd19mUU9OQVhPNC05ejZJY01pQV8yRThtOF81elo0U3FiZEhUT2lFNDNpdng",
+          "published_at": "2026-12-04T19:13:45Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_2f3fb8c36ed76948",
+          "title": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - WJAR",
+          "title_key": "us strikes second iranian sea drone trying to lay mines in strait of hormuz centcom wjar",
+          "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPVTZWRUh4T1JLYXdQRkJnLVRlWXR3ek0yaUREYzBaYjFKYm1EaWdHZHliVXl2WHVzOExtZHdiOW5FNUJfU0Zfdm5xU0hXU0x2U3dzUXNYUTA4VzltaEVvcngteG5UNmpDOUFoT1dyNFRuYmlhOHBPT29nRFBUd0dRQjQ2Y05OTnczNFVsclVoVWFXejRnODc4NGxDdlRuVmtRbTdSRk0zcmpqTUFJMnNJR1UxalhINmJZenRxMnJiRHZQR3dUV1BmcXZFbFoxdUREcGpJZURpcnlJM1A1b0FuRE1SbUpNNV92RlVaUDZsVDJZQlU3WFJGeG5jMFNOUjE2SjB4LURHa3N6ckplVjZWN0VWYkJFOTNtSmNBNW5FRXR6WDctdU93dVYxZWdOQk1rZVV1YUpfMDdLcDl3cXJsVFNyQ3M3Q09JU1dFUkR6Y2xjT2Rsd2J3LV9HVVk0MVNXQnMzaXI3cVdPX1NkQ1VnTmZB",
+          "published_at": "2026-12-05T00:35:04Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_6f0e4d4811d82a72",
+      "topic": "maritime",
+      "first_seen": "2026-12-04T19:39:00Z",
+      "last_seen": "2026-12-04T22:24:00Z",
+      "headline": "Iran Escalates Strait of Hormuz Attacks Amid US Blockade - Demokratis.co.id",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_07bfa493c28f2702",
+          "title": "US Iran Blockade Escalates Attacks in Strait of Hormuz - cwibc.co.id",
+          "title_key": "us iran blockade escalates attacks in strait of hormuz cwibc co id",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNnJ4R0l2UTVBenRiclgwR29nUE1ETmFZUlpVZDZabkZWUTg0cXcyZElQQ0ItblFKOEE1NHlHOWY0NGpNZl9fVkhpa3lTRDRIbUR1TVRIelZEeVExemc4Z01wZ25idw",
+          "published_at": "2026-12-04T22:20:00Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "maritime",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "ACCESS_RESTRICTED",
+          "description": ""
+        },
+        {
+          "article_id": "art_4c284f66cfc5daf5",
+          "title": "Iran Escalates Strait of Hormuz Attacks Amid US Blockade - Demokratis.co.id",
+          "title_key": "iran escalates strait of hormuz attacks amid us blockade demokratis co id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBb3NFWWpvVEdCZXVNYVcyd3M0Y0xoRE1GNDhWc3I2d1RDN1V4ajd2VjZTajNSVkYwbEpTb0l4b3dYTk1pWjFVRnpuRUIwLXZPZ1l0WTlfYnpPMmlrZVY4TGpkYi1zV2o0bk5R",
+          "published_at": "2026-12-04T22:24:00Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "maritime",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "ACCESS_RESTRICTED",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
     },
     {
       "event_id": "evt_6f0fff277c830b70",
@@ -2248,7 +2006,7 @@
           "title_key": "middle east oil recovery suffers setback from attacks on tankers",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ",
           "published_at": "2026-12-04T16:45:48Z",
-          "observed_at": "2026-12-05T19:27:48Z",
+          "observed_at": "2026-12-06T01:08:00Z",
           "event_at": null,
           "correction_notice": null,
           "source_id": "bloomberg",
@@ -2316,9 +2074,9 @@
       "operational_eligible": true
     },
     {
-      "event_id": "evt_7c92d483d7667b00",
+      "event_id": "evt_266af45ea3d6c771",
       "topic": "security",
-      "first_seen": "2026-12-02T02:21:00Z",
+      "first_seen": "2026-12-02T04:38:00Z",
       "last_seen": "2026-12-04T14:47:54Z",
       "headline": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
       "classification": "OPERATIONAL_SIGNAL",
@@ -2468,57 +2226,32 @@
           "description": ""
         }
       ],
-      "article_revisions": [],
+      "article_revisions": [
+        {
+          "id": "cc028c2bb004d6c1e9c4",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw",
+          "detected_at": "2026-12-05T19:28:16Z",
+          "kind": "CONTENT_UPDATE",
+          "before": {
+            "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters",
+            "description": "",
+            "signal": "RISK_SEVERE",
+            "published_at": "2026-12-02T20:42:19Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "after": {
+            "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters",
+            "description": "",
+            "signal": "RISK_RESTRICTION",
+            "published_at": "2026-12-02T20:42:19Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "human_review_recorded": false
+        }
+      ],
       "importance": 66,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_ab2e23d4877c6306",
-      "topic": "security",
-      "first_seen": "2026-12-04T13:30:04Z",
-      "last_seen": "2026-12-04T13:30:04Z",
-      "headline": "Hormuz tanker attacks: 21 hits in 50 days off Oman’s Musandam - Il Politico Web",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_64f95a7cccd8fc5a",
-          "title": "Hormuz tanker attacks: 21 hits in 50 days off Oman’s Musandam - Il Politico Web",
-          "title_key": "hormuz tanker attacks 21 hits in 50 days off oman s musandam il politico web",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVUhvSHZFZUNHWDRPTmlXR3kxQjdFVlpEQVBGQk9DeFFPMFhGOGhfcmRLLWhtTzVzZlMyNmJ6S24xdXFKTVZnVi1zTUNvNWFZRUo2cExBQk4ya3QzdXlUdVd1QTBtTGg1TXNzZi1OQkk3bmEyT2pqeV9hYms2VW4tTA",
-          "published_at": "2026-12-04T13:30:04Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -2620,7 +2353,7 @@
           "title_key": "why are attacks intensifying in the strait of hormuz and what s next",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E",
           "published_at": "2026-12-04T12:05:38Z",
-          "observed_at": "2026-12-05T19:27:48Z",
+          "observed_at": "2026-12-06T01:08:00Z",
           "event_at": null,
           "correction_notice": null,
           "source_id": "aljazeera",
@@ -2681,6 +2414,55 @@
           "topic": "maritime",
           "classification": "OPERATIONAL_SIGNAL",
           "signal": "TRANSIT_CONFIRMED",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_b756c744739eeb9d",
+      "topic": "maritime",
+      "first_seen": "2026-12-04T11:34:59Z",
+      "last_seen": "2026-12-04T11:34:59Z",
+      "headline": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_82f307c3ecb31a92",
+          "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
+          "title_key": "us targets mine laying vessels in the strait of hormuz amid blockade disrupting global oil markets abc news breaking news latest news and videos",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B",
+          "published_at": "2026-12-04T11:34:59Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "maritime",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "ACCESS_RESTRICTED",
           "description": ""
         }
       ],
@@ -2865,7 +2647,7 @@
           "title_key": "centcom forces destroy 2nd irgc mine laying sea drone united states central command mil",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHRYeGlLWFJZRHQza25DRmZhYlhoaDhNU1BuMnJBM0VFM2VwdjZhYUY1aGJrek9JNXRSd192TmFfMVNRaXpremtZTFlPRUVCcHR6REk2bU9aMU9ZdWR2MW1kemhrOTlyNjlQTERXZjkxMVRHWVU3eko0YURQMlJXNF9aRU5rM05SV3ZtUEx3VllpNlhQdlpyTHUtMVNvamxzRDNaWVEwSDE3U3J5dWpLY0N2QUZweTg",
           "published_at": "2026-12-04T00:00:00Z",
-          "observed_at": "2026-12-05T19:27:48Z",
+          "observed_at": "2026-12-06T01:08:00Z",
           "event_at": null,
           "correction_notice": null,
           "source_id": "centcom",
@@ -2931,6 +2713,55 @@
       "importance": 89,
       "operational_impact": "MATERIAL",
       "operational_eligible": true
+    },
+    {
+      "event_id": "evt_9902793197f77cda",
+      "topic": "security",
+      "first_seen": "2026-12-03T18:04:49Z",
+      "last_seen": "2026-12-03T18:04:49Z",
+      "headline": "Iran Claims 5 Hormuz Mine Strikes And Won’t Name A Single Ship - https://houseofsaud.com/",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_02dc299a2e50ece0",
+          "title": "Iran Claims 5 Hormuz Mine Strikes And Won’t Name A Single Ship - https://houseofsaud.com/",
+          "title_key": "iran claims 5 hormuz mine strikes and won t name a single ship https houseofsaud com",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYenk0TVBpMVVDY2lvYW1ubkU2czJobE8yczlrb1Q0cVFnWkstNnRlR05LZmJkN0NTWHJzWk5sX1RMbHRFaGFqSVRxX0trMWhSXzdzb2Iwc1hWVGF2YXJHZE5EOA",
+          "published_at": "2026-12-03T18:04:49Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
     },
     {
       "event_id": "evt_cabdd0e48f8ceda9",
@@ -3078,6 +2909,75 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_22e723ae7fc3e556",
+      "topic": "security",
+      "first_seen": "2026-12-03T14:41:45Z",
+      "last_seen": "2026-12-03T15:36:15Z",
+      "headline": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz - gCaptain",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_832435dc0e7afec3",
+          "title": "150 ships targeted, 26 killed in attacks in, around Strait of Hormuz - Anadolu Ajansı",
+          "title_key": "150 ships targeted 26 killed in attacks in around strait of hormuz anadolu ajans",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3JNYkR0OVlTT0IxelJXbUhhQy11R0Jvdnk5Y2F3N2NQMENmZV9kT0JZV1V5TjJvTlJXdXpaUVFGb2tuS0RVQ2hrck95dmR5b293Wk1DMFFyTXZWTVFib2ZSY01PSWZkcW9abGlJYmUyc3dLYmVUdm5XblNKODY0YmdJRGtpM1BrRWZiOFNXd3ZrUkl2ZlNzZzlPcWRZakhfSnR0YlI1eU1RX2c",
+          "published_at": "2026-12-03T14:41:45Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        },
+        {
+          "article_id": "art_bb0e31aec08a4413",
+          "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz - gCaptain",
+          "title_key": "imo confirms more than 150 ship incidents as attacks surge around strait of hormuz gcaptain",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlZxekFSSFh3clB4bDZXcVV0RmxNUHZYV2FmTjktWU90WkJtYTVFb3F2YW1IbEhMSG9BT1lOS3dXX3dLdVIxYnlHNnkwdHNLajZWamxrMnFqbVA4aE9GZV9WXzY3XzFzdEg2V0lEMlBBVjdVVW8yVm1oaFM3LWNDMHdvYkRiZkotTENTMVNLMGNfZnpBQUstRmc3TGRoSWpTUjJ5dGtmUQ",
+          "published_at": "2026-12-03T15:36:15Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_8270a89f949eaaef",
       "topic": "security",
       "first_seen": "2026-12-03T15:30:06Z",
@@ -3106,55 +3006,6 @@
           "title_key": "iran threatens to attack ai data centers as fighting escalates around strait of hormuz democracy now",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSFpXQjBaa3p1bW1wdHhHYzg0VElmRl9yWldObkZYNExQY1lLblE1ZnB0b2J1SHcySFBkRy1SLVF1dkdYd1pVX3lkdjR2NXI3cVk3VkMzTjRtUEtHY0w2dkdGM1hremFMbFNZRFI1R05XdnN0WkQ5ajdVVHc5U09MYXVLMXNVbENYcEZBRFdZMDhwMUwyaE9WaU5FeThCbVRLWEVFUkFQMVdWX3VjUkFIQTk4M3FHQndYVmhmYk4wRkFxNHhJQUlYNXhHYXR4b2M1",
           "published_at": "2026-12-03T15:30:06Z",
-          "observed_at": "",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "security",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_SEVERE",
-          "description": ""
-        }
-      ],
-      "article_revisions": [],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_22e723ae7fc3e556",
-      "topic": "security",
-      "first_seen": "2026-12-03T14:41:45Z",
-      "last_seen": "2026-12-03T14:41:45Z",
-      "headline": "150 ships targeted, 26 killed in attacks in, around Strait of Hormuz - Anadolu Ajansı",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_832435dc0e7afec3",
-          "title": "150 ships targeted, 26 killed in attacks in, around Strait of Hormuz - Anadolu Ajansı",
-          "title_key": "150 ships targeted 26 killed in attacks in around strait of hormuz anadolu ajans",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3JNYkR0OVlTT0IxelJXbUhhQy11R0Jvdnk5Y2F3N2NQMENmZV9kT0JZV1V5TjJvTlJXdXpaUVFGb2tuS0RVQ2hrck95dmR5b293Wk1DMFFyTXZWTVFib2ZSY01PSWZkcW9abGlJYmUyc3dLYmVUdm5XblNKODY0YmdJRGtpM1BrRWZiOFNXd3ZrUkl2ZlNzZzlPcWRZakhfSnR0YlI1eU1RX2c",
-          "published_at": "2026-12-03T14:41:45Z",
           "observed_at": "",
           "event_at": null,
           "correction_notice": null,
@@ -3274,9 +3125,107 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_266af45ea3d6c771",
+      "event_id": "evt_dab9771197f7b6ef",
+      "topic": "security",
+      "first_seen": "2026-12-03T08:00:00Z",
+      "last_seen": "2026-12-03T08:00:00Z",
+      "headline": "Qatar blames Iran for attack on LNG carrier near Strait of Hormuz - Shipping Telegraph",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_62a7c8c04f834f0a",
+          "title": "Qatar blames Iran for attack on LNG carrier near Strait of Hormuz - Shipping Telegraph",
+          "title_key": "qatar blames iran for attack on lng carrier near strait of hormuz shipping telegraph",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNF9YMXdPQXJHSEtWaHNxeGJJUDhBVnZsNVJJZnBkdUttVDFaS2JCN3JGRmNqZmtZdVppc2VDbWhsbGJESVY4TWdqa2o2NndnZlVsZ3FlanNybGlaMEFSVUV0SDVIcHJNUzVyVzhvMHZid3NoVEM3VUlmaXAxaDZ2NG0yNkF6dlVPSENiQmFMX2luNGtSWlBYRExoQ0xNSUk0SmxzNDhR",
+          "published_at": "2026-12-03T08:00:00Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_4b4881fde47f7445",
+      "topic": "maritime",
+      "first_seen": "2026-12-02T22:33:11Z",
+      "last_seen": "2026-12-02T22:33:11Z",
+      "headline": "Oil Tanker Traffic Through Hormuz at Near Standstill as Attacks Strain Iran Truce - EnergyNow.com",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_dc7729ac4991316c",
+          "title": "Oil Tanker Traffic Through Hormuz at Near Standstill as Attacks Strain Iran Truce - EnergyNow.com",
+          "title_key": "oil tanker traffic through hormuz at near standstill as attacks strain iran truce",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUpxaG5ETU12d1BLVHVRRWp0dUczREEzR2JpU01zS1ItdTNpQjJtRDNvYUg0aDhvVk80dF9rMXlyVVlRcEZOZEJhWlhhZEdqZ2czTVhHYjl1RVYyZmZYcEpMLXhwMFp4b1FUd05SeG5TeUFyQ2h4Ny1vby1nVDFIMGJkRjNSZmt3X1lGOHlYU1ZqUlMwcHFwdlltUVRCX1BPMGVVRUJhYTF5cnBUVUJrODNn",
+          "published_at": "2026-12-02T22:33:11Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "maritime",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "TRANSIT_CONFIRMED",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_7c92d483d7667b00",
       "topic": "risk_restriction",
-      "first_seen": "2026-12-02T04:38:00Z",
+      "first_seen": "2026-12-02T02:21:00Z",
       "last_seen": "2026-12-02T20:42:19Z",
       "headline": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters",
       "classification": "FACT",
@@ -3346,33 +3295,58 @@
           "description": ""
         }
       ],
-      "article_revisions": [
-        {
-          "id": "cc028c2bb004d6c1e9c4",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw",
-          "detected_at": "2026-12-05T19:28:16Z",
-          "kind": "CONTENT_UPDATE",
-          "before": {
-            "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters",
-            "description": "",
-            "signal": "RISK_SEVERE",
-            "published_at": "2026-12-02T20:42:19Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "after": {
-            "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Reuters",
-            "description": "",
-            "signal": "RISK_RESTRICTION",
-            "published_at": "2026-12-02T20:42:19Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "human_review_recorded": false
-        }
-      ],
+      "article_revisions": [],
       "importance": 46,
       "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_1d3818dd41e45c47",
+      "topic": "security",
+      "first_seen": "2026-12-02T18:44:33Z",
+      "last_seen": "2026-12-02T18:44:33Z",
+      "headline": "Iran Seeks to Expand Scope of Its Strait of Hormuz Attacks - The Maritime Executive",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_02871fab2f3083e5",
+          "title": "Iran Seeks to Expand Scope of Its Strait of Hormuz Attacks - The Maritime Executive",
+          "title_key": "iran seeks to expand scope of its strait of hormuz attacks the maritime executive",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnU2VUNZak4xQkpoOVBMZm9STE92aXpGMHk2aFlkWXd4ak81UXE5dTdIWEhOeURELTRCQmozbll5VExzQzFiSGZWc0dlZnoyaVp0dmlWV0d3RnoyLWJ4dG9kSjI5aTF1RV82VWpSVUxqa3g0RFItaTNZdmxjVktvX2dkTVo5MXRSMWFzY204aHhqN1oyNTFlVl9Zd2ZzUQ",
+          "published_at": "2026-12-02T18:44:33Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "security",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "RISK_SEVERE",
+          "description": ""
+        }
+      ],
+      "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -3425,9 +3399,9 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_bd9092ab57f340cc",
+      "event_id": "evt_26d020390a10fb9f",
       "topic": "risk_restriction",
-      "first_seen": "2026-11-28T23:18:12Z",
+      "first_seen": "2026-11-30T02:18:00Z",
       "last_seen": "2026-12-02T15:01:22Z",
       "headline": "Three tankers 'on fire' after being struck in Strait of Hormuz, Iran claims - TradeWinds News",
       "classification": "OPERATIONAL_SIGNAL",
@@ -3557,23 +3531,23 @@
       ],
       "article_revisions": [
         {
-          "id": "d4b5904b10de994cdeef",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmVVZXhscEkzRG5yMnpEVUJfWF83RjBZYXlKc3ZuV3lfY25fZjQ3TlV5ejJ1aENEUWR6Z3RDeXZzTXFaUDRURjJOcFQtRjc0cllsOXh1d2liU3Q5b2xHa1h1TTBRNGVtT18tdGVGbi1TSDBjdTh5YmppTXMycG8yQnczLXZ6aVhhODNYYWh6ZTlrR1ZiRkpPQTdfYlBMTWhHOVNN",
-          "detected_at": "2026-12-02T21:57:12Z",
+          "id": "adf0f16fe5640a7c3217",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFSaTl5dGlOdVRtQ1dFVkFwMVJmV3NxNHFUd3NwOWNvWmR6YWlteUNlUnhqZDBJWWpDcmFsUDN4Q0hUWnVtX09QTnJLQXMwbE9XNWVwaFNqRVRYSG1ySHBTeVk5eWN4N0hzUzZfakgzWmRweFMyckpKb3k1Ni1JWkhuUktxcFFVczUwYQ",
+          "detected_at": "2026-12-05T02:37:26Z",
           "kind": "CONTENT_UPDATE",
           "before": {
-            "title": "Mines or missiles?: What’s behind dozens of vessels being hit in the Strait of Hormuz - Middle East Eye",
+            "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz - The National",
             "description": "",
             "signal": "RISK_SEVERE",
-            "published_at": "2026-12-01T21:49:00Z",
+            "published_at": "2026-12-04T05:55:14Z",
             "event_at": null,
             "correction_notice": null
           },
           "after": {
-            "title": "Mines or missiles? What’s behind dozens of vessels being hit in the Strait of Hormuz - Middle East Eye",
+            "title": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz - The National",
             "description": "",
             "signal": "RISK_SEVERE",
-            "published_at": "2026-12-01T21:49:00Z",
+            "published_at": "2026-12-04T09:09:25Z",
             "event_at": null,
             "correction_notice": null
           },
@@ -3634,9 +3608,9 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_e2a9575f53f1b9ae",
+      "event_id": "evt_2953d78379c1610b",
       "topic": "risk_restriction",
-      "first_seen": "2026-11-30T03:13:22Z",
+      "first_seen": "2026-12-01T21:49:00Z",
       "last_seen": "2026-12-02T13:33:59Z",
       "headline": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
       "classification": "OPERATIONAL_SIGNAL",
@@ -3662,7 +3636,7 @@
           "title_key": "lng tanker hit by projectile in strait of hormuz ukmto says",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8",
           "published_at": "2026-12-02T13:33:59Z",
-          "observed_at": "2026-12-05T11:07:00Z",
+          "observed_at": "2026-12-06T01:08:00Z",
           "event_at": null,
           "correction_notice": null,
           "source_id": "reuters",
@@ -3776,6 +3750,79 @@
         }
       ],
       "article_revisions": [],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_2d6a4b75db7f9d95",
+      "topic": "maritime",
+      "first_seen": "2026-12-01T11:59:50Z",
+      "last_seen": "2026-12-02T08:10:20Z",
+      "headline": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated tho - Facebook",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_29bcefba1c88ec21",
+          "title": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated tho - Facebook",
+          "title_key": "gma news watch smoke was seen rising from a vessel around the strait of hormuz early morning on wednesday dec 2 tehran has imposed restrictions on vessels wanting to pass through the strait of hormuz and has attacked ships it says violated tho facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkEzdzhuLWIycnc0bGhRRXBOQkdRNndNamRwSXVCbFI1aVkyUlZiUVN3LTc2Si1iR255R21NZFJMWjlnRXhlb2dnZkF2dVFpYXM2VHhVSGVlSW1jMHBxaFpmdzM5VHFLcWdqNGVLMkVQVDdYU0NIRERTQ0tVZjJfSWpyc0dnRFdwQm1sd0UwcVZCaV9wSV96MXVKWW9CaDNQcFFQUUJsRVBPWHZrVVJFa2N5T0NkNmVZQXVNakVhUWhuUE5adXBncURiWGZvb3ZBd0YwTw",
+          "published_at": "2026-12-02T08:10:20Z",
+          "observed_at": "",
+          "event_at": null,
+          "correction_notice": null,
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "maritime",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "ACCESS_RESTRICTED",
+          "description": ""
+        }
+      ],
+      "article_revisions": [
+        {
+          "id": "4b827b726d18d22be845",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkEzdzhuLWIycnc0bGhRRXBOQkdRNndNamRwSXVCbFI1aVkyUlZiUVN3LTc2Si1iR255R21NZFJMWjlnRXhlb2dnZkF2dVFpYXM2VHhVSGVlSW1jMHBxaFpmdzM5VHFLcWdqNGVLMkVQVDdYU0NIRERTQ0tVZjJfSWpyc0dnRFdwQm1sd0UwcVZCaV9wSV96MXVKWW9CaDNQcFFQUUJsRVBPWHZrVVJFa2N5T0NkNmVZQXVNakVhUWhuUE5adXBncURiWGZvb3ZBd0YwTw",
+          "detected_at": "2026-12-06T01:08:19Z",
+          "kind": "CONTENT_UPDATE",
+          "before": {
+            "title": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated those restrictions, as it seeks to assert control over the strategic waterway and exert pressure on Washington. The port city of Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of Hormuz, which carried nearly one-fifth of global crude oil supplies before the start of the Iran war. | via Reuters Courtesy: Reuters Visit www.gmanetwork.com/news for updates. - Facebook",
+            "description": "",
+            "signal": "ACCESS_RESTRICTED",
+            "published_at": "2026-12-02T08:10:20Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "after": {
+            "title": "GMA News. . WATCH: Smoke was seen rising from a vessel around the Strait of Hormuz early morning on Wednesday, Dec. 2. Tehran has imposed restrictions on vessels wanting to pass through the Strait of Hormuz and has attacked ships it says violated tho - Facebook",
+            "description": "",
+            "signal": "ACCESS_RESTRICTED",
+            "published_at": "2026-12-02T08:10:20Z",
+            "event_at": null,
+            "correction_notice": null
+          },
+          "human_review_recorded": false
+        }
+      ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
@@ -4776,7 +4823,7 @@
       "topic": "risk_restriction",
       "first_seen": "2026-11-22T00:23:48Z",
       "last_seen": "2026-11-24T18:56:16Z",
-      "headline": "Iran strikes two tankers in an hour while transiting Strait of Hormuz - TradeWinds News",
+      "headline": "UKMTO reports two tanker strikes near Khasab as Iran cites mine blast - Marine News Magazine",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -4788,41 +4835,12 @@
           "tier": 2,
           "official": false,
           "weight": 2.0
-        },
-        {
-          "source_id": "tradewinds",
-          "source_name": "TradeWinds",
-          "source_domain": "tradewindsnews.com",
-          "tier": 4,
-          "official": false,
-          "weight": 3.8
         }
       ],
       "source_ids": [
-        "marinelink",
-        "tradewinds"
+        "marinelink"
       ],
       "articles": [
-        {
-          "article_id": "art_a9b9c191efa8a7c9",
-          "title": "Iran strikes two tankers in an hour while transiting Strait of Hormuz - TradeWinds News",
-          "title_key": "iran strikes two tankers in an hour while transiting strait of hormuz",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMldqZEpCTTE3WmswLXJpU3g2Umpic3lOODJKOFNxV0FfdHVpNTNMTFN2NU9TRmViOVpFLWREWm9OLVNUNnQ5VW9wMEVhclNmUFFnZ2RuRUJidmdqWkYzV29lUUZFTWMwU0xXY1pxX0phTUt6d0dVMVUzR1EyMzl1ZEVzSGdJNGJ2ck9DbDM2QzUtS1prV2NPNTlTTUNxbUt3SDdSS3IxdjZxZ3lkY0xZb1hjSTQ1d3laNVBMeA",
-          "published_at": "2026-11-22T00:23:48Z",
-          "observed_at": "2026-11-23T08:03:37Z",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "tradewinds",
-          "source_name": "TradeWinds",
-          "source_domain": "tradewindsnews.com",
-          "tier": 4,
-          "official": false,
-          "weight": 3.8,
-          "topic": "risk_restriction",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_RESTRICTION",
-          "description": ""
-        },
         {
           "article_id": "art_fbe107312d739661",
           "title": "UKMTO reports two tanker strikes near Khasab as Iran cites mine blast - Marine News Magazine",
@@ -4912,7 +4930,7 @@
           "human_review_recorded": false
         }
       ],
-      "importance": 66,
+      "importance": 63,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -5258,122 +5276,6 @@
       "importance": 17,
       "operational_impact": "CONTEXT",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_17cd4e228ae5be69",
-      "topic": "risk_restriction",
-      "first_seen": "2026-11-21T21:32:51Z",
-      "last_seen": "2026-11-21T21:32:51Z",
-      "headline": "Iran launches attacks in Bahrain, Hormuz and moves against US blockade - Euronews.com",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 2,
-          "official": false,
-          "weight": 2.2
-        }
-      ],
-      "source_ids": [
-        "euronews"
-      ],
-      "articles": [
-        {
-          "article_id": "art_9e29f50c49e79541",
-          "title": "Iran launches attacks in Bahrain, Hormuz and moves against US blockade - Euronews.com",
-          "title_key": "iran launches attacks in bahrain hormuz and moves against us blockade",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUJYOUdFdXlpMHE3RUhFVzFQTENEc2pUcEJ5WDZuckZlQjN1bF9aX055VUZUelpSSGVwT2dHLXFVQmR2Yk9IYUxPU1d0MlJhS2lWRDlWaTRleFZkeXlHTExaVTNTamZ0Y216QTJEVXpEYkdfN2pGN0xYSXZ5Y01Yb05FRE1qOVpXMW1yUWgtcEt2RVBzRURyOHJhRnZWcjNDbmh4aWI5RWE1ZDFVQW5UaTAwZFhmOVp0TEE",
-          "published_at": "2026-11-21T21:32:51Z",
-          "observed_at": "2026-11-24T04:55:33Z",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 2,
-          "official": false,
-          "weight": 2.2,
-          "topic": "risk_restriction",
-          "classification": "FACT",
-          "signal": "RISK_RESTRICTION",
-          "description": ""
-        },
-        {
-          "article_id": "art_15eb6ffb08f7fb5e",
-          "title": "Iran attacks US bases in Bahrain as its tankers get ready to break the US blockade",
-          "title_key": "iran attacks us bases in bahrain as its tankers get ready to break the us blockade",
-          "url": "https://euronews.com/2026/11/21/iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready-to-break-the-us-blockade",
-          "published_at": "2026-11-21T21:32:51Z",
-          "observed_at": "2026-11-23T20:28:51Z",
-          "event_at": null,
-          "correction_notice": null,
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 2,
-          "official": false,
-          "weight": 2.2,
-          "topic": "risk_restriction",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "RISK_RESTRICTION",
-          "description": ""
-        }
-      ],
-      "article_revisions": [
-        {
-          "id": "29e498c64672eeba6d46",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUJYOUdFdXlpMHE3RUhFVzFQTENEc2pUcEJ5WDZuckZlQjN1bF9aX055VUZUelpSSGVwT2dHLXFVQmR2Yk9IYUxPU1d0MlJhS2lWRDlWaTRleFZkeXlHTExaVTNTamZ0Y216QTJEVXpEYkdfN2pGN0xYSXZ5Y01Yb05FRE1qOVpXMW1yUWgtcEt2RVBzRURyOHJhRnZWcjNDbmh4aWI5RWE1ZDFVQW5UaTAwZFhmOVp0TEE",
-          "detected_at": "2026-11-23T08:04:20Z",
-          "kind": "CONTENT_UPDATE",
-          "before": {
-            "title": "Iran launches attacks in Bahrain, Hormuz and moves against US blockade - Euronews.com",
-            "description": "",
-            "signal": "RISK_RESTRICTION",
-            "published_at": "2026-11-21T21:32:51Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "after": {
-            "title": "Iran launches attacks in Bahrain, Hormuz and moves against US blockade - Euronews",
-            "description": "",
-            "signal": "RISK_RESTRICTION",
-            "published_at": "2026-11-21T21:32:51Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "human_review_recorded": false
-        },
-        {
-          "id": "cc807c3b1249fb06e29b",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUJYOUdFdXlpMHE3RUhFVzFQTENEc2pUcEJ5WDZuckZlQjN1bF9aX055VUZUelpSSGVwT2dHLXFVQmR2Yk9IYUxPU1d0MlJhS2lWRDlWaTRleFZkeXlHTExaVTNTamZ0Y216QTJEVXpEYkdfN2pGN0xYSXZ5Y01Yb05FRE1qOVpXMW1yUWgtcEt2RVBzRURyOHJhRnZWcjNDbmh4aWI5RWE1ZDFVQW5UaTAwZFhmOVp0TEE",
-          "detected_at": "2026-11-24T04:56:16Z",
-          "kind": "CONTENT_UPDATE",
-          "before": {
-            "title": "Iran launches attacks in Bahrain, Hormuz and moves against US blockade - Euronews",
-            "description": "",
-            "signal": "RISK_RESTRICTION",
-            "published_at": "2026-11-21T21:32:51Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "after": {
-            "title": "Iran launches attacks in Bahrain, Hormuz and moves against US blockade - Euronews.com",
-            "description": "",
-            "signal": "RISK_RESTRICTION",
-            "published_at": "2026-11-21T21:32:51Z",
-            "event_at": null,
-            "correction_notice": null
-          },
-          "human_review_recorded": false
-        }
-      ],
-      "importance": 63,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -5381,10 +5283,10 @@
     "CONFIRMED_PRIMARY": 2,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 6,
-    "SINGLE_SOURCE": 27,
-    "UNCONFIRMED": 26,
-    "TOTAL": 64
+    "SINGLE_SOURCE": 26,
+    "UNCONFIRMED": 30,
+    "TOTAL": 67
   },
-  "article_count": 142,
-  "event_count": 64
+  "article_count": 132,
+  "event_count": 67
 }
