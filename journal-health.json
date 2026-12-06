@@ -1,59 +1,51 @@
 {
   "version": 11,
-  "generated_at": "2026-12-05T14:44:26Z",
+  "generated_at": "2026-12-06T14:43:07Z",
   "ok": true,
-  "date": "2026-12-05",
-  "material_score": 8,
-  "material_archive": true,
+  "date": "2026-12-06",
+  "material_score": 3,
+  "material_archive": false,
   "news_considered": 21,
-  "new_articles": 19,
-  "source_brands": 9,
+  "new_articles": 12,
+  "source_brands": 3,
   "fetch_errors": [],
   "operational_intelligence_used": true,
   "editor_engine": "gemini",
-  "editor_assistant_status": "partial-fallback",
+  "editor_assistant_status": "ok",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "3f23bea554e2b2f3749fba8b05ff51a24fae905f06862bfaf6cdd2bc9a6e21b8",
+    "factual_packet_sha256": "944ce80bbf256edc0ab32586e0d1193d6338016afb2a99ce2344cfcd8fa614b9",
     "provider": "gemini",
-    "status": "partial-fallback",
+    "status": "ok",
     "attempts": [
       {
         "provider": "gemini",
         "model": "gemini-3.5-flash-lite"
       }
     ],
-    "validation_diagnostics": {
-      "language": "en",
-      "reason": "unseen-entity",
-      "value": "associated press and bbc"
-    },
-    "field_fallbacks": [
-      "en.sections.0.paragraph"
-    ],
     "full_output_validated": true,
-    "factual_packet_hash": "3f23bea554e2b2f3749fba8b05ff51a24fae905f06862bfaf6cdd2bc9a6e21b8",
+    "factual_packet_hash": "944ce80bbf256edc0ab32586e0d1193d6338016afb2a99ce2344cfcd8fa614b9",
     "event_ids": [
       "evt_0b074f2cec75e3f5",
-      "evt_266af45ea3d6c771",
+      "evt_903a08c473141728",
+      "evt_48b061b09158eb99",
+      "evt_2e6e6c3e38b311d5",
+      "evt_db584b4d68680358",
+      "evt_5ec636f0e24ecca8",
       "evt_6f0fff277c830b70",
       "evt_e76cb7fcc2dd7e10",
-      "evt_2d6a4b75db7f9d95",
-      "evt_26d020390a10fb9f",
+      "evt_3cc4c1a81d4fe16b",
       "evt_a6f1ce4e78561947",
-      "evt_48b061b09158eb99",
       "evt_36c4f15ae2cf5b36",
+      "evt_266af45ea3d6c771",
       "evt_5aa6c7b4fef06264",
-      "evt_ee25817a7b6ad416",
+      "evt_bd9092ab57f340cc",
       "evt_fa3393086fa476af",
-      "evt_e2a9575f53f1b9ae",
-      "evt_7c92d483d7667b00",
+      "evt_6cb8db91ef81af96",
       "evt_f5c29686777dbc1f",
       "evt_e40667d4f0da9684",
       "evt_25d1e6bd12b3df00",
-      "evt_c6824186fdca2f62",
-      "evt_8e1a2fa0f90424f7",
-      "evt_2d2d49ceb82fd0e4"
+      "evt_c6824186fdca2f62"
     ],
     "source_ids": [
       "aljazeera",
@@ -64,24 +56,25 @@
       "lloyds_list",
       "marinelink",
       "reuters",
+      "sunday_guardian",
       "tradewinds",
       "unknown"
     ],
     "verification_summary": {
-      "CONFIRMED_MULTI_SOURCE": 4,
+      "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 2,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 4,
-      "SINGLE_SOURCE": 27,
-      "UNCONFIRMED": 29,
+      "DECLARATION_ONLY": 6,
+      "SINGLE_SOURCE": 25,
+      "UNCONFIRMED": 30,
       "TOTAL": 66
     },
-    "timestamp": "2026-12-05T14:44:26Z",
-    "fallback_used": true,
+    "timestamp": "2026-12-06T14:43:07Z",
+    "fallback_used": false,
     "editorial_quality": {
       "es": {
-        "word_count": 363,
-        "template_similarity": 0.702,
+        "word_count": 332,
+        "template_similarity": 0.771,
         "repeated_sentence_pairs": [],
         "flags": [],
         "style_penalty": 0,
@@ -90,11 +83,13 @@
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 289,
-        "template_similarity": 0.83,
+        "word_count": 272,
+        "template_similarity": 0.771,
         "repeated_sentence_pairs": [],
-        "flags": [],
-        "style_penalty": 0,
+        "flags": [
+          "thin_narrative"
+        ],
+        "style_penalty": 1,
         "blocking_flags": [],
         "style_checks_passed": true,
         "human_editorial_assessment_required": true
