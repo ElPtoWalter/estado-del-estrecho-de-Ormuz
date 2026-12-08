@@ -1,6 +1,106 @@
 [
   {
     "schema_version": 2,
+    "date": "2026-12-09",
+    "generated_at": "2026-12-08T23:38:04Z",
+    "source_checked_at": "2026-12-08T20:46:47Z",
+    "assessment_id": "0e2a61e235f2286d9938e891",
+    "canonical_assessment": {
+      "state": "UNVERIFIED",
+      "family": "UNKNOWN",
+      "confidence": "BAJA",
+      "generated_at": "2026-12-08T20:46:47Z",
+      "dimensions": {
+        "passage": "PASSAGE_NOT_CONFIRMED",
+        "traffic": "REDUCED",
+        "access": "SELECTIVE",
+        "risk": "EXTREME",
+        "legal": "DISPUTED"
+      }
+    },
+    "status": "INCIERTO",
+    "status_label_es": "INCIERTO",
+    "status_label_en": "UNCERTAIN",
+    "operational_status": "HIGH_RISK_UNCONFIRMED",
+    "operational_label_es": "SIN DATOS OPERATIVOS RECIENTES",
+    "operational_label_en": "NO RECENT OPERATIONAL DATA",
+    "confidence": "BAJA",
+    "confidence_label": {
+      "es": "Baja",
+      "en": "Low"
+    },
+    "verification_ok": true,
+    "stale": false,
+    "summary_es": "No hay una confirmación operativa reciente suficiente para afirmar paso físico o interrupción efectiva. El sistema evita inferir el estado solo a partir de titulares.",
+    "summary_en": "There is insufficient recent operational evidence to confirm physical passage or effective interruption. The system does not infer status from headlines alone.",
+    "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
+    "change_en": "No material change in classification since the previous brief.",
+    "risks_es": [
+      "El riesgo es elevado y no puede confirmarse de forma fiable si el paso está abierto o cerrado.",
+      "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
+    ],
+    "risks_en": [
+      "Risk is high and it cannot be reliably confirmed whether the passage is open or closed.",
+      "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
+    ],
+    "watchlist_es": [
+      "Avisos marítimos oficiales y confirmaciones operativas independientes.",
+      "Trayectorias completas de buques y continuidad real de los cruces, no puntos AIS aislados.",
+      "Cambios en restricciones, seguros, escoltas, puertos y disponibilidad de tripulaciones."
+    ],
+    "watchlist_en": [
+      "Official maritime notices and independent operational confirmations.",
+      "Completed vessel tracks and actual continuity of crossings, not isolated AIS points.",
+      "Changes in restrictions, insurance, escorts, ports and crew availability."
+    ],
+    "evidence": [
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Bloomberg.com",
+        "source_name": "Bloomberg",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY",
+        "published_at": "2026-12-08T14:17:41Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Sinokor and Nakilat vessels struck in Hormuz - Lloyd's List",
+        "source_name": "Lloyd's List",
+        "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEdJTnBiTEdBS00tWmhWeUR6clRHekFhamZUZ0RkS0I5dWJlZkRrNnl4TDhDX2plWTIyV1JTeThjVnRNWXYxdnY4ZUt5RlZmSmQ2QlVBenNmZUI3TUlfRHhIaWxoUUlwRHdOaTNZWndKLVF2X3BDdG5LUkhDS0IzNE9OUzhCNS1D",
+        "published_at": "2026-12-08T12:05:08Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Nakilat names LNG carrier struck in Gulf attack - TradeWinds News",
+        "source_name": "TradeWinds",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlN5ek1iNEhuTDNEVkFBdWMyRVhDLU0tcG51bnFqak5IcFhTMFRLY2tQOGhkcWlWb3NiTWNldnMxQ3FlR0N4RUduNzhidWhLbi03bHRDMEhmamVncTNkRXk3T2c4NUhPU2dxSnlld295VWJWNk1NUmlaYnQ3TENTREQxZ3dHOEpwZ1NQN1FlTXBkNXl0Sk1oNVdn",
+        "published_at": "2026-12-08T11:57:51Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack - Bloomberg.com",
+        "source_name": "Bloomberg",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1UcE9uRkdHOTIyLU15eW9WVS1iOHFfSTZWdjZ3QWRKUkdtMEdPTVdwUEk4WDMzdl9qUzR1eERjeFg3eHV3d3VJVWFaVXJUZ09wU3RDaHhUVGJwYWtRMFpUYk1UQkhZZk5FSXNhWHhlRG8zQUdjQzdsZGdndlFEZkI2TUphWDlRYkdhTy1UNWJTZzBVZ3RCenZ1R3lsb1Y3UldfUlllNnlfTFdka3pQNVEzdw",
+        "published_at": "2026-12-08T08:14:23Z",
+        "official": false
+      },
+      {
+        "signal": "TRAFFIC_REDUCED",
+        "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk - CNBC",
+        "source_name": "CNBC",
+        "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kZlRLT0hrQ09HelctOTF0UXkwR3dmdndJcS1SNkwzajhmZ1NGNGdDUW9ReW83d2x0QWNWb3R3R3phR1Y5SXlMQUltYjRJY2lkbjhVd01zZ1BMTzFwSzd0a3hsUzBqZ1pUWW1yUVZVYmt5dnlFSlJvVjJB0gF6QVVfeXFMTWRmVEtPSGtDT0d6Vy05MXRReTBHd2Z2d0lxLVI2TDNqOGZnU0Y0Z0NRb1F5bzd3bHRBY1ZvdHdHemFHVjlJeUxBSW1iNEljaWRuOFV3TXNnUExPMXBLN3RreGxTMGpnWlRZbXJRVlVia3l2eUVKUm9WMkE",
+        "published_at": "2026-12-08T05:46:52Z",
+        "official": false
+      }
+    ],
+    "last_valid_confirmation": null,
+    "publish_recommended": false,
+    "material_hash": "e0952a53769b46cf"
+  },
+  {
+    "schema_version": 2,
     "date": "2026-12-08",
     "generated_at": "2026-12-08T20:46:51Z",
     "source_checked_at": "2026-12-08T20:46:47Z",
