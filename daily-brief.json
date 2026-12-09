@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-09",
-  "generated_at": "2026-12-08T23:38:04Z",
+  "generated_at": "2026-12-09T01:57:01Z",
   "source_checked_at": "2026-12-08T20:46:47Z",
   "assessment_id": "0e2a61e235f2286d9938e891",
   "canonical_assessment": {
@@ -29,17 +29,19 @@
     "en": "Low"
   },
   "verification_ok": true,
-  "stale": false,
+  "stale": true,
   "summary_es": "No hay una confirmación operativa reciente suficiente para afirmar paso físico o interrupción efectiva. El sistema evita inferir el estado solo a partir de titulares.",
   "summary_en": "There is insufficient recent operational evidence to confirm physical passage or effective interruption. The system does not infer status from headlines alone.",
   "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
   "change_en": "No material change in classification since the previous brief.",
   "risks_es": [
     "El riesgo es elevado y no puede confirmarse de forma fiable si el paso está abierto o cerrado.",
+    "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
     "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
   ],
   "risks_en": [
     "Risk is high and it cannot be reliably confirmed whether the passage is open or closed.",
+    "Data are marked as stale and should not be used as operational confirmation.",
     "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
   ],
   "watchlist_es": [
@@ -96,5 +98,5 @@
   ],
   "last_valid_confirmation": null,
   "publish_recommended": false,
-  "material_hash": "e0952a53769b46cf"
+  "material_hash": "18d69efc101408e8"
 }
