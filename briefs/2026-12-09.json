@@ -1,47 +1,45 @@
 {
   "schema_version": 2,
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T01:57:01Z",
-  "source_checked_at": "2026-12-08T20:46:47Z",
-  "assessment_id": "0e2a61e235f2286d9938e891",
+  "generated_at": "2026-12-09T06:03:04Z",
+  "source_checked_at": "2026-12-09T06:02:58Z",
+  "assessment_id": "4a78a9973612fbbf5a336d11",
   "canonical_assessment": {
-    "state": "UNVERIFIED",
-    "family": "UNKNOWN",
-    "confidence": "BAJA",
-    "generated_at": "2026-12-08T20:46:47Z",
+    "state": "OPEN_SEVERELY_RESTRICTED",
+    "family": "OPEN",
+    "confidence": "MEDIA",
+    "generated_at": "2026-12-09T06:02:58Z",
     "dimensions": {
-      "passage": "PASSAGE_NOT_CONFIRMED",
+      "passage": "PASSAGE_CONFIRMED",
       "traffic": "REDUCED",
       "access": "SELECTIVE",
       "risk": "EXTREME",
       "legal": "DISPUTED"
     }
   },
-  "status": "INCIERTO",
-  "status_label_es": "INCIERTO",
-  "status_label_en": "UNCERTAIN",
-  "operational_status": "HIGH_RISK_UNCONFIRMED",
-  "operational_label_es": "SIN DATOS OPERATIVOS RECIENTES",
-  "operational_label_en": "NO RECENT OPERATIONAL DATA",
-  "confidence": "BAJA",
+  "status": "ABIERTO",
+  "status_label_es": "ABIERTO CON RESTRICCIONES",
+  "status_label_en": "OPEN WITH RESTRICTIONS",
+  "operational_status": "OPEN_RESTRICTED",
+  "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
+  "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
+  "confidence": "MEDIA",
   "confidence_label": {
-    "es": "Baja",
-    "en": "Low"
+    "es": "Media",
+    "en": "Medium"
   },
   "verification_ok": true,
-  "stale": true,
-  "summary_es": "No hay una confirmación operativa reciente suficiente para afirmar paso físico o interrupción efectiva. El sistema evita inferir el estado solo a partir de titulares.",
-  "summary_en": "There is insufficient recent operational evidence to confirm physical passage or effective interruption. The system does not infer status from headlines alone.",
-  "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
-  "change_en": "No material change in classification since the previous brief.",
+  "stale": false,
+  "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
+  "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
+  "change_es": "Comparación con el parte fechado el 2026-12-08: «SIN DATOS OPERATIVOS RECIENTES» frente a «ABIERTO · TRÁNSITO MUY RESTRINGIDO», con sus respectivos niveles de confianza. Estos registros no permiten fechar el cambio marítimo.",
+  "change_en": "Compared with the brief dated 2026-12-08: “NO RECENT OPERATIONAL DATA” versus “OPEN · SEVERELY RESTRICTED TRANSIT”, each with its own confidence level. These records cannot date a maritime change.",
   "risks_es": [
-    "El riesgo es elevado y no puede confirmarse de forma fiable si el paso está abierto o cerrado.",
-    "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
+    "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
     "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
   ],
   "risks_en": [
-    "Risk is high and it cannot be reliably confirmed whether the passage is open or closed.",
-    "Data are marked as stale and should not be used as operational confirmation.",
+    "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
     "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
   ],
   "watchlist_es": [
@@ -57,10 +55,34 @@
   "evidence": [
     {
       "signal": "RISK_SEVERE",
+      "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+      "source_name": "Lloyd's List",
+      "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+      "published_at": "2026-12-09T06:02:58Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs - Reuters",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA",
+      "published_at": "2026-12-09T04:49:11Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
       "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Bloomberg.com",
       "source_name": "Bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY",
-      "published_at": "2026-12-08T14:17:41Z",
+      "published_at": "2026-12-09T01:00:00Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier? - Al Jazeera",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW5zVTlSVmlRaFNscGwyczlOX3VZdzc2YnNEallJZV84aEs1UWQtQmF1SV9LQlF1SGx0bUt6UHhhbFByendQQ2tJQnpPZ3BqejRvUnRBUzRCRW9CMFNtQ1I5RlliSDJyZXJHOVlzLW1STlhNQ1JTMndNcWlnMmZPVGNZaS1rRVk2OTAyUzExOHplQ0xBano5dHlqQzd4X1hiRFhtcF9rdmQ4cnp0ejF2SHZn0gG3AUFVX3lxTE1MeDN4X1lhYXo3SUFDZ2FuQlpKalNBdm5MN3NOTDFsZGw4MWlITy1mcWZYcVRCRFRxM1VKTWpRZTBTLXBVZnB2eS1EdVZsQmxtUEVsMm1mdlpLdzE5eFBrSW9UQlh4aS1QdXRUa29DdGwtQ1R3ck9paU03WWViSDg1U1Z6WE5lU2FmdW5qSGFtTnhKYzVxNkhNU01WT0cwUHRMMjRNLXR4Tk1TdGZKNHY4ZlpqREw5cw",
+      "published_at": "2026-12-08T23:58:22Z",
       "official": false
     },
     {
@@ -70,33 +92,9 @@
       "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEdJTnBiTEdBS00tWmhWeUR6clRHekFhamZUZ0RkS0I5dWJlZkRrNnl4TDhDX2plWTIyV1JTeThjVnRNWXYxdnY4ZUt5RlZmSmQ2QlVBenNmZUI3TUlfRHhIaWxoUUlwRHdOaTNZWndKLVF2X3BDdG5LUkhDS0IzNE9OUzhCNS1D",
       "published_at": "2026-12-08T12:05:08Z",
       "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Nakilat names LNG carrier struck in Gulf attack - TradeWinds News",
-      "source_name": "TradeWinds",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlN5ek1iNEhuTDNEVkFBdWMyRVhDLU0tcG51bnFqak5IcFhTMFRLY2tQOGhkcWlWb3NiTWNldnMxQ3FlR0N4RUduNzhidWhLbi03bHRDMEhmamVncTNkRXk3T2c4NUhPU2dxSnlld295VWJWNk1NUmlaYnQ3TENTREQxZ3dHOEpwZ1NQN1FlTXBkNXl0Sk1oNVdn",
-      "published_at": "2026-12-08T11:57:51Z",
-      "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack - Bloomberg.com",
-      "source_name": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1UcE9uRkdHOTIyLU15eW9WVS1iOHFfSTZWdjZ3QWRKUkdtMEdPTVdwUEk4WDMzdl9qUzR1eERjeFg3eHV3d3VJVWFaVXJUZ09wU3RDaHhUVGJwYWtRMFpUYk1UQkhZZk5FSXNhWHhlRG8zQUdjQzdsZGdndlFEZkI2TUphWDlRYkdhTy1UNWJTZzBVZ3RCenZ1R3lsb1Y3UldfUlllNnlfTFdka3pQNVEzdw",
-      "published_at": "2026-12-08T08:14:23Z",
-      "official": false
-    },
-    {
-      "signal": "TRAFFIC_REDUCED",
-      "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk - CNBC",
-      "source_name": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kZlRLT0hrQ09HelctOTF0UXkwR3dmdndJcS1SNkwzajhmZ1NGNGdDUW9ReW83d2x0QWNWb3R3R3phR1Y5SXlMQUltYjRJY2lkbjhVd01zZ1BMTzFwSzd0a3hsUzBqZ1pUWW1yUVZVYmt5dnlFSlJvVjJB0gF6QVVfeXFMTWRmVEtPSGtDT0d6Vy05MXRReTBHd2Z2d0lxLVI2TDNqOGZnU0Y0Z0NRb1F5bzd3bHRBY1ZvdHdHemFHVjlJeUxBSW1iNEljaWRuOFV3TXNnUExPMXBLN3RreGxTMGpnWlRZbXJRVlVia3l2eUVKUm9WMkE",
-      "published_at": "2026-12-08T05:46:52Z",
-      "official": false
     }
   ],
   "last_valid_confirmation": null,
-  "publish_recommended": false,
-  "material_hash": "18d69efc101408e8"
+  "publish_recommended": true,
+  "material_hash": "c91b8b381be9dea7"
 }
