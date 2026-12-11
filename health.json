@@ -1,29 +1,29 @@
 {
   "version": 2,
-  "generated_at": "2026-12-10T09:55:54Z",
+  "generated_at": "2026-12-11T03:45:49Z",
   "overall": "HEALTHY",
   "source_health": {
     "state": "HEALTHY",
-    "checked_at": "2026-12-10T09:55:29Z",
-    "last_success_at": "2026-12-10T09:55:29Z",
+    "checked_at": "2026-12-11T03:45:15Z",
+    "last_success_at": "2026-12-11T03:45:15Z",
     "verification_ok": true,
     "stale": false
   },
   "pipeline_health": {
     "state": "HEALTHY",
     "events_schema_valid": true,
-    "event_count": 64,
+    "event_count": 59,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 2,
-      "CONFLICTING": 0,
-      "DECLARATION_ONLY": 3,
-      "SINGLE_SOURCE": 27,
-      "UNCONFIRMED": 29,
-      "TOTAL": 64
+      "CONFLICTING": 1,
+      "DECLARATION_ONLY": 4,
+      "SINGLE_SOURCE": 21,
+      "UNCONFIRMED": 28,
+      "TOTAL": 59
     },
     "canonical_engine": "operational-intelligence-v7",
-    "canonical_age_hours": 0.002103101388888889,
+    "canonical_age_hours": 0.0022743894444444443,
     "max_age_hours": 3
   },
   "operational_assessment": {
@@ -32,7 +32,7 @@
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
     "confidence": "MEDIA",
-    "generated_at": "2026-12-10T09:55:54Z",
+    "generated_at": "2026-12-11T03:45:49Z",
     "carried_forward": false
   },
   "legacy_monitor": {
@@ -40,7 +40,7 @@
     "status": "INCIERTO",
     "operational_status": "HIGH_RISK_UNCONFIRMED",
     "confidence": "ALTA",
-    "checked_at": "2026-12-10T09:55:29Z",
+    "checked_at": "2026-12-11T03:45:15Z",
     "last_change_at": "2026-10-18T17:29:40Z",
     "verification_ok": true,
     "stale": false,
