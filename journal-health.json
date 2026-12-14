@@ -1,23 +1,140 @@
 {
   "version": 11,
-  "generated_at": "2026-12-13T06:31:07Z",
+  "generated_at": "2026-12-14T06:33:37Z",
   "ok": true,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "material_score": 0,
   "material_archive": false,
-  "news_considered": 7,
-  "new_articles": 5,
-  "source_brands": 2,
+  "news_considered": 8,
+  "new_articles": 6,
+  "source_brands": 3,
   "fetch_errors": [],
   "operational_intelligence_used": true,
-  "editor_engine": "rules",
-  "editor_assistant_status": "insufficient-sources",
+  "editor_engine": "gemini",
+  "editor_assistant_status": "partial-fallback",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "1778e28efb3155ab47c01d566203663de6cf0d0f116fe8b878e999e9299f86a5",
-    "factual_packet_hash": "1778e28efb3155ab47c01d566203663de6cf0d0f116fe8b878e999e9299f86a5",
+    "factual_packet_sha256": "3bcf9b2b307b57c0c32d79004d1dc33440d10c8440a6d888cd7c7fd1f167c451",
+    "provider": "gemini",
+    "status": "partial-fallback",
+    "attempts": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "validation_diagnostics": {
+      "language": "es",
+      "reason": "section-headline-grounding"
+    },
+    "field_fallbacks": [
+      "es.sections.1.paragraph",
+      "en.sections.1.paragraph"
+    ],
+    "full_output_validated": true,
+    "initial_field_fallbacks": [
+      "es.sections.1.paragraph",
+      "en.sections.1.paragraph"
+    ],
+    "initial_validation_diagnostics": {
+      "language": "es",
+      "reason": "section-headline-grounding"
+    },
+    "style_revision": {
+      "attempted": true,
+      "adopted": false,
+      "initial_quality": {
+        "es": {
+          "word_count": 398,
+          "template_similarity": 0.745,
+          "repeated_sentence_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_penalty": 5,
+          "blocking_flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_checks_passed": false,
+          "human_editorial_assessment_required": true
+        },
+        "en": {
+          "word_count": 332,
+          "template_similarity": 0.742,
+          "repeated_sentence_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_penalty": 5,
+          "blocking_flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_checks_passed": false,
+          "human_editorial_assessment_required": true
+        }
+      },
+      "candidate_quality": {
+        "es": {
+          "word_count": 400,
+          "template_similarity": 0.748,
+          "repeated_sentence_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_penalty": 5,
+          "blocking_flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_checks_passed": false,
+          "human_editorial_assessment_required": true
+        },
+        "en": {
+          "word_count": 332,
+          "template_similarity": 0.742,
+          "repeated_sentence_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_penalty": 5,
+          "blocking_flags": [
+            "repeated_sentence_across_fields"
+          ],
+          "style_checks_passed": false,
+          "human_editorial_assessment_required": true
+        }
+      },
+      "valid_against_original_packet": true,
+      "same_factual_packet": true
+    },
+    "factual_packet_hash": "3bcf9b2b307b57c0c32d79004d1dc33440d10c8440a6d888cd7c7fd1f167c451",
     "event_ids": [
       "evt_0c7705d928e96326",
+      "evt_57f6348d9ed60533",
+      "evt_2121df939f2a4ea8",
       "evt_a317a9715e1cecd3",
       "evt_a8bfd39a8896720b",
       "evt_93ede28202f0405c",
@@ -34,9 +151,7 @@
       "evt_48b061b09158eb99",
       "evt_2e6e6c3e38b311d5",
       "evt_36c4f15ae2cf5b36",
-      "evt_6f0fff277c830b70",
-      "evt_5109ae8cd1cee16b",
-      "evt_a6f1ce4e78561947"
+      "evt_6f0fff277c830b70"
     ],
     "source_ids": [
       "aljazeera",
@@ -47,56 +162,59 @@
       "lloyds_list",
       "reuters",
       "sunday_guardian",
-      "tradewinds"
+      "tradewinds",
+      "unknown"
     ],
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 2,
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 2,
-      "SINGLE_SOURCE": 20,
-      "UNCONFIRMED": 39,
-      "TOTAL": 66
+      "SINGLE_SOURCE": 21,
+      "UNCONFIRMED": 26,
+      "TOTAL": 54
     },
-    "timestamp": "2026-12-13T06:31:07Z",
+    "timestamp": "2026-12-14T06:33:37Z",
     "fallback_used": true,
     "editorial_quality": {
       "es": {
-        "word_count": 329,
-        "template_similarity": 1.0,
-        "repeated_sentence_pairs": [],
-        "flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
+        "word_count": 398,
+        "template_similarity": 0.745,
+        "repeated_sentence_pairs": [
+          [
+            0,
+            1
+          ]
         ],
-        "style_penalty": 6,
+        "flags": [
+          "repeated_sentence_across_fields"
+        ],
+        "style_penalty": 5,
         "blocking_flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
+          "repeated_sentence_across_fields"
         ],
         "style_checks_passed": false,
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 271,
-        "template_similarity": 1.0,
-        "repeated_sentence_pairs": [],
-        "flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck",
-          "thin_narrative"
+        "word_count": 332,
+        "template_similarity": 0.742,
+        "repeated_sentence_pairs": [
+          [
+            0,
+            1
+          ]
         ],
-        "style_penalty": 7,
+        "flags": [
+          "repeated_sentence_across_fields"
+        ],
+        "style_penalty": 5,
         "blocking_flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
+          "repeated_sentence_across_fields"
         ],
         "style_checks_passed": false,
         "human_editorial_assessment_required": true
       }
-    },
-    "provider": "rules",
-    "status": "insufficient-sources",
-    "attempts": []
+    }
   }
 }
