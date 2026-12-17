@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T20:39:40Z",
-  "source_checked_at": "2026-12-17T16:51:43Z",
-  "assessment_id": "766f332b455ce548d09f6d1e",
+  "generated_at": "2026-12-17T21:28:09Z",
+  "source_checked_at": "2026-12-17T21:28:00Z",
+  "assessment_id": "29151f08a48d6edf59027073",
   "canonical_assessment": {
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "confidence": "MEDIA",
-    "generated_at": "2026-12-17T16:51:43Z",
+    "generated_at": "2026-12-17T21:28:00Z",
     "dimensions": {
       "passage": "PASSAGE_CONFIRMED",
       "traffic": "REDUCED",
@@ -29,19 +29,17 @@
     "en": "Medium"
   },
   "verification_ok": true,
-  "stale": true,
+  "stale": false,
   "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
   "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
   "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
   "change_en": "No material change in classification since the previous brief.",
   "risks_es": [
     "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
-    "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
     "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
   ],
   "risks_en": [
     "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
-    "Data are marked as stale and should not be used as operational confirmation.",
     "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
   ],
   "watchlist_es": [
@@ -57,10 +55,34 @@
   "evidence": [
     {
       "signal": "RISK_SEVERE",
-      "title": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
+      "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+      "source_name": "Lloyd's List",
+      "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+      "published_at": "2026-12-17T21:28:00Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk",
-      "published_at": "2026-12-17T16:34:03Z",
+      "published_at": "2026-12-17T20:01:35Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks - TradeWinds News",
+      "source_name": "TradeWinds",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekRxeFRHZVdIN2xRZWFjQUxSXzh2UHhtX01zVFNkNGxfbHNOUWwybDBfTmtDUlBCUC1HYjFUa1NheC00TllqNXdfNlIzS1Z2bFdWTEZOODdDaWtsR2l4VFJtZ05ZRTcyOXh3anA2bHNxSUhsWmF4N2JKYS1lN0RONV94MHJTUWY0MExIY2FIZWplWkxiOWtRZ0xHc2pEXzlfSENLTkRlOWs4aVR3LUpQM2VDY2UxZm1XaWZhdGl6bVRHY2dJSGdQRXU3OA",
+      "published_at": "2026-12-17T19:57:26Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Market Outlook: Oil prices rise as Strait of Hormuz attacks fuel supply fears - BNN Bloomberg",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc0ZMdjNPdXF0NmpIRUgxdzZuYlFOMnlRQXU5ZlpDWkwzQlZ4ZkpqNnRMTWFWMWFiMlVEZGVIZUwzOGIwcjFqclZhYTZoUGpPcW9ZUzhVQnNBeXR1UG1udEFpb3VzNFdWVzlsTF9aVXV4aFh3ZzJpZk9uUm14RnVOX1FQSndhUFRpMTZPMWlCMm1vTU1UMEFlbm0tS1ZlSFRISVB2LV94MlVDVi1WeGtsS0Fzb0dBa3YzWmMwc2ppbWJwT000WllvaDVCOVJ5RVFWbVdwMGEzdVU",
+      "published_at": "2026-12-17T19:21:31Z",
       "official": false
     },
     {
@@ -70,33 +92,9 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjBPdmpZY082cE1VZ3FhWGJNZ2l4NXhtVjdJRFp6RXlzZHZ3bVYybWtaQml0TTNVWG9QR3hmZlppVU5fWmdQcnltMENjem9mSUZQb1IxMmgwU0k0RlBRUnlONTdvdldQSmJhaEhSbUZrVjRXZFQ2Z0diaHVxZlIweXdkeFQ0ZWFlaHJjQjYwTDJISG1oR1dPazRRUlpORTBmSzc4R1BuMEI",
       "published_at": "2026-12-17T15:06:58Z",
       "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg",
-      "source_name": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw",
-      "published_at": "2026-12-17T12:34:07Z",
-      "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg",
-      "source_name": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3",
-      "published_at": "2026-12-17T10:39:15Z",
-      "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Middle East violence spreads as attack sinks tanker off Djibouti - TradeWinds News",
-      "source_name": "TradeWinds",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWDZBektBbXRjMEtUR3dQWlVWNmVfTTl4clZGcGMyOUtzU2ZEdjE4NkJ0Ykw2R2dGTFo4V1ZZWTNacmRmX19sdGxSOUpvbXdlcFhEeUdGclRzdzFRcF9CeVRuekVRNzgxOVRXRjVwc0JMUFlrOFd1ZVZwd205U2U0dnhJdjI2S19UOXcxXzZyNEtTT1lVSnBZSEdRcDZUdHdNVGVVNmdfTFE4MU5HRmFOaUlMVVpJSFFzWXJ5VnpCYTFXOEVnTEww",
-      "published_at": "2026-12-17T08:33:48Z",
-      "official": false
     }
   ],
   "last_valid_confirmation": null,
   "publish_recommended": false,
-  "material_hash": "2140c9dac8e0ddd7"
+  "material_hash": "5888a26e6693ef9a"
 }
