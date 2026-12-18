@@ -1,6 +1,106 @@
 [
   {
     "schema_version": 2,
+    "date": "2026-12-18",
+    "generated_at": "2026-12-18T00:57:02Z",
+    "source_checked_at": "2026-12-18T00:56:51Z",
+    "assessment_id": "d814b623b2d0302ed22f5c9d",
+    "canonical_assessment": {
+      "state": "OPEN_SEVERELY_RESTRICTED",
+      "family": "OPEN",
+      "confidence": "MEDIA",
+      "generated_at": "2026-12-18T00:56:51Z",
+      "dimensions": {
+        "passage": "PASSAGE_CONFIRMED",
+        "traffic": "REDUCED",
+        "access": "SELECTIVE",
+        "risk": "EXTREME",
+        "legal": "DISPUTED"
+      }
+    },
+    "status": "ABIERTO",
+    "status_label_es": "ABIERTO CON RESTRICCIONES",
+    "status_label_en": "OPEN WITH RESTRICTIONS",
+    "operational_status": "OPEN_RESTRICTED",
+    "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
+    "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
+    "confidence": "MEDIA",
+    "confidence_label": {
+      "es": "Media",
+      "en": "Medium"
+    },
+    "verification_ok": true,
+    "stale": false,
+    "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
+    "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
+    "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
+    "change_en": "No material change in classification since the previous brief.",
+    "risks_es": [
+      "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
+      "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
+    ],
+    "risks_en": [
+      "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
+      "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
+    ],
+    "watchlist_es": [
+      "Avisos marítimos oficiales y confirmaciones operativas independientes.",
+      "Trayectorias completas de buques y continuidad real de los cruces, no puntos AIS aislados.",
+      "Cambios en restricciones, seguros, escoltas, puertos y disponibilidad de tripulaciones."
+    ],
+    "watchlist_en": [
+      "Official maritime notices and independent operational confirmations.",
+      "Completed vessel tracks and actual continuity of crossings, not isolated AIS points.",
+      "Changes in restrictions, insurance, escorts, ports and crew availability."
+    ],
+    "evidence": [
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+        "source_name": "Lloyd's List",
+        "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+        "published_at": "2026-12-18T00:56:51Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+        "source_name": "Reuters",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk",
+        "published_at": "2026-12-17T20:01:35Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks - TradeWinds News",
+        "source_name": "TradeWinds",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekRxeFRHZVdIN2xRZWFjQUxSXzh2UHhtX01zVFNkNGxfbHNOUWwybDBfTmtDUlBCUC1HYjFUa1NheC00TllqNXdfNlIzS1Z2bFdWTEZOODdDaWtsR2l4VFJtZ05ZRTcyOXh3anA2bHNxSUhsWmF4N2JKYS1lN0RONV94MHJTUWY0MExIY2FIZWplWkxiOWtRZ0xHc2pEXzlfSENLTkRlOWs4aVR3LUpQM2VDY2UxZm1XaWZhdGl6bVRHY2dJSGdQRXU3OA",
+        "published_at": "2026-12-17T19:57:26Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Market Outlook: Oil prices rise as Strait of Hormuz attacks fuel supply fears - BNN Bloomberg",
+        "source_name": "Bloomberg",
+        "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc0ZMdjNPdXF0NmpIRUgxdzZuYlFOMnlRQXU5ZlpDWkwzQlZ4ZkpqNnRMTWFWMWFiMlVEZGVIZUwzOGIwcjFqclZhYTZoUGpPcW9ZUzhVQnNBeXR1UG1udEFpb3VzNFdWVzlsTF9aVXV4aFh3ZzJpZk9uUm14RnVOX1FQSndhUFRpMTZPMWlCMm1vTU1UMEFlbm0tS1ZlSFRISVB2LV94MlVDVi1WeGtsS0Fzb0dBa3YzWmMwc2ppbWJwT000WllvaDVCOVJ5RVFWbVdwMGEzdVU",
+        "published_at": "2026-12-17T19:21:31Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Six vessels hit in one day as Iran ramps up Middle East Gulf attacks - Lloyd's List",
+        "source_name": "Lloyd's List",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjBPdmpZY082cE1VZ3FhWGJNZ2l4NXhtVjdJRFp6RXlzZHZ3bVYybWtaQml0TTNVWG9QR3hmZlppVU5fWmdQcnltMENjem9mSUZQb1IxMmgwU0k0RlBRUnlONTdvdldQSmJhaEhSbUZrVjRXZFQ2Z0diaHVxZlIweXdkeFQ0ZWFlaHJjQjYwTDJISG1oR1dPazRRUlpORTBmSzc4R1BuMEI",
+        "published_at": "2026-12-17T15:06:58Z",
+        "official": false
+      }
+    ],
+    "last_valid_confirmation": null,
+    "publish_recommended": false,
+    "material_hash": "a97f5db00a5d5349"
+  },
+  {
+    "schema_version": 2,
     "date": "2026-12-17",
     "generated_at": "2026-12-17T21:28:09Z",
     "source_checked_at": "2026-12-17T21:28:00Z",
