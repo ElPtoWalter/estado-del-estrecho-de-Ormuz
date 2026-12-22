@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T12:59:42Z",
-  "source_checked_at": "2026-12-22T09:26:37Z",
-  "assessment_id": "0632687c2869665d17b946ed",
+  "generated_at": "2026-12-22T17:07:50Z",
+  "source_checked_at": "2026-12-22T17:07:42Z",
+  "assessment_id": "167215f7b1df786ba8564f24",
   "canonical_assessment": {
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "confidence": "MEDIA",
-    "generated_at": "2026-12-22T09:26:37Z",
+    "generated_at": "2026-12-22T17:07:42Z",
     "dimensions": {
       "passage": "PASSAGE_CONFIRMED",
       "traffic": "REDUCED",
@@ -29,19 +29,17 @@
     "en": "Medium"
   },
   "verification_ok": true,
-  "stale": true,
+  "stale": false,
   "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
   "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
   "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
   "change_en": "No material change in classification since the previous brief.",
   "risks_es": [
     "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
-    "Los datos están marcados como desactualizados y no deben utilizarse como confirmación operativa.",
     "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
   ],
   "risks_en": [
     "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
-    "Data are marked as stale and should not be used as operational confirmation.",
     "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
   ],
   "watchlist_es": [
@@ -60,7 +58,23 @@
       "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
       "source_name": "Lloyd's List",
       "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-      "published_at": "2026-12-22T09:26:37Z",
+      "published_at": "2026-12-22T17:07:42Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Oil prices jump 3% on escalating Middle East attacks - Reuters",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM",
+      "published_at": "2026-12-22T14:43:54Z",
+      "official": false
+    },
+    {
+      "signal": "RISK_SEVERE",
+      "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus - Bloomberg.com",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ",
+      "published_at": "2026-12-22T13:36:49Z",
       "official": false
     },
     {
@@ -78,25 +92,9 @@
       "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPa01yZkkzRHVyanZyZEpMNDFEel80MGhkSXoyaWZpZjBLdG9DTTBOSlRzV0FmbERNTW9OQmVfbjN2V01YdUkwTEZURzRCdW1PUTlHREdjU1RqM0doeUI2blkxYXVIMmVwYXhQZ3psX0JzckpRVTU3MUJmcFZuWURmVlpYdEZYX2JKWmdkcU82d2FlRTU1U0oxNzg1OWxEWkxzeEh5eDRhbG4zZkZoR2FYLWdVUVppOUxNU1ozMmJ0NmlaYm1Ec1MxNWhBRzc2MFU3Q3hqY2pjYzZsem52eVhWTFdRc3pZM1dtZTJWcUx5Zzc2aE5Z",
       "published_at": "2026-12-21T20:02:11Z",
       "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Gulf shares slip as Saudi attacks and Strait of Hormuz strikes rattle trade - Marine Link",
-      "source_name": "MarineLink",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0dLcV9FRTVIcml3VmZxUFpLcjRyejR3MmZYQ2w1S2k5N0NZQzhVQ01DZy1NeXlwMDNfVnpENUVvVmNGZUhzcmJSQUtCb3FGUDE3OEJvRFYtb2JSZWIwRHhqQzN0MGxTbnd3TXFaYTRfOW9mUzh0bEc4NWQ1MTl2ZVpZSXlvTXZNTGNGRkdBbmtoUUxUb2djSUVxLXhIdkEzci12bDZOU1ZYb2c",
-      "published_at": "2026-12-21T15:36:43Z",
-      "official": false
-    },
-    {
-      "signal": "RISK_SEVERE",
-      "title": "Strait of Hormuz ship attacks reach new weekly record - BBC",
-      "source_name": "BBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg",
-      "published_at": "2026-12-21T14:02:10Z",
-      "official": false
     }
   ],
   "last_valid_confirmation": null,
   "publish_recommended": false,
-  "material_hash": "1d19801f6ff6d382"
+  "material_hash": "1c0aba38c2b4ce84"
 }
