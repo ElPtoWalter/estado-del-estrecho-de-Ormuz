@@ -1,6 +1,106 @@
 [
   {
     "schema_version": 2,
+    "date": "2026-12-24",
+    "generated_at": "2026-12-23T23:26:18Z",
+    "source_checked_at": "2026-12-23T23:26:13Z",
+    "assessment_id": "2f520ba3431a8ae743d887fe",
+    "canonical_assessment": {
+      "state": "OPEN_SEVERELY_RESTRICTED",
+      "family": "OPEN",
+      "confidence": "MEDIA",
+      "generated_at": "2026-12-23T23:26:13Z",
+      "dimensions": {
+        "passage": "PASSAGE_CONFIRMED",
+        "traffic": "REDUCED",
+        "access": "SELECTIVE",
+        "risk": "EXTREME",
+        "legal": "DISPUTED"
+      }
+    },
+    "status": "ABIERTO",
+    "status_label_es": "ABIERTO CON RESTRICCIONES",
+    "status_label_en": "OPEN WITH RESTRICTIONS",
+    "operational_status": "OPEN_RESTRICTED",
+    "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
+    "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
+    "confidence": "MEDIA",
+    "confidence_label": {
+      "es": "Media",
+      "en": "Medium"
+    },
+    "verification_ok": true,
+    "stale": false,
+    "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
+    "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
+    "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
+    "change_en": "No material change in classification since the previous brief.",
+    "risks_es": [
+      "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
+      "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
+    ],
+    "risks_en": [
+      "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
+      "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
+    ],
+    "watchlist_es": [
+      "Avisos marítimos oficiales y confirmaciones operativas independientes.",
+      "Trayectorias completas de buques y continuidad real de los cruces, no puntos AIS aislados.",
+      "Cambios en restricciones, seguros, escoltas, puertos y disponibilidad de tripulaciones."
+    ],
+    "watchlist_en": [
+      "Official maritime notices and independent operational confirmations.",
+      "Completed vessel tracks and actual continuity of crossings, not isolated AIS points.",
+      "Changes in restrictions, insurance, escorts, ports and crew availability."
+    ],
+    "evidence": [
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran attacks threaten Gulf oil exports as shipping strikes escalate - Lloyd's List",
+        "source_name": "Lloyd's List",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnpvSDJ1UTNGVDBidDZUWGhXQXYzVEhkX2R4NkFNdWJTcGxrNk9pLTM2WE9VOWowLU1xUm1vb3Q2OVhJakhBdW1SaTVCcGdka2tuaHQwR19fOXRFQW84emFUV2dNNWVaeXNvX2lkbHN4T01idmhRVVZxTl8xYm13bTF6S21nUmtHWWFPNmJJWk1ubm1nOGFxQ1BrTU1xOU1lNHJoQW9ERQ",
+        "published_at": "2026-12-23T13:28:09Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iranian attack hits third Nakilat LNG carrier in Gulf this month - TradeWinds News",
+        "source_name": "TradeWinds",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDZaNVJocjFSaU9xOW5LWmVjSTJDeHhhcGprT0tsa21HaWZQeGJURXRReFVtYTNRSjdCUHJvQmxCRHc0Q1dWZ3dZZjh1NVlYNEJFcENkWV9VS3dXLXhqaVdqaUpobHkyMDZkSG5fQXRTS2lHSmtUTWxtbmFiYks5a2kxaTlSQTJIa1JpVzFuclpwZDdOLTR4aG5ReEt3SnhCWFpNVkJhS21NWUNJd2x2ag",
+        "published_at": "2026-12-23T10:38:04Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "New Iran attacks, Hormuz clashes intensify as UN announces progress - Euronews.com",
+        "source_name": "Euronews",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXlJR0VHRTRhYWZHWjFVbm5HSEdmY2x1dFZfdDFDdUFvSXJDdVJYNWt5YnhicFpONkxQYmI3WVBZMVFYaTduLWRCdkMxOUd5ems5WG9QZGpXcXRsczNxWlgxNUNNc1dnRXhoVm9Nc3hqd2VCWHBCT3RScmZrb2tSYVVfN2hOQTMzQmQ4V2JuUkVBTkdNdWs1M2tXRHZpQ3lVV3A1S21VaV9kWF9vclV2Z2NteWM3cW9pWTlEOW1TMU5qMjlB",
+        "published_at": "2026-12-22T23:21:40Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+        "source_name": "Reuters",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM",
+        "published_at": "2026-12-22T20:54:20Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran calls for US attacks to be noted by IMO as strikes continue - Lloyd's List",
+        "source_name": "Lloyd's List",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTRVdlJmUnkzcVhLTktuZnNiQUNheHh3am5GVjVxQ1hvT2RoaVQ1VGRsV1I3SWdnQV95N1pCVVBsZW9WTFp0OFU2bDhkT3YzdExRbW56dERkSEplR2tqRWR4R05WTGQtOW11VXNEa2dyLXRtS1Z2SWY3TlVQWnpXampFUjR0RkdGd210YTJkbk9BRzY0dmhtSzJmVk9xaTNfcmJF",
+        "published_at": "2026-12-22T12:58:11Z",
+        "official": false
+      }
+    ],
+    "last_valid_confirmation": null,
+    "publish_recommended": false,
+    "material_hash": "41df9cce7f88ca8f"
+  },
+  {
+    "schema_version": 2,
     "date": "2026-12-23",
     "generated_at": "2026-12-23T14:23:45Z",
     "source_checked_at": "2026-12-23T10:45:31Z",
