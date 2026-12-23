@@ -1,51 +1,60 @@
 {
   "version": 11,
-  "generated_at": "2026-12-22T12:59:42Z",
+  "generated_at": "2026-12-23T12:43:43Z",
   "ok": true,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "material_score": 0,
   "material_archive": false,
-  "news_considered": 15,
-  "new_articles": 11,
-  "source_brands": 5,
+  "news_considered": 22,
+  "new_articles": 18,
+  "source_brands": 7,
   "fetch_errors": [],
   "operational_intelligence_used": true,
   "editor_engine": "gemini",
-  "editor_assistant_status": "ok",
+  "editor_assistant_status": "partial-fallback",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "bbc4db42f1756e2bdc6aec2bdc097e2b7298d969bf759936c17fd83e9634ba18",
+    "factual_packet_sha256": "082e22dda6d54152d9c0e5a425da5a7dc3043133d2942b1a96116763d90e3cc2",
     "provider": "gemini",
-    "status": "ok",
+    "status": "partial-fallback",
     "attempts": [
       {
         "provider": "gemini",
         "model": "gemini-3.5-flash-lite"
       }
     ],
+    "validation_diagnostics": {
+      "language": "es",
+      "reason": "section-headline-grounding"
+    },
+    "field_fallbacks": [
+      "es.sections.0.paragraph",
+      "en.meaning.1",
+      "en.sections.0.paragraph"
+    ],
     "full_output_validated": true,
-    "factual_packet_hash": "bbc4db42f1756e2bdc6aec2bdc097e2b7298d969bf759936c17fd83e9634ba18",
+    "factual_packet_hash": "082e22dda6d54152d9c0e5a425da5a7dc3043133d2942b1a96116763d90e3cc2",
     "event_ids": [
       "evt_6230d52298c79a57",
-      "evt_cba0220cf4941f96",
-      "evt_cfcc2d6a8fd1de98",
-      "evt_19af95f61e836f06",
+      "evt_ac8a8ca3c1eb7a4c",
       "evt_2bb8b1fe1f60cbdc",
+      "evt_330bd6cd18214f2c",
+      "evt_198d4b0c1d76c378",
+      "evt_b78876dd54573798",
+      "evt_cba0220cf4941f96",
+      "evt_c55fd2ea9e9dd972",
+      "evt_19af95f61e836f06",
       "evt_ca137c9b660a13c0",
       "evt_c7b3c34e953382ab",
-      "evt_e2df4288a7c20dc4",
-      "evt_b78876dd54573798",
-      "evt_b8f97ea9dd75bd5b",
+      "evt_cfcc2d6a8fd1de98",
+      "evt_4643ff6a196675b2",
       "evt_e18ef64caa9ac6a8",
       "evt_7e9bb74ade185d5e",
-      "evt_5b8902c56df47248",
-      "evt_e22116f5561ac777",
+      "evt_72ce3f0af3402b8b",
       "evt_1a90d2c2468a7fb7",
       "evt_0287e7bbe60d4082",
       "evt_6cc248c48fdef90f",
-      "evt_467c5adc119ad3b5",
-      "evt_c4ed40162b39ad5e",
-      "evt_c23a5623dba69851"
+      "evt_467c5adc119ad3b5"
     ],
     "source_ids": [
       "aljazeera",
@@ -64,20 +73,20 @@
       "unknown"
     ],
     "verification_summary": {
-      "CONFIRMED_MULTI_SOURCE": 2,
+      "CONFIRMED_MULTI_SOURCE": 1,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 2,
+      "DECLARATION_ONLY": 3,
       "SINGLE_SOURCE": 23,
-      "UNCONFIRMED": 39,
-      "TOTAL": 66
+      "UNCONFIRMED": 31,
+      "TOTAL": 58
     },
-    "timestamp": "2026-12-22T12:59:42Z",
-    "fallback_used": false,
+    "timestamp": "2026-12-23T12:43:43Z",
+    "fallback_used": true,
     "editorial_quality": {
       "es": {
-        "word_count": 384,
-        "template_similarity": 0.682,
+        "word_count": 366,
+        "template_similarity": 0.808,
         "repeated_sentence_pairs": [],
         "flags": [],
         "style_penalty": 0,
@@ -86,8 +95,8 @@
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 312,
-        "template_similarity": 0.666,
+        "word_count": 306,
+        "template_similarity": 0.797,
         "repeated_sentence_pairs": [],
         "flags": [],
         "style_penalty": 0,
