@@ -5,8 +5,8 @@
   "operational_label_es": "Riesgo elevado, estado no confirmado",
   "operational_label_en": "High risk, status unconfirmed",
   "confidence": "ALTA",
-  "checked_at": "2026-12-24T23:42:24Z",
-  "last_success_at": "2026-12-24T23:42:24Z",
+  "checked_at": "2026-12-25T06:50:52Z",
+  "last_success_at": "2026-12-25T06:50:52Z",
   "last_change_at": "2026-10-18T17:29:40Z",
   "verification_ok": true,
   "stale": false,
@@ -23,7 +23,7 @@
       "published_at": "2026-12-24T19:54:03Z",
       "tier": 3,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -34,7 +34,7 @@
       "published_at": "2026-12-24T16:07:40Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -45,7 +45,7 @@
       "published_at": "2026-12-24T09:28:07Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -56,7 +56,7 @@
       "published_at": "2026-12-24T09:04:31Z",
       "tier": 4,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -67,7 +67,7 @@
       "published_at": "2026-12-23T14:22:00Z",
       "tier": 3,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -78,31 +78,30 @@
       "published_at": "2026-12-22T12:58:11Z",
       "tier": 4,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     }
   ],
   "diagnostics": {
     "providers_ok": [
       "Official maritime web search",
+      "GDELT",
       "Google News RSS"
     ],
-    "providers_failed": [
-      "GDELT: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
+    "providers_failed": [],
     "scores": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 18.18
+      "risk": 16.58
     },
     "independent_sources": {
       "open": 0,
       "closed": 0,
       "declared": 0,
-      "risk": 8
+      "risk": 9
     },
-    "articles_considered": 18,
-    "signals_considered": 11,
+    "articles_considered": 19,
+    "signals_considered": 13,
     "current_cycle_evidence": 6,
     "evidence_display_mode": "current",
     "evidence_archive_size": 55,
@@ -127,7 +126,7 @@
       "published_at": "2026-12-24T19:54:03Z",
       "tier": 3,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -138,7 +137,7 @@
       "published_at": "2026-12-24T16:07:40Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -160,7 +159,7 @@
       "published_at": "2026-12-24T09:28:07Z",
       "tier": 2,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -171,7 +170,7 @@
       "published_at": "2026-12-24T09:04:31Z",
       "tier": 4,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -270,7 +269,7 @@
       "published_at": "2026-12-22T12:58:11Z",
       "tier": 4,
       "official": false,
-      "observed_at": "2026-12-24T23:42:24Z"
+      "observed_at": "2026-12-25T06:50:52Z"
     },
     {
       "signal": "RISK_RESTRICTION",
@@ -727,8 +726,8 @@
   "legacy_engine_role": "internal_diagnostic",
   "operational_intelligence": {
     "version": 7,
-    "generated_at": "2026-12-24T23:43:02Z",
-    "verified_at": "2026-12-24T23:43:02Z",
+    "generated_at": "2026-12-25T06:51:41Z",
+    "verified_at": "2026-12-25T06:51:41Z",
     "state": "OPEN_SEVERELY_RESTRICTED",
     "family": "OPEN",
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
@@ -762,11 +761,11 @@
     "traffic_ratio_estimate": null,
     "traffic_snapshot": null,
     "scores": {
-      "passage": 3.276,
+      "passage": 2.865,
       "closure": 0,
       "traffic_reduction": 1.302,
-      "access_restriction": 8.84,
-      "risk": 129.606
+      "access_restriction": 9.9,
+      "risk": 124.146
     },
     "source_counts": {
       "passage": 3,
@@ -870,7 +869,7 @@
         "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
         "source": "Lloyd's List",
         "url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
-        "published_at": "2026-12-24T23:43:02Z",
+        "published_at": "2026-12-25T06:51:41Z",
         "tier": 4,
         "weight": 3.0,
         "provider": "Lloyd's List hot topic",
@@ -919,25 +918,25 @@
     ],
     "event_ids": [
       "evt_8fd73e99ec3c975b",
+      "evt_4d210ca856d5a08f",
+      "evt_40e99b8eaf6dc17c",
+      "evt_5dc243b4feded960",
+      "evt_58fc227d79efde0e",
       "evt_f2cff1eed4fb0c42",
-      "evt_8a26e808e1040505",
-      "evt_e0b4aee9b8d01403",
-      "evt_eea4c122996b37a9",
-      "evt_cfcc2d6a8fd1de98",
+      "evt_7f18e55c504369ff",
+      "evt_b78876dd54573798",
+      "evt_eb27add45e1c8e4c",
       "evt_0798f1914e39672d",
       "evt_c436448ddfa1cf34",
+      "evt_795811417e74d095",
       "evt_546422ec5316aa7e",
-      "evt_d7c06ab8faaee854",
       "evt_5006acd225169c27",
-      "evt_5dc243b4feded960",
+      "evt_eea4c122996b37a9",
+      "evt_d7c06ab8faaee854",
       "evt_61fd54d7914b78ba",
       "evt_c7334cb5503d635c",
       "evt_1ae27d246adec1ac",
-      "evt_6c8b7df90bee1190",
-      "evt_fbdb7c07417f9df0",
-      "evt_f83cc73f3c506677",
-      "evt_06f772061452216d",
-      "evt_245e29f940779fe4"
+      "evt_6c8b7df90bee1190"
     ],
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 3,
@@ -945,16 +944,16 @@
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 3,
       "SINGLE_SOURCE": 22,
-      "UNCONFIRMED": 33,
-      "TOTAL": 61
+      "UNCONFIRMED": 39,
+      "TOTAL": 67
     },
     "diagnostics": {
-      "signals_considered": 140,
+      "signals_considered": 133,
       "provider_errors": [],
       "offline": false,
       "baseline_vessels_per_day": 138.0,
-      "event_count": 61,
-      "article_count_after_deduplication": 175,
+      "event_count": 67,
+      "article_count_after_deduplication": 168,
       "model_note_es": "La clasificación pública prioriza pruebas de tránsito real. Una declaración política de cierre no invalida un tránsito comercial confirmado.",
       "model_note_en": "The public assessment prioritises evidence of actual transit. A political closure declaration does not override confirmed commercial passage."
     }
@@ -966,6 +965,6 @@
     "label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
     "label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
     "confidence": "MEDIA",
-    "generated_at": "2026-12-24T23:43:02Z"
+    "generated_at": "2026-12-25T06:51:41Z"
   }
 }
