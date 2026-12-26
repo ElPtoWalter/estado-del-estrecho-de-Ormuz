@@ -1,6 +1,106 @@
 [
   {
     "schema_version": 2,
+    "date": "2026-12-27",
+    "generated_at": "2026-12-26T23:56:55Z",
+    "source_checked_at": "2026-12-26T23:56:45Z",
+    "assessment_id": "160d54397d7b518dd1d6e559",
+    "canonical_assessment": {
+      "state": "OPEN_SEVERELY_RESTRICTED",
+      "family": "OPEN",
+      "confidence": "MEDIA",
+      "generated_at": "2026-12-26T23:56:45Z",
+      "dimensions": {
+        "passage": "PASSAGE_CONFIRMED",
+        "traffic": "REDUCED",
+        "access": "SELECTIVE",
+        "risk": "EXTREME",
+        "legal": "DISPUTED"
+      }
+    },
+    "status": "ABIERTO",
+    "status_label_es": "ABIERTO CON RESTRICCIONES",
+    "status_label_en": "OPEN WITH RESTRICTIONS",
+    "operational_status": "OPEN_RESTRICTED",
+    "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
+    "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
+    "confidence": "MEDIA",
+    "confidence_label": {
+      "es": "Media",
+      "en": "Medium"
+    },
+    "verification_ok": true,
+    "stale": false,
+    "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
+    "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
+    "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
+    "change_en": "No material change in classification since the previous brief.",
+    "risks_es": [
+      "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
+      "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
+    ],
+    "risks_en": [
+      "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
+      "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
+    ],
+    "watchlist_es": [
+      "Avisos marítimos oficiales y confirmaciones operativas independientes.",
+      "Trayectorias completas de buques y continuidad real de los cruces, no puntos AIS aislados.",
+      "Cambios en restricciones, seguros, escoltas, puertos y disponibilidad de tripulaciones."
+    ],
+    "watchlist_en": [
+      "Official maritime notices and independent operational confirmations.",
+      "Completed vessel tracks and actual continuity of crossings, not isolated AIS points.",
+      "Changes in restrictions, insurance, escorts, ports and crew availability."
+    ],
+    "evidence": [
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+        "source_name": "Lloyd's List",
+        "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+        "published_at": "2026-12-26T23:56:45Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz - Tehran Times",
+        "source_name": "Tehran Times",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag",
+        "published_at": "2026-12-26T18:28:31Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran says more tankers hit mines near Hormuz, with no outside confirmation - MLQ.ai",
+        "source_name": "MLQ.ai",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQmNiQzMzeVBnMUlKTVU2aGtjVTg1c2FYZ004OGs4YXZDNlZiVHBYd2w1SjlTLWtsMEdxVDlVUnVqWUNyUWI0NU1uU0VoblNJX3hsUVlqZmRfdjdIeWs0UmFrR3oxRmJSQ1FLM29NUlh0eGJXT0djWkEwUGZONmNhZ1VYQVUtMXlwbnhHNWpqdERhRnhtNk1PNTFB",
+        "published_at": "2026-12-26T18:24:53Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran Says Tankers Hit Mines Near Hormuz on 25 December 2026 - Admirals",
+        "source_name": "Admirals",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2wzMzVVT0ZMYjJucW9PQUp5WEwyMnhVWUVTZ1N2clAzblhlWWo3WDM4bjV1aE9PZmVJWmxDY29ITXRkb0pWNG9OcVEweE1uZW9LeEdpNnBmSWxiRUlvZlQweVk3MTdNQkdOZlNhR21KMk40V2dwUlo2QzhXcWJ0MmFwZXpLTEk1ZGhuWkZPQ3BUd055NVE",
+        "published_at": "2026-12-26T15:08:29Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran-US War Live News: Two Indian Sailors Missing After Projectile Strikes Oil Tanker Off Oman, Gulf Of Oman Attack Raises Fresh Fears Over Shipping Security Near Strait Of Hormuz - The Sunday Guardian",
+        "source_name": "The Sunday Guardian",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZDM0ZEYxRWtkcDNGbUh3aE1nQ3lWUmFDd1JMWmEyNTNqR3ZfakloaXZzaXNHcElqU1Y4TGtabjR6MUJNUjBubHQ3TWN4OUMzaW1SellmbXY5SG5xdG9tTjc4Z3BXOGFzVTRSc3lzVXdBYm9rdkRaeHhEYU9zZXc2cWlCZlhpQ3FySzRvdGhBal8tVGZXMGxwVHJwZ1FhSWRWX3JBMmNSMmFPVE5GcmZvdWtnTlc0WTl3UTNESkZrUWZCRGFUS0VpS1JRN09RSU5qRm5IbVZHZHlpN3JuYU9JTEViTkREbmlCT1piVnhUc3VuMkpSR2hpNVZmTnRmOHdhU3EwZHZHT0lRTTNQODUtVHFHa25wUF9Cc1lHOEt0MEpZRG1udU8yM3JoU19MQm9qQXZsZmVyQ2pWTENjSnp1WEk0VXlxYnFRRk10T1VIOEw2VmfSAdgCQVVfeXFMTk9hcno5ekdaWUdMaDF2ZWVwallHM1J6UUlIbTFKLUtSbW80cHhCZDVlUmdlNlFEYkF5MG5RcnROR09wMEFIaTk4MTkxU1F2bFdTZkZOZFdqbXFNV0RzMnhrN1NxdUZQemZ6VkVnTl85S1hEdE9iYkdWTHVKSkRWbFNrOXI5bmtmOHZRb0FfaENWQW5NSkdYVE5pTW9STFU3SUFldWxsdXRUSmtwWTJSM25ad1pXWEE1M0JFcTZYZldoMUxkbEktNlV6QTMxR2p2dnRrellfOGt5UzB4YXdnUWd2WmhXQno4dzQzWmdWNmF1UFp1NlhURDU1SnJVRWEyVkctVUd6VTN3bjlwVGZfeDV4aVVJLWxnbUllRGU0RGxrU0RvWmFMZEtjREVjUE5GQVA3eHFQeVBjNk4wUXRZZnZpX0RVelgzU3Bra0pyV182Ymk1NUhod1E",
+        "published_at": "2026-12-25T06:36:06Z",
+        "official": false
+      }
+    ],
+    "last_valid_confirmation": null,
+    "publish_recommended": false,
+    "material_hash": "85acd93c1822c481"
+  },
+  {
+    "schema_version": 2,
     "date": "2026-12-26",
     "generated_at": "2026-12-26T19:38:46Z",
     "source_checked_at": "2026-12-26T19:38:39Z",
