@@ -1,50 +1,58 @@
 {
   "version": 11,
-  "generated_at": "2026-12-29T14:00:48Z",
+  "generated_at": "2026-12-30T13:12:51Z",
   "ok": true,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "material_score": 0,
   "material_archive": false,
-  "news_considered": 14,
-  "new_articles": 12,
-  "source_brands": 7,
+  "news_considered": 11,
+  "new_articles": 6,
+  "source_brands": 4,
   "fetch_errors": [],
   "operational_intelligence_used": true,
-  "editor_engine": "rules",
-  "editor_assistant_status": "gemini-http-503",
+  "editor_engine": "gemini",
+  "editor_assistant_status": "partial-fallback",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "5d45feaef101e3989e314bd24fb100e05c2ebebeb40eb98feae7428eca21f25a",
-    "provider": "rules",
-    "status": "gemini-http-503",
+    "factual_packet_sha256": "56012c537d0c586737c9de35d40030643ed67405a58733a190849237d3e57bb0",
+    "provider": "gemini",
+    "status": "partial-fallback",
     "attempts": [
       {
         "provider": "gemini",
         "model": "gemini-3.5-flash-lite"
       }
     ],
-    "factual_packet_hash": "5d45feaef101e3989e314bd24fb100e05c2ebebeb40eb98feae7428eca21f25a",
+    "validation_diagnostics": {
+      "language": "es",
+      "reason": "section-attribution"
+    },
+    "field_fallbacks": [
+      "es.sections.0.paragraph"
+    ],
+    "full_output_validated": true,
+    "factual_packet_hash": "56012c537d0c586737c9de35d40030643ed67405a58733a190849237d3e57bb0",
     "event_ids": [
       "evt_8fd73e99ec3c975b",
-      "evt_f5f732b287d61506",
-      "evt_c7580a3979dbd8ef",
+      "evt_6a5c4fa2ebbb97f6",
+      "evt_5d3b84bfc982f4cf",
+      "evt_4213a66e53e01535",
+      "evt_aa7bea7fd212a6b9",
+      "evt_fb7205e9da27da8a",
       "evt_6f65905bba9bda32",
-      "evt_790e3868828c0c89",
+      "evt_c7580a3979dbd8ef",
+      "evt_f35afddab3a83727",
+      "evt_f3da265c49e395e2",
       "evt_e82e4a4de6e719d4",
-      "evt_13546cdb9f8d1482",
       "evt_73a9e5f6a4adf07b",
-      "evt_a0919b28d2cc3955",
-      "evt_f91aa0b4f63dd711",
       "evt_6d7389be5313ffd9",
       "evt_5b83f864b695952f",
       "evt_330bd6cd18214f2c",
-      "evt_cfcc2d6a8fd1de98",
+      "evt_cba0220cf4941f96",
       "evt_546422ec5316aa7e",
       "evt_0798f1914e39672d",
       "evt_6c8b7df90bee1190",
-      "evt_198d4b0c1d76c378",
-      "evt_cba0220cf4941f96",
-      "evt_bd241b0a685ab2e4"
+      "evt_198d4b0c1d76c378"
     ],
     "source_ids": [
       "aljazeera",
@@ -64,44 +72,32 @@
       "CONFIRMED_MULTI_SOURCE": 3,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 5,
-      "SINGLE_SOURCE": 26,
-      "UNCONFIRMED": 31,
-      "TOTAL": 65
+      "DECLARATION_ONLY": 2,
+      "SINGLE_SOURCE": 28,
+      "UNCONFIRMED": 25,
+      "TOTAL": 58
     },
-    "timestamp": "2026-12-29T14:00:48Z",
+    "timestamp": "2026-12-30T13:12:51Z",
     "fallback_used": true,
     "editorial_quality": {
       "es": {
-        "word_count": 414,
-        "template_similarity": 1.0,
+        "word_count": 356,
+        "template_similarity": 0.827,
         "repeated_sentence_pairs": [],
-        "flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
-        ],
-        "style_penalty": 6,
-        "blocking_flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
-        ],
-        "style_checks_passed": false,
+        "flags": [],
+        "style_penalty": 0,
+        "blocking_flags": [],
+        "style_checks_passed": true,
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 352,
-        "template_similarity": 1.0,
+        "word_count": 281,
+        "template_similarity": 0.715,
         "repeated_sentence_pairs": [],
-        "flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
-        ],
-        "style_penalty": 6,
-        "blocking_flags": [
-          "near_identical_to_local_template",
-          "unchanged_deck"
-        ],
-        "style_checks_passed": false,
+        "flags": [],
+        "style_penalty": 0,
+        "blocking_flags": [],
+        "style_checks_passed": true,
         "human_editorial_assessment_required": true
       }
     }
