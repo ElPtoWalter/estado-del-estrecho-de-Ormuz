@@ -1,22 +1,22 @@
 {
   "version": 11,
-  "generated_at": "2026-12-30T13:12:51Z",
+  "generated_at": "2026-12-31T13:30:54Z",
   "ok": true,
-  "date": "2026-12-30",
-  "material_score": 0,
+  "date": "2026-12-31",
+  "material_score": 3,
   "material_archive": false,
-  "news_considered": 11,
-  "new_articles": 6,
-  "source_brands": 4,
+  "news_considered": 14,
+  "new_articles": 9,
+  "source_brands": 5,
   "fetch_errors": [],
   "operational_intelligence_used": true,
-  "editor_engine": "gemini",
-  "editor_assistant_status": "partial-fallback",
+  "editor_engine": "rules",
+  "editor_assistant_status": "gemini-validation-es",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "56012c537d0c586737c9de35d40030643ed67405a58733a190849237d3e57bb0",
-    "provider": "gemini",
-    "status": "partial-fallback",
+    "factual_packet_sha256": "ad4fc01f0a0d3c0cc18d7cbf750805f53b6d888a242d24b8bf2caf0c10d1869d",
+    "provider": "rules",
+    "status": "gemini-validation-es",
     "attempts": [
       {
         "provider": "gemini",
@@ -25,24 +25,21 @@
     ],
     "validation_diagnostics": {
       "language": "es",
-      "reason": "section-attribution"
+      "reason": "section-headline-grounding"
     },
-    "field_fallbacks": [
-      "es.sections.0.paragraph"
-    ],
-    "full_output_validated": true,
-    "factual_packet_hash": "56012c537d0c586737c9de35d40030643ed67405a58733a190849237d3e57bb0",
+    "factual_packet_hash": "ad4fc01f0a0d3c0cc18d7cbf750805f53b6d888a242d24b8bf2caf0c10d1869d",
     "event_ids": [
       "evt_8fd73e99ec3c975b",
       "evt_6a5c4fa2ebbb97f6",
-      "evt_5d3b84bfc982f4cf",
-      "evt_4213a66e53e01535",
-      "evt_aa7bea7fd212a6b9",
-      "evt_fb7205e9da27da8a",
+      "evt_dcd35549ece42752",
+      "evt_2615a1f00bb490de",
+      "evt_a5ca66ed196e59e4",
+      "evt_4d3445f259b18fe0",
       "evt_6f65905bba9bda32",
-      "evt_c7580a3979dbd8ef",
+      "evt_1d42a457de80a120",
+      "evt_fb7205e9da27da8a",
       "evt_f35afddab3a83727",
-      "evt_f3da265c49e395e2",
+      "evt_3a8d91911a7335e7",
       "evt_e82e4a4de6e719d4",
       "evt_73a9e5f6a4adf07b",
       "evt_6d7389be5313ffd9",
@@ -51,8 +48,7 @@
       "evt_cba0220cf4941f96",
       "evt_546422ec5316aa7e",
       "evt_0798f1914e39672d",
-      "evt_6c8b7df90bee1190",
-      "evt_198d4b0c1d76c378"
+      "evt_6c8b7df90bee1190"
     ],
     "source_ids": [
       "aljazeera",
@@ -63,6 +59,7 @@
       "guardian",
       "lloyds_list",
       "marinelink",
+      "national_security_journal",
       "reuters",
       "sunday_guardian",
       "tradewinds",
@@ -73,31 +70,43 @@
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 2,
-      "SINGLE_SOURCE": 28,
-      "UNCONFIRMED": 25,
+      "SINGLE_SOURCE": 27,
+      "UNCONFIRMED": 26,
       "TOTAL": 58
     },
-    "timestamp": "2026-12-30T13:12:51Z",
+    "timestamp": "2026-12-31T13:30:54Z",
     "fallback_used": true,
     "editorial_quality": {
       "es": {
-        "word_count": 356,
-        "template_similarity": 0.827,
+        "word_count": 421,
+        "template_similarity": 1.0,
         "repeated_sentence_pairs": [],
-        "flags": [],
-        "style_penalty": 0,
-        "blocking_flags": [],
-        "style_checks_passed": true,
+        "flags": [
+          "near_identical_to_local_template",
+          "unchanged_deck"
+        ],
+        "style_penalty": 6,
+        "blocking_flags": [
+          "near_identical_to_local_template",
+          "unchanged_deck"
+        ],
+        "style_checks_passed": false,
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 281,
-        "template_similarity": 0.715,
+        "word_count": 355,
+        "template_similarity": 1.0,
         "repeated_sentence_pairs": [],
-        "flags": [],
-        "style_penalty": 0,
-        "blocking_flags": [],
-        "style_checks_passed": true,
+        "flags": [
+          "near_identical_to_local_template",
+          "unchanged_deck"
+        ],
+        "style_penalty": 6,
+        "blocking_flags": [
+          "near_identical_to_local_template",
+          "unchanged_deck"
+        ],
+        "style_checks_passed": false,
         "human_editorial_assessment_required": true
       }
     }
