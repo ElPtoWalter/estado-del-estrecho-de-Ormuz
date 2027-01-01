@@ -1,6 +1,106 @@
 [
   {
     "schema_version": 2,
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T03:05:59Z",
+    "source_checked_at": "2027-01-01T03:05:50Z",
+    "assessment_id": "f1ce390e0aea7314fe2af22c",
+    "canonical_assessment": {
+      "state": "OPEN_SEVERELY_RESTRICTED",
+      "family": "OPEN",
+      "confidence": "MEDIA",
+      "generated_at": "2027-01-01T03:05:50Z",
+      "dimensions": {
+        "passage": "PASSAGE_CONFIRMED",
+        "traffic": "REDUCED",
+        "access": "SELECTIVE",
+        "risk": "EXTREME",
+        "legal": "DISPUTED"
+      }
+    },
+    "status": "ABIERTO",
+    "status_label_es": "ABIERTO CON RESTRICCIONES",
+    "status_label_en": "OPEN WITH RESTRICTIONS",
+    "operational_status": "OPEN_RESTRICTED",
+    "operational_label_es": "ABIERTO · TRÁNSITO MUY RESTRINGIDO",
+    "operational_label_en": "OPEN · SEVERELY RESTRICTED TRANSIT",
+    "confidence": "MEDIA",
+    "confidence_label": {
+      "es": "Media",
+      "en": "Medium"
+    },
+    "verification_ok": true,
+    "stale": false,
+    "summary_es": "Hay tránsitos comerciales confirmados a través del estrecho, pero el flujo está muy por debajo de la normalidad y las condiciones de seguridad y acceso siguen siendo severas. No está físicamente cerrado: está operativo de forma muy limitada.",
+    "summary_en": "Commercial transits through the strait are confirmed, but flows remain far below normal and security/access conditions are severe. It is not physically closed; it is operating on a highly constrained basis.",
+    "change_es": "Sin cambio material en la clasificación desde el parte anterior.",
+    "change_en": "No material change in classification since the previous brief.",
+    "risks_es": [
+      "El tránsito se considera operativo, pero persisten restricciones, incidentes o fricción relevantes.",
+      "El ciclo contiene 5 evidencias destacadas; la cantidad no sustituye la independencia ni la calidad."
+    ],
+    "risks_en": [
+      "Transit is considered operational, but relevant restrictions, incidents or friction remain.",
+      "The cycle contains 5 highlighted evidence items; quantity does not replace independence or quality."
+    ],
+    "watchlist_es": [
+      "Avisos marítimos oficiales y confirmaciones operativas independientes.",
+      "Trayectorias completas de buques y continuidad real de los cruces, no puntos AIS aislados.",
+      "Cambios en restricciones, seguros, escoltas, puertos y disponibilidad de tripulaciones."
+    ],
+    "watchlist_en": [
+      "Official maritime notices and independent operational confirmations.",
+      "Completed vessel tracks and actual continuity of crossings, not isolated AIS points.",
+      "Changes in restrictions, insurance, escorts, ports and crew availability."
+    ],
+    "evidence": [
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Lloyd's List Hormuz crisis monitor reports severe/extreme shipping risk",
+        "source_name": "Lloyd's List",
+        "source_url": "https://lloydslist.com/hot-topics/strait-of-hormuz-crisis",
+        "published_at": "2027-01-01T03:05:50Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_ELEVATED",
+        "title": "A year marine war risk insurance will never forget - Lloyd's List",
+        "source_name": "Lloyd's List",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamkzQVctb0JtOHlZQ1E4Ulo2RXk1NmFGSXlQZWxmQVBRZmMyT29ra21JanIxZ1FaUEpmbVVGV2paUHl4d0RiY01SZk9hMjJ6YWc4eDJjNHNYN0U3ay1ZSi1DM1FHS20zd29SZHMyM0lNUFgwa2VxSU1faG13em5WTDYxdEFCa0RRTHotOFp0N0k",
+        "published_at": "2026-12-31T07:42:48Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
+        "source_name": "Reuters",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ",
+        "published_at": "2026-12-31T07:22:21Z",
+        "official": false
+      },
+      {
+        "signal": "CLOSURE_EFFECTIVE",
+        "title": "Iran Effectively Closed the Strait of Hormuz. Wall Street Warned of $200 Oil. Brent Crude Is Trading Below $90 - National Security Journal",
+        "source_name": "National Security Journal",
+        "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQejA0YjVhc2hjVVhKQU1BR2hsOUk5T0FiU3hwOG9FSzBxVnRLTUxWRy05a0RCcG9mWkpJUUQxTjZvYzY1TVBJN2tlR2xpZGRsMFI3Y0FYZGV4cGtvU2xjTnJfY19rREJ1Wl9ZcnpxNGZmZkdORDJuVXA0Mll3cG1OSVpfbDlra3dvNWFva0N0d2ZMN0VBVk8wNGNBNW1xRVVUaURYUU9qMURPTTVuZWVkWVdxSVNhanVnYVN1SDlzeFY5UF9pVjJvNlN5eXBCV3hWdmw2WXFrMFpMZmM",
+        "published_at": "2026-12-30T16:44:12Z",
+        "official": false
+      },
+      {
+        "signal": "RISK_SEVERE",
+        "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg",
+        "source_name": "Bloomberg",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y",
+        "published_at": "2026-12-30T16:05:06Z",
+        "official": false
+      }
+    ],
+    "last_valid_confirmation": null,
+    "publish_recommended": false,
+    "material_hash": "1b9850fcf9dfe58a"
+  },
+  {
+    "schema_version": 2,
     "date": "2026-12-31",
     "generated_at": "2026-12-31T22:06:00Z",
     "source_checked_at": "2026-12-31T22:05:53Z",
