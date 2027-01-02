@@ -1,55 +1,50 @@
 {
   "version": 11,
-  "generated_at": "2027-01-01T13:59:06Z",
+  "generated_at": "2027-01-02T12:40:17Z",
   "ok": true,
-  "date": "2027-01-01",
-  "material_score": 0,
+  "date": "2027-01-02",
+  "material_score": 3,
   "material_archive": false,
-  "news_considered": 11,
-  "new_articles": 8,
+  "news_considered": 21,
+  "new_articles": 19,
   "source_brands": 5,
   "fetch_errors": [],
   "operational_intelligence_used": true,
   "editor_engine": "rules",
-  "editor_assistant_status": "gemini-validation-en",
+  "editor_assistant_status": "gemini-http-503",
   "editorial_trace": {
     "validator_version": 10,
-    "factual_packet_sha256": "057ee26f28a65372614bd5195e0127cceaee460496f2ef3d9c8e17ac386132d7",
+    "factual_packet_sha256": "6ccde816e09fc7e495b7fa18397494adbbed28420c0a927d1f55c515ebbd63cc",
     "provider": "rules",
-    "status": "gemini-validation-en",
+    "status": "gemini-http-503",
     "attempts": [
       {
         "provider": "gemini",
         "model": "gemini-3.5-flash-lite"
       }
     ],
-    "validation_diagnostics": {
-      "language": "en",
-      "reason": "unseen-entity",
-      "value": "saudi arabia and united arab emirates"
-    },
-    "factual_packet_hash": "057ee26f28a65372614bd5195e0127cceaee460496f2ef3d9c8e17ac386132d7",
+    "factual_packet_hash": "6ccde816e09fc7e495b7fa18397494adbbed28420c0a927d1f55c515ebbd63cc",
     "event_ids": [
       "evt_8fd73e99ec3c975b",
+      "evt_48112b9a9c90f2f5",
+      "evt_e72fa030cb5c70f0",
+      "evt_d7025889369f26b1",
+      "evt_4deb6d57c092517c",
       "evt_f92cd1a01437456a",
-      "evt_bc9577e11b0b4320",
       "evt_01626797fb442fdb",
-      "evt_6fccd0c7bfc7a224",
       "evt_a5ca66ed196e59e4",
-      "evt_a6d7a14c8020c6f0",
+      "evt_6a5c4fa2ebbb97f6",
+      "evt_d2f246e9dd05118b",
       "evt_4d3445f259b18fe0",
-      "evt_19bb27c590654618",
+      "evt_3fedfbd990584257",
       "evt_fb7205e9da27da8a",
       "evt_f35afddab3a83727",
-      "evt_2b06530c6d4f76cd",
       "evt_e82e4a4de6e719d4",
       "evt_73a9e5f6a4adf07b",
       "evt_6d7389be5313ffd9",
       "evt_5b83f864b695952f",
       "evt_330bd6cd18214f2c",
-      "evt_cfcc2d6a8fd1de98",
-      "evt_546422ec5316aa7e",
-      "evt_0798f1914e39672d"
+      "evt_b58ce94e4d28ca4e"
     ],
     "source_ids": [
       "aljazeera",
@@ -57,10 +52,8 @@
       "bloomberg",
       "cnbc",
       "ft",
-      "guardian",
       "lloyds_list",
       "marinelink",
-      "national_security_journal",
       "reuters",
       "sunday_guardian",
       "tradewinds",
@@ -71,15 +64,15 @@
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 2,
-      "SINGLE_SOURCE": 26,
-      "UNCONFIRMED": 32,
-      "TOTAL": 63
+      "SINGLE_SOURCE": 27,
+      "UNCONFIRMED": 28,
+      "TOTAL": 60
     },
-    "timestamp": "2027-01-01T13:59:06Z",
+    "timestamp": "2027-01-02T12:40:17Z",
     "fallback_used": true,
     "editorial_quality": {
       "es": {
-        "word_count": 421,
+        "word_count": 378,
         "template_similarity": 1.0,
         "repeated_sentence_pairs": [],
         "flags": [
@@ -95,7 +88,7 @@
         "human_editorial_assessment_required": true
       },
       "en": {
-        "word_count": 355,
+        "word_count": 316,
         "template_similarity": 1.0,
         "repeated_sentence_pairs": [],
         "flags": [
